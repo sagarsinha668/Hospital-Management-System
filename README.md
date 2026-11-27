@@ -327,7 +327,7 @@ Accounts created: your admin, `manager@hms.demo` / `manager@123` (public demo ma
 
 **Option A2: run the seed on GitHub** (no local setup, works when your network blocks Atlas)
 
-Add repository secrets `MONGODB_URI`, `SEED_ADMIN_EMAIL`, `SEED_ADMIN_PASSWORD`, `SEED_STAFF_PASSWORD` (Settings → Secrets and variables → Actions), then open **Actions → Seed demo database → Run workflow** and type `RESET`.
+Add repository secrets `MONGODB_URI`, `SEED_ADMIN_EMAIL`, `SEED_ADMIN_PASSWORD`, `SEED_STAFF_PASSWORD` (Settings → Secrets and variables → Actions), then open **Actions → Seed demo database → Run workflow** and type `RESET`. The same workflow also runs **every night at 02:47 IST**, so changes made by demo visitors are wiped and the demo always has "today" data. Remove the `schedule:` block in `.github/workflows/seed-demo.yml` to stop it.
 
 **Option B: import the JSON in `backend/pmsSeed/`**
 

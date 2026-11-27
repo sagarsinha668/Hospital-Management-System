@@ -4,9 +4,13 @@
 # One-time setup: Settings > Secrets and variables > Actions > New repository secret
 #   MONGODB_URI, SEED_ADMIN_EMAIL, SEED_ADMIN_PASSWORD, SEED_STAFF_PASSWORD
 # Run: Actions > "Seed demo database" > Run workflow > type RESET.
+# Also runs every night (02:47 IST) to wipe visitor changes and re-date the demo data to today.
+# To stop the nightly reset, delete the `schedule:` block below.
 name: Seed demo database
 
 on:
+  schedule:
+    - cron: '17 21 * * *' # 21:17 UTC = 02:47 IST (off the hour: GitHub delays :00 jobs)
   workflow_dispatch:
     inputs:
       confirm:
@@ -16,9 +20,14 @@ on:
 permissions:
   contents: read
 
+# Never run two resets at once
+concurrency:
+  group: seed-demo
+  cancel-in-progress: false
+
 jobs:
   seed:
-    if: ${{ inputs.confirm == 'RESET' }}
+    if: ${{ github.event_name == 'schedule' || inputs.confirm == 'RESET' }}
     runs-on: ubuntu-latest
     defaults:
       run:
