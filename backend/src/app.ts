@@ -15,7 +15,7 @@ import bookingRoutes from "./routes/bookingRoutes";
 import anylyticsRoutes from "./routes/analyticsRoutes";
 import pharmacistRoutes from "./routes/pharmacistRoutes";
 import { connectDB } from "./config/db";
-import { startKeepAlive } from "./utils/keepAlive";
+import { startKeepAlive, getKeepAliveStatus } from "./utils/keepAlive";
 
 const app: Application = express();
 const PORT = process.env.PORT || 3000;
@@ -36,6 +36,7 @@ app.get("/api/health", (_req, res) => {
     status: "ok",
     timezone: process.env.TZ,
     serverTime: new Date().toString(),
+    keepAlive: getKeepAliveStatus(),
   });
 });
 

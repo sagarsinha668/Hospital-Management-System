@@ -8,6 +8,11 @@
  * Runs only when a public URL is known: RENDER_EXTERNAL_URL (set by Render automatically) or
  * KEEPALIVE_URL. Set KEEPALIVE_DISABLED=true to turn it off.
  */
+let status: { url: string; everyMinutes: number; lastPingAt: string | null } | null = null;
+
+/** Exposed on /api/health so deploys can be checked from outside. */
+export const getKeepAliveStatus = () => status;
+
 export const startKeepAlive = (): void => {
   const base = process.env.KEEPALIVE_URL || process.env.RENDER_EXTERNAL_URL;
   if (!base || process.env.KEEPALIVE_DISABLED === "true") return;
@@ -15,7 +20,10 @@ export const startKeepAlive = (): void => {
   const minutes = Math.min(Number(process.env.KEEPALIVE_MINUTES) || 14, 14);
   const url = `${base.replace(/\/+$/, "")}/api/health`;
 
+  status = { url, everyMinutes: minutes, lastPingAt: null };
+
   const ping = async () => {
+    if (status) status.lastPingAt = new Date().toISOString();
     try {
       const res = await fetch(url, { signal: AbortSignal.timeout(30_000) });
       if (!res.ok) console.warn(`[keep-alive] ${url} returned ${res.status}`);
