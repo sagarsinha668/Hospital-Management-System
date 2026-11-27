@@ -31,6 +31,9 @@ export const getPublicSlots = async (hospitalId: string, date?: string) => {
     query.slotDate = { $gte: today };
   }
 
+  // Patients cannot book a slot that has already started
+  query.startTime = { $gt: new Date() };
+
   // Get all slots
   const slots = await SlotWindow.find(query)
     .sort({ slotDate: 1, startTime: 1 })
@@ -84,6 +87,7 @@ export const getNextSlotWindow = async (
   const slots = await SlotWindow.find({
     hospitalId: hospitalObjectId,
     slotDate: { $gte: start },
+    startTime: { $gt: new Date() }, // skip slots that already started (e.g. this morning)
   })
     .sort({ slotDate: 1, startTime: 1 })
     .select('-__v')
@@ -139,6 +143,9 @@ export const createSlotLock = async (slotId: string) => {
   const slot = await SlotWindow.findById(slotObjectId);
   if (!slot) {
     throw new Error('Slot not found');
+  }
+  if (slot.startTime <= new Date()) {
+    throw new Error('This slot has already started. Please choose a later time.');
   }
 
   // OPTIMISTIC LOCKING STRATEGY:
