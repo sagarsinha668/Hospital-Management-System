@@ -130,15 +130,15 @@
       "Amla Churna"
     ],
     "advice": "Light diet, avoid fried food",
-    "followUpDate": "2026-12-20",
+    "followUpDate": "2026-12-19",
     "_id": {
-      "$oid": "6b0945a847040eff40688ed2"
+      "$oid": "6b0962802d3e26fb3ae1824a"
     },
     "createdAt": {
-      "$date": "2026-11-13T10:17:00Z"
+      "$date": "2026-11-13T04:47:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-13T10:17:00Z"
+      "$date": "2026-11-13T04:47:00Z"
     }
   },
   {
@@ -322,15 +322,15 @@
       "Avipattikar Churna"
     ],
     "advice": "Warm water through the day",
-    "followUpDate": "2026-12-04",
+    "followUpDate": "2026-12-03",
     "_id": {
-      "$oid": "6b0945a847040eff40688ed3"
+      "$oid": "6b0962802d3e26fb3ae1824b"
     },
     "createdAt": {
-      "$date": "2026-11-13T19:15:00Z"
+      "$date": "2026-11-13T13:45:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-13T19:15:00Z"
+      "$date": "2026-11-13T13:45:00Z"
     }
   },
   {
@@ -465,15 +465,15 @@
       "Arogyavardhini Vati"
     ],
     "advice": "Warm water through the day",
-    "followUpDate": "2026-12-24",
+    "followUpDate": "2026-12-23",
     "_id": {
-      "$oid": "6b0945a847040eff40688ed4"
+      "$oid": "6b0962802d3e26fb3ae1824c"
     },
     "createdAt": {
-      "$date": "2026-11-13T17:49:00Z"
+      "$date": "2026-11-13T12:19:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-13T17:49:00Z"
+      "$date": "2026-11-13T12:19:00Z"
     }
   },
   {
@@ -606,15 +606,15 @@
       "Ashwagandha Churna"
     ],
     "advice": "Walk 30 minutes daily",
-    "followUpDate": "2026-12-21",
+    "followUpDate": "2026-12-20",
     "_id": {
-      "$oid": "6b0945a847040eff40688ed5"
+      "$oid": "6b0962802d3e26fb3ae1824d"
     },
     "createdAt": {
-      "$date": "2026-11-13T18:27:00Z"
+      "$date": "2026-11-13T12:57:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-13T18:27:00Z"
+      "$date": "2026-11-13T12:57:00Z"
     }
   },
   {
@@ -747,15 +747,15 @@
       "Dashmool Kwath"
     ],
     "advice": "Light diet, avoid fried food",
-    "followUpDate": "2026-12-05",
+    "followUpDate": "2026-12-04",
     "_id": {
-      "$oid": "6b0945a847040eff40688ed6"
+      "$oid": "6b0962802d3e26fb3ae1824e"
     },
     "createdAt": {
-      "$date": "2026-11-13T11:39:00Z"
+      "$date": "2026-11-13T06:09:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-13T11:39:00Z"
+      "$date": "2026-11-13T06:09:00Z"
     }
   },
   {
@@ -889,15 +889,15 @@
       "Hingvastak Churna"
     ],
     "advice": "Walk 30 minutes daily",
-    "followUpDate": "2026-12-15",
+    "followUpDate": "2026-12-14",
     "_id": {
-      "$oid": "6b0945a847040eff40688ed7"
+      "$oid": "6b0962802d3e26fb3ae1824f"
     },
     "createdAt": {
-      "$date": "2026-11-13T17:01:00Z"
+      "$date": "2026-11-13T11:31:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-13T17:01:00Z"
+      "$date": "2026-11-13T11:31:00Z"
     }
   },
   {
@@ -1028,15 +1028,15 @@
       "Shatavari Churna"
     ],
     "advice": "Walk 30 minutes daily",
-    "followUpDate": "2026-12-04",
+    "followUpDate": "2026-12-03",
     "_id": {
-      "$oid": "6b0945a847040eff40688ed8"
+      "$oid": "6b0962802d3e26fb3ae18250"
     },
     "createdAt": {
-      "$date": "2026-11-13T19:18:00Z"
+      "$date": "2026-11-13T13:48:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-13T19:18:00Z"
+      "$date": "2026-11-13T13:48:00Z"
     }
   },
   {
@@ -1217,15 +1217,15 @@
       "Trikatu Churna"
     ],
     "advice": "Light diet, avoid fried food",
-    "followUpDate": "2026-12-18",
+    "followUpDate": "2026-12-17",
     "_id": {
-      "$oid": "6b0945a847040eff40688ed9"
+      "$oid": "6b0962802d3e26fb3ae18251"
     },
     "createdAt": {
-      "$date": "2026-11-13T20:18:00Z"
+      "$date": "2026-11-13T14:48:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-13T20:18:00Z"
+      "$date": "2026-11-13T14:48:00Z"
     }
   },
   {
@@ -1384,15 +1384,15 @@
       "Triphala Churna"
     ],
     "advice": "Light diet, avoid fried food",
-    "followUpDate": "2026-12-13",
+    "followUpDate": "2026-12-12",
     "_id": {
-      "$oid": "6b0945a847040eff40688eda"
+      "$oid": "6b0962802d3e26fb3ae18252"
     },
     "createdAt": {
-      "$date": "2026-11-13T19:34:00Z"
+      "$date": "2026-11-13T14:04:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-13T19:34:00Z"
+      "$date": "2026-11-13T14:04:00Z"
     }
   },
   {
@@ -1550,15 +1550,15 @@
       "Sitopaladi Churna"
     ],
     "advice": "Sleep before 11 PM",
-    "followUpDate": "2026-12-16",
+    "followUpDate": "2026-12-15",
     "_id": {
-      "$oid": "6b0945a847040eff40688edb"
+      "$oid": "6b0962802d3e26fb3ae18253"
     },
     "createdAt": {
-      "$date": "2026-11-13T19:47:00Z"
+      "$date": "2026-11-13T14:17:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-13T19:47:00Z"
+      "$date": "2026-11-13T14:17:00Z"
     }
   },
   {
@@ -1741,15 +1741,15 @@
       "Shatavari Churna"
     ],
     "advice": "Walk 30 minutes daily",
-    "followUpDate": "2026-12-24",
+    "followUpDate": "2026-12-23",
     "_id": {
-      "$oid": "6b0945a847040eff40688edc"
+      "$oid": "6b0962802d3e26fb3ae18254"
     },
     "createdAt": {
-      "$date": "2026-11-13T10:00:00Z"
+      "$date": "2026-11-13T04:30:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-13T10:00:00Z"
+      "$date": "2026-11-13T04:30:00Z"
     }
   },
   {
@@ -1881,15 +1881,15 @@
       "Kaishore Guggulu"
     ],
     "advice": "Light diet, avoid fried food",
-    "followUpDate": "2026-12-15",
+    "followUpDate": "2026-12-14",
     "_id": {
-      "$oid": "6b0945a847040eff40688edd"
+      "$oid": "6b0962802d3e26fb3ae18255"
     },
     "createdAt": {
-      "$date": "2026-11-13T09:25:00Z"
+      "$date": "2026-11-13T03:55:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-13T09:25:00Z"
+      "$date": "2026-11-13T03:55:00Z"
     }
   },
   {
@@ -2047,15 +2047,15 @@
       "Punarnava Mandur"
     ],
     "advice": "Warm water through the day",
-    "followUpDate": "2026-12-05",
+    "followUpDate": "2026-12-04",
     "_id": {
-      "$oid": "6b0945a847040eff40688ede"
+      "$oid": "6b0962802d3e26fb3ae18256"
     },
     "createdAt": {
-      "$date": "2026-11-13T11:28:00Z"
+      "$date": "2026-11-13T05:58:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-13T11:28:00Z"
+      "$date": "2026-11-13T05:58:00Z"
     }
   },
   {
@@ -2238,15 +2238,15 @@
       "Chyawanprash"
     ],
     "advice": "Sleep before 11 PM",
-    "followUpDate": "2026-12-24",
+    "followUpDate": "2026-12-23",
     "_id": {
-      "$oid": "6b0945a847040eff40688edf"
+      "$oid": "6b0962802d3e26fb3ae18257"
     },
     "createdAt": {
-      "$date": "2026-11-13T17:22:00Z"
+      "$date": "2026-11-13T11:52:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-13T17:22:00Z"
+      "$date": "2026-11-13T11:52:00Z"
     }
   },
   {
@@ -2381,15 +2381,15 @@
       "Mahanarayan Taila"
     ],
     "advice": "Light diet, avoid fried food",
-    "followUpDate": "2026-12-22",
+    "followUpDate": "2026-12-21",
     "_id": {
-      "$oid": "6b0945a847040eff40688ee0"
+      "$oid": "6b0962802d3e26fb3ae18258"
     },
     "createdAt": {
-      "$date": "2026-11-14T16:07:00Z"
+      "$date": "2026-11-14T10:37:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-14T16:07:00Z"
+      "$date": "2026-11-14T10:37:00Z"
     }
   },
   {
@@ -2521,15 +2521,15 @@
       "Sitopaladi Churna"
     ],
     "advice": "Walk 30 minutes daily",
-    "followUpDate": "2026-12-18",
+    "followUpDate": "2026-12-17",
     "_id": {
-      "$oid": "6b0945a847040eff40688ee1"
+      "$oid": "6b0962802d3e26fb3ae18259"
     },
     "createdAt": {
-      "$date": "2026-11-14T15:41:00Z"
+      "$date": "2026-11-14T10:11:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-14T15:41:00Z"
+      "$date": "2026-11-14T10:11:00Z"
     }
   },
   {
@@ -2684,15 +2684,15 @@
       "Kanchanar Guggulu"
     ],
     "advice": "Light diet, avoid fried food",
-    "followUpDate": "2026-12-05",
+    "followUpDate": "2026-12-04",
     "_id": {
-      "$oid": "6b0945a847040eff40688ee2"
+      "$oid": "6b0962802d3e26fb3ae1825a"
     },
     "createdAt": {
-      "$date": "2026-11-14T17:00:00Z"
+      "$date": "2026-11-14T11:30:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-14T17:00:00Z"
+      "$date": "2026-11-14T11:30:00Z"
     }
   },
   {
@@ -2826,15 +2826,15 @@
       "Giloy Ghan Vati"
     ],
     "advice": "Light diet, avoid fried food",
-    "followUpDate": "2026-12-10",
+    "followUpDate": "2026-12-09",
     "_id": {
-      "$oid": "6b0945a847040eff40688ee3"
+      "$oid": "6b0962802d3e26fb3ae1825b"
     },
     "createdAt": {
-      "$date": "2026-11-14T16:08:00Z"
+      "$date": "2026-11-14T10:38:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-14T16:08:00Z"
+      "$date": "2026-11-14T10:38:00Z"
     }
   },
   {
@@ -2968,15 +2968,15 @@
       "Avipattikar Churna"
     ],
     "advice": "Walk 30 minutes daily",
-    "followUpDate": "2026-12-19",
+    "followUpDate": "2026-12-18",
     "_id": {
-      "$oid": "6b0945a847040eff40688ee4"
+      "$oid": "6b0962802d3e26fb3ae1825c"
     },
     "createdAt": {
-      "$date": "2026-11-14T12:08:00Z"
+      "$date": "2026-11-14T06:38:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-14T12:08:00Z"
+      "$date": "2026-11-14T06:38:00Z"
     }
   },
   {
@@ -3108,15 +3108,15 @@
       "Shatavari Churna"
     ],
     "advice": "Light diet, avoid fried food",
-    "followUpDate": "2026-12-22",
+    "followUpDate": "2026-12-21",
     "_id": {
-      "$oid": "6b0945a847040eff40688ee5"
+      "$oid": "6b0962802d3e26fb3ae1825d"
     },
     "createdAt": {
-      "$date": "2026-11-14T11:33:00Z"
+      "$date": "2026-11-14T06:03:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-14T11:33:00Z"
+      "$date": "2026-11-14T06:03:00Z"
     }
   },
   {
@@ -3248,15 +3248,15 @@
       "Ashwagandha Churna"
     ],
     "advice": "Walk 30 minutes daily",
-    "followUpDate": "2026-12-06",
+    "followUpDate": "2026-12-05",
     "_id": {
-      "$oid": "6b0945a847040eff40688ee6"
+      "$oid": "6b0962802d3e26fb3ae1825e"
     },
     "createdAt": {
-      "$date": "2026-11-14T12:23:00Z"
+      "$date": "2026-11-14T06:53:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-14T12:23:00Z"
+      "$date": "2026-11-14T06:53:00Z"
     }
   },
   {
@@ -3440,15 +3440,15 @@
       "Yograj Guggulu"
     ],
     "advice": "Light diet, avoid fried food",
-    "followUpDate": "2026-12-07",
+    "followUpDate": "2026-12-06",
     "_id": {
-      "$oid": "6b0945a847040eff40688ee7"
+      "$oid": "6b0962802d3e26fb3ae1825f"
     },
     "createdAt": {
-      "$date": "2026-11-14T14:11:00Z"
+      "$date": "2026-11-14T08:41:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-14T14:11:00Z"
+      "$date": "2026-11-14T08:41:00Z"
     }
   },
   {
@@ -3631,15 +3631,15 @@
       "Kanchanar Guggulu"
     ],
     "advice": "Light diet, avoid fried food",
-    "followUpDate": "2026-12-15",
+    "followUpDate": "2026-12-14",
     "_id": {
-      "$oid": "6b0945a847040eff40688ee8"
+      "$oid": "6b0962802d3e26fb3ae18260"
     },
     "createdAt": {
-      "$date": "2026-11-14T14:32:00Z"
+      "$date": "2026-11-14T09:02:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-14T14:32:00Z"
+      "$date": "2026-11-14T09:02:00Z"
     }
   },
   {
@@ -3823,15 +3823,15 @@
       "Amla Churna"
     ],
     "advice": "Warm water through the day",
-    "followUpDate": "2026-12-09",
+    "followUpDate": "2026-12-08",
     "_id": {
-      "$oid": "6b0945a847040eff40688ee9"
+      "$oid": "6b0962802d3e26fb3ae18261"
     },
     "createdAt": {
-      "$date": "2026-11-14T09:08:00Z"
+      "$date": "2026-11-14T03:38:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-14T09:08:00Z"
+      "$date": "2026-11-14T03:38:00Z"
     }
   },
   {
@@ -4013,15 +4013,15 @@
       "Ashwagandha Churna"
     ],
     "advice": "Sleep before 11 PM",
-    "followUpDate": "2026-12-25",
+    "followUpDate": "2026-12-24",
     "_id": {
-      "$oid": "6b0945a847040eff40688eea"
+      "$oid": "6b0962802d3e26fb3ae18262"
     },
     "createdAt": {
-      "$date": "2026-11-14T16:26:00Z"
+      "$date": "2026-11-14T10:56:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-14T16:26:00Z"
+      "$date": "2026-11-14T10:56:00Z"
     }
   },
   {
@@ -4156,15 +4156,15 @@
       "Ashwagandha Churna"
     ],
     "advice": "Warm water through the day",
-    "followUpDate": "2026-12-13",
+    "followUpDate": "2026-12-12",
     "_id": {
-      "$oid": "6b0945a847040eff40688eeb"
+      "$oid": "6b0962802d3e26fb3ae18263"
     },
     "createdAt": {
-      "$date": "2026-11-15T20:28:00Z"
+      "$date": "2026-11-15T14:58:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-15T20:28:00Z"
+      "$date": "2026-11-15T14:58:00Z"
     }
   },
   {
@@ -4345,15 +4345,15 @@
       "Shatavari Churna"
     ],
     "advice": "Warm water through the day",
-    "followUpDate": "2026-12-12",
+    "followUpDate": "2026-12-11",
     "_id": {
-      "$oid": "6b0945a847040eff40688eec"
+      "$oid": "6b0962802d3e26fb3ae18264"
     },
     "createdAt": {
-      "$date": "2026-11-15T17:25:00Z"
+      "$date": "2026-11-15T11:55:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-15T17:25:00Z"
+      "$date": "2026-11-15T11:55:00Z"
     }
   },
   {
@@ -4486,15 +4486,15 @@
       "Punarnava Mandur"
     ],
     "advice": "Warm water through the day",
-    "followUpDate": "2026-12-13",
+    "followUpDate": "2026-12-12",
     "_id": {
-      "$oid": "6b0945a847040eff40688eed"
+      "$oid": "6b0962802d3e26fb3ae18265"
     },
     "createdAt": {
-      "$date": "2026-11-15T16:09:00Z"
+      "$date": "2026-11-15T10:39:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-15T16:09:00Z"
+      "$date": "2026-11-15T10:39:00Z"
     }
   },
   {
@@ -4627,15 +4627,15 @@
       "Dashmool Kwath"
     ],
     "advice": "Warm water through the day",
-    "followUpDate": "2026-12-21",
+    "followUpDate": "2026-12-20",
     "_id": {
-      "$oid": "6b0945a847040eff40688eee"
+      "$oid": "6b0962802d3e26fb3ae18266"
     },
     "createdAt": {
-      "$date": "2026-11-15T11:48:00Z"
+      "$date": "2026-11-15T06:18:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-15T11:48:00Z"
+      "$date": "2026-11-15T06:18:00Z"
     }
   },
   {
@@ -4767,15 +4767,15 @@
       "Giloy Ghan Vati"
     ],
     "advice": "Warm water through the day",
-    "followUpDate": "2026-12-27",
+    "followUpDate": "2026-12-26",
     "_id": {
-      "$oid": "6b0945a847040eff40688eef"
+      "$oid": "6b0962802d3e26fb3ae18267"
     },
     "createdAt": {
-      "$date": "2026-11-15T15:03:00Z"
+      "$date": "2026-11-15T09:33:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-15T15:03:00Z"
+      "$date": "2026-11-15T09:33:00Z"
     }
   },
   {
@@ -4932,15 +4932,15 @@
       "Amla Churna"
     ],
     "advice": "Sleep before 11 PM",
-    "followUpDate": "2026-12-16",
+    "followUpDate": "2026-12-15",
     "_id": {
-      "$oid": "6b0945a847040eff40688ef0"
+      "$oid": "6b0962802d3e26fb3ae18268"
     },
     "createdAt": {
-      "$date": "2026-11-15T17:25:00Z"
+      "$date": "2026-11-15T11:55:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-15T17:25:00Z"
+      "$date": "2026-11-15T11:55:00Z"
     }
   },
   {
@@ -5097,15 +5097,15 @@
       "Dashmool Kwath"
     ],
     "advice": "Light diet, avoid fried food",
-    "followUpDate": "2026-12-13",
+    "followUpDate": "2026-12-12",
     "_id": {
-      "$oid": "6b0945a847040eff40688ef1"
+      "$oid": "6b0962802d3e26fb3ae18269"
     },
     "createdAt": {
-      "$date": "2026-11-15T17:19:00Z"
+      "$date": "2026-11-15T11:49:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-15T17:19:00Z"
+      "$date": "2026-11-15T11:49:00Z"
     }
   },
   {
@@ -5264,15 +5264,15 @@
       "Ashwagandha Churna"
     ],
     "advice": "Sleep before 11 PM",
-    "followUpDate": "2026-12-25",
+    "followUpDate": "2026-12-24",
     "_id": {
-      "$oid": "6b0945a847040eff40688ef2"
+      "$oid": "6b0962802d3e26fb3ae1826a"
     },
     "createdAt": {
-      "$date": "2026-11-15T15:42:00Z"
+      "$date": "2026-11-15T10:12:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-15T15:42:00Z"
+      "$date": "2026-11-15T10:12:00Z"
     }
   },
   {
@@ -5430,15 +5430,15 @@
       "Kaishore Guggulu"
     ],
     "advice": "Sleep before 11 PM",
-    "followUpDate": "2026-12-18",
+    "followUpDate": "2026-12-17",
     "_id": {
-      "$oid": "6b0945a847040eff40688ef3"
+      "$oid": "6b0962802d3e26fb3ae1826b"
     },
     "createdAt": {
-      "$date": "2026-11-15T14:18:00Z"
+      "$date": "2026-11-15T08:48:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-15T14:18:00Z"
+      "$date": "2026-11-15T08:48:00Z"
     }
   },
   {
@@ -5569,15 +5569,15 @@
       "Mahasudarshan Churna"
     ],
     "advice": "Walk 30 minutes daily",
-    "followUpDate": "2026-12-25",
+    "followUpDate": "2026-12-24",
     "_id": {
-      "$oid": "6b0945a847040eff40688ef4"
+      "$oid": "6b0962802d3e26fb3ae1826c"
     },
     "createdAt": {
-      "$date": "2026-11-15T09:05:00Z"
+      "$date": "2026-11-15T03:35:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-15T09:05:00Z"
+      "$date": "2026-11-15T03:35:00Z"
     }
   },
   {
@@ -5760,15 +5760,15 @@
       "Trikatu Churna"
     ],
     "advice": "Warm water through the day",
-    "followUpDate": "2026-12-11",
+    "followUpDate": "2026-12-10",
     "_id": {
-      "$oid": "6b0945a847040eff40688ef5"
+      "$oid": "6b0962802d3e26fb3ae1826d"
     },
     "createdAt": {
-      "$date": "2026-11-15T15:33:00Z"
+      "$date": "2026-11-15T10:03:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-15T15:33:00Z"
+      "$date": "2026-11-15T10:03:00Z"
     }
   },
   {
@@ -5952,15 +5952,15 @@
       "Ashwagandha Churna"
     ],
     "advice": "Light diet, avoid fried food",
-    "followUpDate": "2026-12-21",
+    "followUpDate": "2026-12-20",
     "_id": {
-      "$oid": "6b0945a847040eff40688ef6"
+      "$oid": "6b0962802d3e26fb3ae1826e"
     },
     "createdAt": {
-      "$date": "2026-11-15T18:20:00Z"
+      "$date": "2026-11-15T12:50:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-15T18:20:00Z"
+      "$date": "2026-11-15T12:50:00Z"
     }
   },
   {
@@ -6117,15 +6117,15 @@
       "Dashmool Kwath"
     ],
     "advice": "Warm water through the day",
-    "followUpDate": "2026-12-09",
+    "followUpDate": "2026-12-08",
     "_id": {
-      "$oid": "6b0945a847040eff40688ef7"
+      "$oid": "6b0962802d3e26fb3ae1826f"
     },
     "createdAt": {
-      "$date": "2026-11-15T19:38:00Z"
+      "$date": "2026-11-15T14:08:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-15T19:38:00Z"
+      "$date": "2026-11-15T14:08:00Z"
     }
   },
   {
@@ -6259,15 +6259,15 @@
       "Ashwagandha Churna"
     ],
     "advice": "Walk 30 minutes daily",
-    "followUpDate": "2026-12-06",
+    "followUpDate": "2026-12-05",
     "_id": {
-      "$oid": "6b0945a847040eff40688ef8"
+      "$oid": "6b0962802d3e26fb3ae18270"
     },
     "createdAt": {
-      "$date": "2026-11-15T11:08:00Z"
+      "$date": "2026-11-15T05:38:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-15T11:08:00Z"
+      "$date": "2026-11-15T05:38:00Z"
     }
   },
   {
@@ -6425,15 +6425,15 @@
       "Punarnava Mandur"
     ],
     "advice": "Warm water through the day",
-    "followUpDate": "2026-12-23",
+    "followUpDate": "2026-12-22",
     "_id": {
-      "$oid": "6b0945a847040eff40688ef9"
+      "$oid": "6b0962802d3e26fb3ae18271"
     },
     "createdAt": {
-      "$date": "2026-11-16T18:29:00Z"
+      "$date": "2026-11-16T12:59:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-16T18:29:00Z"
+      "$date": "2026-11-16T12:59:00Z"
     }
   },
   {
@@ -6566,15 +6566,15 @@
       "Ashwagandha Churna"
     ],
     "advice": "Sleep before 11 PM",
-    "followUpDate": "2026-12-12",
+    "followUpDate": "2026-12-11",
     "_id": {
-      "$oid": "6b0945a847040eff40688efa"
+      "$oid": "6b0962802d3e26fb3ae18272"
     },
     "createdAt": {
-      "$date": "2026-11-16T17:00:00Z"
+      "$date": "2026-11-16T11:30:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-16T17:00:00Z"
+      "$date": "2026-11-16T11:30:00Z"
     }
   },
   {
@@ -6757,15 +6757,15 @@
       "Amla Churna"
     ],
     "advice": "Walk 30 minutes daily",
-    "followUpDate": "2026-12-22",
+    "followUpDate": "2026-12-21",
     "_id": {
-      "$oid": "6b0945a847040eff40688efb"
+      "$oid": "6b0962802d3e26fb3ae18273"
     },
     "createdAt": {
-      "$date": "2026-11-16T15:47:00Z"
+      "$date": "2026-11-16T10:17:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-16T15:47:00Z"
+      "$date": "2026-11-16T10:17:00Z"
     }
   },
   {
@@ -6948,15 +6948,15 @@
       "Amla Churna"
     ],
     "advice": "Light diet, avoid fried food",
-    "followUpDate": "2026-12-07",
+    "followUpDate": "2026-12-06",
     "_id": {
-      "$oid": "6b0945a847040eff40688efc"
+      "$oid": "6b0962802d3e26fb3ae18274"
     },
     "createdAt": {
-      "$date": "2026-11-16T11:34:00Z"
+      "$date": "2026-11-16T06:04:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-16T11:34:00Z"
+      "$date": "2026-11-16T06:04:00Z"
     }
   },
   {
@@ -7140,15 +7140,15 @@
       "Dashmool Kwath"
     ],
     "advice": "Warm water through the day",
-    "followUpDate": "2026-12-14",
+    "followUpDate": "2026-12-13",
     "_id": {
-      "$oid": "6b0945a847040eff40688efd"
+      "$oid": "6b0962802d3e26fb3ae18275"
     },
     "createdAt": {
-      "$date": "2026-11-16T17:31:00Z"
+      "$date": "2026-11-16T12:01:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-16T17:31:00Z"
+      "$date": "2026-11-16T12:01:00Z"
     }
   },
   {
@@ -7333,15 +7333,15 @@
       "Kanchanar Guggulu"
     ],
     "advice": "Warm water through the day",
-    "followUpDate": "2026-12-13",
+    "followUpDate": "2026-12-12",
     "_id": {
-      "$oid": "6b0945a847040eff40688efe"
+      "$oid": "6b0962802d3e26fb3ae18276"
     },
     "createdAt": {
-      "$date": "2026-11-16T15:22:00Z"
+      "$date": "2026-11-16T09:52:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-16T15:22:00Z"
+      "$date": "2026-11-16T09:52:00Z"
     }
   },
   {
@@ -7500,15 +7500,15 @@
       "Ashwagandha Churna"
     ],
     "advice": "Walk 30 minutes daily",
-    "followUpDate": "2026-12-18",
+    "followUpDate": "2026-12-17",
     "_id": {
-      "$oid": "6b0945a847040eff40688eff"
+      "$oid": "6b0962802d3e26fb3ae18277"
     },
     "createdAt": {
-      "$date": "2026-11-16T09:11:00Z"
+      "$date": "2026-11-16T03:41:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-16T09:11:00Z"
+      "$date": "2026-11-16T03:41:00Z"
     }
   },
   {
@@ -7664,15 +7664,15 @@
       "Amla Churna"
     ],
     "advice": "Walk 30 minutes daily",
-    "followUpDate": "2026-12-19",
+    "followUpDate": "2026-12-18",
     "_id": {
-      "$oid": "6b0945a847040eff40688f00"
+      "$oid": "6b0962802d3e26fb3ae18278"
     },
     "createdAt": {
-      "$date": "2026-11-16T18:20:00Z"
+      "$date": "2026-11-16T12:50:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-16T18:20:00Z"
+      "$date": "2026-11-16T12:50:00Z"
     }
   },
   {
@@ -7803,15 +7803,15 @@
       "Punarnava Mandur"
     ],
     "advice": "Sleep before 11 PM",
-    "followUpDate": "2026-12-12",
+    "followUpDate": "2026-12-11",
     "_id": {
-      "$oid": "6b0945a847040eff40688f01"
+      "$oid": "6b0962802d3e26fb3ae18279"
     },
     "createdAt": {
-      "$date": "2026-11-16T12:45:00Z"
+      "$date": "2026-11-16T07:15:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-16T12:45:00Z"
+      "$date": "2026-11-16T07:15:00Z"
     }
   },
   {
@@ -7970,15 +7970,15 @@
       "Mahanarayan Taila"
     ],
     "advice": "Walk 30 minutes daily",
-    "followUpDate": "2026-12-06",
+    "followUpDate": "2026-12-05",
     "_id": {
-      "$oid": "6b0945a847040eff40688f02"
+      "$oid": "6b0962802d3e26fb3ae1827a"
     },
     "createdAt": {
-      "$date": "2026-11-16T20:50:00Z"
+      "$date": "2026-11-16T15:20:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-16T20:50:00Z"
+      "$date": "2026-11-16T15:20:00Z"
     }
   },
   {
@@ -8159,15 +8159,15 @@
       "Kaishore Guggulu"
     ],
     "advice": "Sleep before 11 PM",
-    "followUpDate": "2026-12-10",
+    "followUpDate": "2026-12-09",
     "_id": {
-      "$oid": "6b0945a847040eff40688f03"
+      "$oid": "6b0962802d3e26fb3ae1827b"
     },
     "createdAt": {
-      "$date": "2026-11-16T19:15:00Z"
+      "$date": "2026-11-16T13:45:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-16T19:15:00Z"
+      "$date": "2026-11-16T13:45:00Z"
     }
   },
   {
@@ -8301,15 +8301,15 @@
       "Chyawanprash"
     ],
     "advice": "Warm water through the day",
-    "followUpDate": "2026-12-11",
+    "followUpDate": "2026-12-10",
     "_id": {
-      "$oid": "6b0945a847040eff40688f04"
+      "$oid": "6b0962802d3e26fb3ae1827c"
     },
     "createdAt": {
-      "$date": "2026-11-16T10:44:00Z"
+      "$date": "2026-11-16T05:14:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-16T10:44:00Z"
+      "$date": "2026-11-16T05:14:00Z"
     }
   },
   {
@@ -8494,15 +8494,15 @@
       "Chandraprabha Vati"
     ],
     "advice": "Walk 30 minutes daily",
-    "followUpDate": "2026-12-05",
+    "followUpDate": "2026-12-04",
     "_id": {
-      "$oid": "6b0945a847040eff40688f05"
+      "$oid": "6b0962802d3e26fb3ae1827d"
     },
     "createdAt": {
-      "$date": "2026-11-16T12:41:00Z"
+      "$date": "2026-11-16T07:11:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-16T12:41:00Z"
+      "$date": "2026-11-16T07:11:00Z"
     }
   },
   {
@@ -8686,15 +8686,15 @@
       "Sitopaladi Churna"
     ],
     "advice": "Warm water through the day",
-    "followUpDate": "2026-12-05",
+    "followUpDate": "2026-12-04",
     "_id": {
-      "$oid": "6b0945a847040eff40688f06"
+      "$oid": "6b0962802d3e26fb3ae1827e"
     },
     "createdAt": {
-      "$date": "2026-11-16T18:17:00Z"
+      "$date": "2026-11-16T12:47:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-16T18:17:00Z"
+      "$date": "2026-11-16T12:47:00Z"
     }
   },
   {
@@ -8877,15 +8877,15 @@
       "Brahmi Vati"
     ],
     "advice": "Walk 30 minutes daily",
-    "followUpDate": "2026-12-22",
+    "followUpDate": "2026-12-21",
     "_id": {
-      "$oid": "6b0945a847040eff40688f07"
+      "$oid": "6b0962802d3e26fb3ae1827f"
     },
     "createdAt": {
-      "$date": "2026-11-17T18:50:00Z"
+      "$date": "2026-11-17T13:20:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-17T18:50:00Z"
+      "$date": "2026-11-17T13:20:00Z"
     }
   },
   {
@@ -9020,15 +9020,15 @@
       "Triphala Churna"
     ],
     "advice": "Walk 30 minutes daily",
-    "followUpDate": "2026-12-26",
+    "followUpDate": "2026-12-25",
     "_id": {
-      "$oid": "6b0945a847040eff40688f08"
+      "$oid": "6b0962802d3e26fb3ae18280"
     },
     "createdAt": {
-      "$date": "2026-11-17T17:46:00Z"
+      "$date": "2026-11-17T12:16:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-17T17:46:00Z"
+      "$date": "2026-11-17T12:16:00Z"
     }
   },
   {
@@ -9162,15 +9162,15 @@
       "Triphala Churna"
     ],
     "advice": "Walk 30 minutes daily",
-    "followUpDate": "2026-12-24",
+    "followUpDate": "2026-12-23",
     "_id": {
-      "$oid": "6b0945a847040eff40688f09"
+      "$oid": "6b0962802d3e26fb3ae18281"
     },
     "createdAt": {
-      "$date": "2026-11-17T09:41:00Z"
+      "$date": "2026-11-17T04:11:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-17T09:41:00Z"
+      "$date": "2026-11-17T04:11:00Z"
     }
   },
   {
@@ -9302,15 +9302,15 @@
       "Chyawanprash"
     ],
     "advice": "Light diet, avoid fried food",
-    "followUpDate": "2026-12-23",
+    "followUpDate": "2026-12-22",
     "_id": {
-      "$oid": "6b0945a847040eff40688f0a"
+      "$oid": "6b0962802d3e26fb3ae18282"
     },
     "createdAt": {
-      "$date": "2026-11-17T19:30:00Z"
+      "$date": "2026-11-17T14:00:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-17T19:30:00Z"
+      "$date": "2026-11-17T14:00:00Z"
     }
   },
   {
@@ -9494,15 +9494,15 @@
       "Shatavari Churna"
     ],
     "advice": "Light diet, avoid fried food",
-    "followUpDate": "2026-12-08",
+    "followUpDate": "2026-12-07",
     "_id": {
-      "$oid": "6b0945a847040eff40688f0b"
+      "$oid": "6b0962802d3e26fb3ae18283"
     },
     "createdAt": {
-      "$date": "2026-11-17T12:43:00Z"
+      "$date": "2026-11-17T07:13:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-17T12:43:00Z"
+      "$date": "2026-11-17T07:13:00Z"
     }
   },
   {
@@ -9687,15 +9687,15 @@
       "Hingvastak Churna"
     ],
     "advice": "Walk 30 minutes daily",
-    "followUpDate": "2026-12-22",
+    "followUpDate": "2026-12-21",
     "_id": {
-      "$oid": "6b0945a847040eff40688f0c"
+      "$oid": "6b0962802d3e26fb3ae18284"
     },
     "createdAt": {
-      "$date": "2026-11-17T19:48:00Z"
+      "$date": "2026-11-17T14:18:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-17T19:48:00Z"
+      "$date": "2026-11-17T14:18:00Z"
     }
   },
   {
@@ -9852,15 +9852,15 @@
       "Ashwagandha Churna"
     ],
     "advice": "Walk 30 minutes daily",
-    "followUpDate": "2026-12-06",
+    "followUpDate": "2026-12-05",
     "_id": {
-      "$oid": "6b0945a847040eff40688f0d"
+      "$oid": "6b0962802d3e26fb3ae18285"
     },
     "createdAt": {
-      "$date": "2026-11-17T17:17:00Z"
+      "$date": "2026-11-17T11:47:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-17T17:17:00Z"
+      "$date": "2026-11-17T11:47:00Z"
     }
   },
   {
@@ -10017,15 +10017,15 @@
       "Hingvastak Churna"
     ],
     "advice": "Walk 30 minutes daily",
-    "followUpDate": "2026-12-26",
+    "followUpDate": "2026-12-25",
     "_id": {
-      "$oid": "6b0945a847040eff40688f0e"
+      "$oid": "6b0962802d3e26fb3ae18286"
     },
     "createdAt": {
-      "$date": "2026-11-17T16:32:00Z"
+      "$date": "2026-11-17T11:02:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-17T16:32:00Z"
+      "$date": "2026-11-17T11:02:00Z"
     }
   },
   {
@@ -10157,15 +10157,15 @@
       "Hingvastak Churna"
     ],
     "advice": "Warm water through the day",
-    "followUpDate": "2026-12-12",
+    "followUpDate": "2026-12-11",
     "_id": {
-      "$oid": "6b0945a847040eff40688f0f"
+      "$oid": "6b0962802d3e26fb3ae18287"
     },
     "createdAt": {
-      "$date": "2026-11-17T10:20:00Z"
+      "$date": "2026-11-17T04:50:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-17T10:20:00Z"
+      "$date": "2026-11-17T04:50:00Z"
     }
   },
   {
@@ -10324,15 +10324,15 @@
       "Yograj Guggulu"
     ],
     "advice": "Sleep before 11 PM",
-    "followUpDate": "2026-12-14",
+    "followUpDate": "2026-12-13",
     "_id": {
-      "$oid": "6b0945a847040eff40688f10"
+      "$oid": "6b0962802d3e26fb3ae18288"
     },
     "createdAt": {
-      "$date": "2026-11-17T10:40:00Z"
+      "$date": "2026-11-17T05:10:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-17T10:40:00Z"
+      "$date": "2026-11-17T05:10:00Z"
     }
   },
   {
@@ -10467,15 +10467,15 @@
       "Mahanarayan Taila"
     ],
     "advice": "Walk 30 minutes daily",
-    "followUpDate": "2026-12-21",
+    "followUpDate": "2026-12-20",
     "_id": {
-      "$oid": "6b0945a847040eff40688f11"
+      "$oid": "6b0962802d3e26fb3ae18289"
     },
     "createdAt": {
-      "$date": "2026-11-17T19:30:00Z"
+      "$date": "2026-11-17T14:00:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-17T19:30:00Z"
+      "$date": "2026-11-17T14:00:00Z"
     }
   },
   {
@@ -10631,15 +10631,15 @@
       "Punarnava Mandur"
     ],
     "advice": "Light diet, avoid fried food",
-    "followUpDate": "2026-12-10",
+    "followUpDate": "2026-12-09",
     "_id": {
-      "$oid": "6b0945a847040eff40688f12"
+      "$oid": "6b0962802d3e26fb3ae1828a"
     },
     "createdAt": {
-      "$date": "2026-11-17T18:08:00Z"
+      "$date": "2026-11-17T12:38:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-17T18:08:00Z"
+      "$date": "2026-11-17T12:38:00Z"
     }
   },
   {
@@ -10822,15 +10822,15 @@
       "Shatavari Churna"
     ],
     "advice": "Light diet, avoid fried food",
-    "followUpDate": "2026-12-21",
+    "followUpDate": "2026-12-20",
     "_id": {
-      "$oid": "6b0945a847040eff40688f13"
+      "$oid": "6b0962802d3e26fb3ae1828b"
     },
     "createdAt": {
-      "$date": "2026-11-18T10:30:00Z"
+      "$date": "2026-11-18T05:00:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-18T10:30:00Z"
+      "$date": "2026-11-18T05:00:00Z"
     }
   },
   {
@@ -10988,15 +10988,15 @@
       "Sitopaladi Churna"
     ],
     "advice": "Sleep before 11 PM",
-    "followUpDate": "2026-12-06",
+    "followUpDate": "2026-12-05",
     "_id": {
-      "$oid": "6b0945a847040eff40688f14"
+      "$oid": "6b0962802d3e26fb3ae1828c"
     },
     "createdAt": {
-      "$date": "2026-11-18T13:23:00Z"
+      "$date": "2026-11-18T07:53:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-18T13:23:00Z"
+      "$date": "2026-11-18T07:53:00Z"
     }
   },
   {
@@ -11178,15 +11178,15 @@
       "Ashwagandha Churna"
     ],
     "advice": "Walk 30 minutes daily",
-    "followUpDate": "2026-12-13",
+    "followUpDate": "2026-12-12",
     "_id": {
-      "$oid": "6b0945a847040eff40688f15"
+      "$oid": "6b0962802d3e26fb3ae1828d"
     },
     "createdAt": {
-      "$date": "2026-11-18T12:09:00Z"
+      "$date": "2026-11-18T06:39:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-18T12:09:00Z"
+      "$date": "2026-11-18T06:39:00Z"
     }
   },
   {
@@ -11320,15 +11320,15 @@
       "Hingvastak Churna"
     ],
     "advice": "Light diet, avoid fried food",
-    "followUpDate": "2026-12-23",
+    "followUpDate": "2026-12-22",
     "_id": {
-      "$oid": "6b0945a847040eff40688f16"
+      "$oid": "6b0962802d3e26fb3ae1828e"
     },
     "createdAt": {
-      "$date": "2026-11-18T15:13:00Z"
+      "$date": "2026-11-18T09:43:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-18T15:13:00Z"
+      "$date": "2026-11-18T09:43:00Z"
     }
   },
   {
@@ -11513,15 +11513,15 @@
       "Yograj Guggulu"
     ],
     "advice": "Sleep before 11 PM",
-    "followUpDate": "2026-12-12",
+    "followUpDate": "2026-12-11",
     "_id": {
-      "$oid": "6b0945a847040eff40688f17"
+      "$oid": "6b0962802d3e26fb3ae1828f"
     },
     "createdAt": {
-      "$date": "2026-11-18T15:00:00Z"
+      "$date": "2026-11-18T09:30:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-18T15:00:00Z"
+      "$date": "2026-11-18T09:30:00Z"
     }
   },
   {
@@ -11654,15 +11654,15 @@
       "Giloy Ghan Vati"
     ],
     "advice": "Walk 30 minutes daily",
-    "followUpDate": "2026-12-04",
+    "followUpDate": "2026-12-03",
     "_id": {
-      "$oid": "6b0945a847040eff40688f18"
+      "$oid": "6b0962802d3e26fb3ae18290"
     },
     "createdAt": {
-      "$date": "2026-11-18T13:50:00Z"
+      "$date": "2026-11-18T08:20:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-18T13:50:00Z"
+      "$date": "2026-11-18T08:20:00Z"
     }
   },
   {
@@ -11845,15 +11845,15 @@
       "Punarnava Mandur"
     ],
     "advice": "Walk 30 minutes daily",
-    "followUpDate": "2026-12-11",
+    "followUpDate": "2026-12-10",
     "_id": {
-      "$oid": "6b0945a847040eff40688f19"
+      "$oid": "6b0962802d3e26fb3ae18291"
     },
     "createdAt": {
-      "$date": "2026-11-18T14:07:00Z"
+      "$date": "2026-11-18T08:37:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-18T14:07:00Z"
+      "$date": "2026-11-18T08:37:00Z"
     }
   },
   {
@@ -12038,15 +12038,15 @@
       "Arogyavardhini Vati"
     ],
     "advice": "Walk 30 minutes daily",
-    "followUpDate": "2026-12-24",
+    "followUpDate": "2026-12-23",
     "_id": {
-      "$oid": "6b0945a847040eff40688f1a"
+      "$oid": "6b0962802d3e26fb3ae18292"
     },
     "createdAt": {
-      "$date": "2026-11-18T11:12:00Z"
+      "$date": "2026-11-18T05:42:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-18T11:12:00Z"
+      "$date": "2026-11-18T05:42:00Z"
     }
   },
   {
@@ -12180,15 +12180,15 @@
       "Amla Churna"
     ],
     "advice": "Warm water through the day",
-    "followUpDate": "2026-12-14",
+    "followUpDate": "2026-12-13",
     "_id": {
-      "$oid": "6b0945a847040eff40688f1b"
+      "$oid": "6b0962802d3e26fb3ae18293"
     },
     "createdAt": {
-      "$date": "2026-11-18T16:47:00Z"
+      "$date": "2026-11-18T11:17:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-18T16:47:00Z"
+      "$date": "2026-11-18T11:17:00Z"
     }
   },
   {
@@ -12372,15 +12372,15 @@
       "Amla Churna"
     ],
     "advice": "Sleep before 11 PM",
-    "followUpDate": "2026-12-15",
+    "followUpDate": "2026-12-14",
     "_id": {
-      "$oid": "6b0945a847040eff40688f1c"
+      "$oid": "6b0962802d3e26fb3ae18294"
     },
     "createdAt": {
-      "$date": "2026-11-18T13:03:00Z"
+      "$date": "2026-11-18T07:33:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-18T13:03:00Z"
+      "$date": "2026-11-18T07:33:00Z"
     }
   },
   {
@@ -12539,15 +12539,15 @@
       "Avipattikar Churna"
     ],
     "advice": "Sleep before 11 PM",
-    "followUpDate": "2026-12-22",
+    "followUpDate": "2026-12-21",
     "_id": {
-      "$oid": "6b0945a847040eff40688f1d"
+      "$oid": "6b0962802d3e26fb3ae18295"
     },
     "createdAt": {
-      "$date": "2026-11-18T09:29:00Z"
+      "$date": "2026-11-18T03:59:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-18T09:29:00Z"
+      "$date": "2026-11-18T03:59:00Z"
     }
   },
   {
@@ -12733,15 +12733,15 @@
       "Avipattikar Churna"
     ],
     "advice": "Light diet, avoid fried food",
-    "followUpDate": "2026-12-26",
+    "followUpDate": "2026-12-25",
     "_id": {
-      "$oid": "6b0945a847040eff40688f1e"
+      "$oid": "6b0962802d3e26fb3ae18296"
     },
     "createdAt": {
-      "$date": "2026-11-18T12:06:00Z"
+      "$date": "2026-11-18T06:36:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-18T12:06:00Z"
+      "$date": "2026-11-18T06:36:00Z"
     }
   },
   {
@@ -12901,15 +12901,15 @@
       "Kaishore Guggulu"
     ],
     "advice": "Warm water through the day",
-    "followUpDate": "2026-12-21",
+    "followUpDate": "2026-12-20",
     "_id": {
-      "$oid": "6b0945a847040eff40688f1f"
+      "$oid": "6b0962802d3e26fb3ae18297"
     },
     "createdAt": {
-      "$date": "2026-11-18T11:38:00Z"
+      "$date": "2026-11-18T06:08:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-18T11:38:00Z"
+      "$date": "2026-11-18T06:08:00Z"
     }
   },
   {
@@ -13043,15 +13043,15 @@
       "Shatavari Churna"
     ],
     "advice": "Light diet, avoid fried food",
-    "followUpDate": "2026-12-17",
+    "followUpDate": "2026-12-16",
     "_id": {
-      "$oid": "6b0945a847040eff40688f20"
+      "$oid": "6b0962802d3e26fb3ae18298"
     },
     "createdAt": {
-      "$date": "2026-11-18T16:40:00Z"
+      "$date": "2026-11-18T11:10:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-18T16:40:00Z"
+      "$date": "2026-11-18T11:10:00Z"
     }
   },
   {
@@ -13207,15 +13207,15 @@
       "Hingvastak Churna"
     ],
     "advice": "Warm water through the day",
-    "followUpDate": "2026-12-17",
+    "followUpDate": "2026-12-16",
     "_id": {
-      "$oid": "6b0945a847040eff40688f21"
+      "$oid": "6b0962802d3e26fb3ae18299"
     },
     "createdAt": {
-      "$date": "2026-11-19T09:29:00Z"
+      "$date": "2026-11-19T03:59:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-19T09:29:00Z"
+      "$date": "2026-11-19T03:59:00Z"
     }
   },
   {
@@ -13346,15 +13346,15 @@
       "Mahasudarshan Churna"
     ],
     "advice": "Sleep before 11 PM",
-    "followUpDate": "2026-12-17",
+    "followUpDate": "2026-12-16",
     "_id": {
-      "$oid": "6b0945a847040eff40688f22"
+      "$oid": "6b0962802d3e26fb3ae1829a"
     },
     "createdAt": {
-      "$date": "2026-11-19T19:18:00Z"
+      "$date": "2026-11-19T13:48:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-19T19:18:00Z"
+      "$date": "2026-11-19T13:48:00Z"
     }
   },
   {
@@ -13489,15 +13489,15 @@
       "Brahmi Vati"
     ],
     "advice": "Warm water through the day",
-    "followUpDate": "2026-12-25",
+    "followUpDate": "2026-12-24",
     "_id": {
-      "$oid": "6b0945a847040eff40688f23"
+      "$oid": "6b0962802d3e26fb3ae1829b"
     },
     "createdAt": {
-      "$date": "2026-11-19T19:08:00Z"
+      "$date": "2026-11-19T13:38:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-19T19:08:00Z"
+      "$date": "2026-11-19T13:38:00Z"
     }
   },
   {
@@ -13681,15 +13681,15 @@
       "Triphala Churna"
     ],
     "advice": "Walk 30 minutes daily",
-    "followUpDate": "2026-12-20",
+    "followUpDate": "2026-12-19",
     "_id": {
-      "$oid": "6b0945a847040eff40688f24"
+      "$oid": "6b0962802d3e26fb3ae1829c"
     },
     "createdAt": {
-      "$date": "2026-11-19T11:46:00Z"
+      "$date": "2026-11-19T06:16:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-19T11:46:00Z"
+      "$date": "2026-11-19T06:16:00Z"
     }
   },
   {
@@ -13874,15 +13874,15 @@
       "Chandraprabha Vati"
     ],
     "advice": "Walk 30 minutes daily",
-    "followUpDate": "2026-12-06",
+    "followUpDate": "2026-12-05",
     "_id": {
-      "$oid": "6b0945a847040eff40688f25"
+      "$oid": "6b0962802d3e26fb3ae1829d"
     },
     "createdAt": {
-      "$date": "2026-11-19T09:22:00Z"
+      "$date": "2026-11-19T03:52:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-19T09:22:00Z"
+      "$date": "2026-11-19T03:52:00Z"
     }
   },
   {
@@ -14039,15 +14039,15 @@
       "Triphala Churna"
     ],
     "advice": "Warm water through the day",
-    "followUpDate": "2026-12-26",
+    "followUpDate": "2026-12-25",
     "_id": {
-      "$oid": "6b0945a847040eff40688f26"
+      "$oid": "6b0962802d3e26fb3ae1829e"
     },
     "createdAt": {
-      "$date": "2026-11-19T17:47:00Z"
+      "$date": "2026-11-19T12:17:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-19T17:47:00Z"
+      "$date": "2026-11-19T12:17:00Z"
     }
   },
   {
@@ -14205,15 +14205,15 @@
       "Brahmi Vati"
     ],
     "advice": "Sleep before 11 PM",
-    "followUpDate": "2026-12-23",
+    "followUpDate": "2026-12-22",
     "_id": {
-      "$oid": "6b0945a847040eff40688f27"
+      "$oid": "6b0962802d3e26fb3ae1829f"
     },
     "createdAt": {
-      "$date": "2026-11-19T16:18:00Z"
+      "$date": "2026-11-19T10:48:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-19T16:18:00Z"
+      "$date": "2026-11-19T10:48:00Z"
     }
   },
   {
@@ -14398,15 +14398,15 @@
       "Kanchanar Guggulu"
     ],
     "advice": "Sleep before 11 PM",
-    "followUpDate": "2026-12-08",
+    "followUpDate": "2026-12-07",
     "_id": {
-      "$oid": "6b0945a847040eff40688f28"
+      "$oid": "6b0962802d3e26fb3ae182a0"
     },
     "createdAt": {
-      "$date": "2026-11-19T10:09:00Z"
+      "$date": "2026-11-19T04:39:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-19T10:09:00Z"
+      "$date": "2026-11-19T04:39:00Z"
     }
   },
   {
@@ -14589,15 +14589,15 @@
       "Ashwagandha Churna"
     ],
     "advice": "Warm water through the day",
-    "followUpDate": "2026-12-27",
+    "followUpDate": "2026-12-26",
     "_id": {
-      "$oid": "6b0945a847040eff40688f29"
+      "$oid": "6b0962802d3e26fb3ae182a1"
     },
     "createdAt": {
-      "$date": "2026-11-19T15:46:00Z"
+      "$date": "2026-11-19T10:16:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-19T15:46:00Z"
+      "$date": "2026-11-19T10:16:00Z"
     }
   },
   {
@@ -14729,15 +14729,15 @@
       "Dashmool Kwath"
     ],
     "advice": "Walk 30 minutes daily",
-    "followUpDate": "2026-12-13",
+    "followUpDate": "2026-12-12",
     "_id": {
-      "$oid": "6b0945a847040eff40688f2a"
+      "$oid": "6b0962802d3e26fb3ae182a2"
     },
     "createdAt": {
-      "$date": "2026-11-19T16:45:00Z"
+      "$date": "2026-11-19T11:15:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-19T16:45:00Z"
+      "$date": "2026-11-19T11:15:00Z"
     }
   },
   {
@@ -14921,15 +14921,15 @@
       "Hingvastak Churna"
     ],
     "advice": "Walk 30 minutes daily",
-    "followUpDate": "2026-12-20",
+    "followUpDate": "2026-12-19",
     "_id": {
-      "$oid": "6b0945a847040eff40688f2b"
+      "$oid": "6b0962802d3e26fb3ae182a3"
     },
     "createdAt": {
-      "$date": "2026-11-19T17:29:00Z"
+      "$date": "2026-11-19T11:59:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-19T17:29:00Z"
+      "$date": "2026-11-19T11:59:00Z"
     }
   },
   {
@@ -15109,15 +15109,15 @@
       "Triphala Churna"
     ],
     "advice": "Light diet, avoid fried food",
-    "followUpDate": "2026-12-10",
+    "followUpDate": "2026-12-09",
     "_id": {
-      "$oid": "6b0945a847040eff40688f2c"
+      "$oid": "6b0962802d3e26fb3ae182a4"
     },
     "createdAt": {
-      "$date": "2026-11-19T17:35:00Z"
+      "$date": "2026-11-19T12:05:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-19T17:35:00Z"
+      "$date": "2026-11-19T12:05:00Z"
     }
   },
   {
@@ -15275,15 +15275,15 @@
       "Punarnava Mandur"
     ],
     "advice": "Walk 30 minutes daily",
-    "followUpDate": "2026-12-08",
+    "followUpDate": "2026-12-07",
     "_id": {
-      "$oid": "6b0945a847040eff40688f2d"
+      "$oid": "6b0962802d3e26fb3ae182a5"
     },
     "createdAt": {
-      "$date": "2026-11-20T17:04:00Z"
+      "$date": "2026-11-20T11:34:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-20T17:04:00Z"
+      "$date": "2026-11-20T11:34:00Z"
     }
   },
   {
@@ -15415,15 +15415,15 @@
       "Arogyavardhini Vati"
     ],
     "advice": "Warm water through the day",
-    "followUpDate": "2026-12-15",
+    "followUpDate": "2026-12-14",
     "_id": {
-      "$oid": "6b0945a847040eff40688f2e"
+      "$oid": "6b0962802d3e26fb3ae182a6"
     },
     "createdAt": {
-      "$date": "2026-11-20T14:27:00Z"
+      "$date": "2026-11-20T08:57:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-20T14:27:00Z"
+      "$date": "2026-11-20T08:57:00Z"
     }
   },
   {
@@ -15582,15 +15582,15 @@
       "Arogyavardhini Vati"
     ],
     "advice": "Sleep before 11 PM",
-    "followUpDate": "2026-12-21",
+    "followUpDate": "2026-12-20",
     "_id": {
-      "$oid": "6b0945a847040eff40688f2f"
+      "$oid": "6b0962802d3e26fb3ae182a7"
     },
     "createdAt": {
-      "$date": "2026-11-20T18:11:00Z"
+      "$date": "2026-11-20T12:41:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-20T18:11:00Z"
+      "$date": "2026-11-20T12:41:00Z"
     }
   },
   {
@@ -15723,15 +15723,15 @@
       "Arogyavardhini Vati"
     ],
     "advice": "Walk 30 minutes daily",
-    "followUpDate": "2026-12-11",
+    "followUpDate": "2026-12-10",
     "_id": {
-      "$oid": "6b0945a847040eff40688f30"
+      "$oid": "6b0962802d3e26fb3ae182a8"
     },
     "createdAt": {
-      "$date": "2026-11-20T15:34:00Z"
+      "$date": "2026-11-20T10:04:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-20T15:34:00Z"
+      "$date": "2026-11-20T10:04:00Z"
     }
   },
   {
@@ -15887,15 +15887,15 @@
       "Triphala Churna"
     ],
     "advice": "Sleep before 11 PM",
-    "followUpDate": "2026-12-26",
+    "followUpDate": "2026-12-25",
     "_id": {
-      "$oid": "6b0945a847040eff40688f31"
+      "$oid": "6b0962802d3e26fb3ae182a9"
     },
     "createdAt": {
-      "$date": "2026-11-20T13:31:00Z"
+      "$date": "2026-11-20T08:01:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-20T13:31:00Z"
+      "$date": "2026-11-20T08:01:00Z"
     }
   },
   {
@@ -16029,15 +16029,15 @@
       "Giloy Ghan Vati"
     ],
     "advice": "Light diet, avoid fried food",
-    "followUpDate": "2026-12-10",
+    "followUpDate": "2026-12-09",
     "_id": {
-      "$oid": "6b0945a847040eff40688f32"
+      "$oid": "6b0962802d3e26fb3ae182aa"
     },
     "createdAt": {
-      "$date": "2026-11-20T09:41:00Z"
+      "$date": "2026-11-20T04:11:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-20T09:41:00Z"
+      "$date": "2026-11-20T04:11:00Z"
     }
   },
   {
@@ -16170,15 +16170,15 @@
       "Mahanarayan Taila"
     ],
     "advice": "Warm water through the day",
-    "followUpDate": "2026-12-15",
+    "followUpDate": "2026-12-14",
     "_id": {
-      "$oid": "6b0945a847040eff40688f33"
+      "$oid": "6b0962802d3e26fb3ae182ab"
     },
     "createdAt": {
-      "$date": "2026-11-20T14:49:00Z"
+      "$date": "2026-11-20T09:19:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-20T14:49:00Z"
+      "$date": "2026-11-20T09:19:00Z"
     }
   },
   {
@@ -16360,15 +16360,15 @@
       "Triphala Churna"
     ],
     "advice": "Warm water through the day",
-    "followUpDate": "2026-12-18",
+    "followUpDate": "2026-12-17",
     "_id": {
-      "$oid": "6b0945a847040eff40688f34"
+      "$oid": "6b0962802d3e26fb3ae182ac"
     },
     "createdAt": {
-      "$date": "2026-11-20T13:35:00Z"
+      "$date": "2026-11-20T08:05:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-20T13:35:00Z"
+      "$date": "2026-11-20T08:05:00Z"
     }
   },
   {
@@ -16504,15 +16504,15 @@
       "Arogyavardhini Vati"
     ],
     "advice": "Warm water through the day",
-    "followUpDate": "2026-12-04",
+    "followUpDate": "2026-12-03",
     "_id": {
-      "$oid": "6b0945a847040eff40688f35"
+      "$oid": "6b0962802d3e26fb3ae182ad"
     },
     "createdAt": {
-      "$date": "2026-11-20T10:06:00Z"
+      "$date": "2026-11-20T04:36:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-20T10:06:00Z"
+      "$date": "2026-11-20T04:36:00Z"
     }
   },
   {
@@ -16671,15 +16671,15 @@
       "Trikatu Churna"
     ],
     "advice": "Sleep before 11 PM",
-    "followUpDate": "2026-12-25",
+    "followUpDate": "2026-12-24",
     "_id": {
-      "$oid": "6b0945a847040eff40688f36"
+      "$oid": "6b0962802d3e26fb3ae182ae"
     },
     "createdAt": {
-      "$date": "2026-11-20T19:18:00Z"
+      "$date": "2026-11-20T13:48:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-20T19:18:00Z"
+      "$date": "2026-11-20T13:48:00Z"
     }
   },
   {
@@ -16811,15 +16811,15 @@
       "Triphala Churna"
     ],
     "advice": "Warm water through the day",
-    "followUpDate": "2026-12-07",
+    "followUpDate": "2026-12-06",
     "_id": {
-      "$oid": "6b0945a847040eff40688f37"
+      "$oid": "6b0962802d3e26fb3ae182af"
     },
     "createdAt": {
-      "$date": "2026-11-20T09:45:00Z"
+      "$date": "2026-11-20T04:15:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-20T09:45:00Z"
+      "$date": "2026-11-20T04:15:00Z"
     }
   },
   {
@@ -17005,15 +17005,15 @@
       "Sitopaladi Churna"
     ],
     "advice": "Warm water through the day",
-    "followUpDate": "2026-12-23",
+    "followUpDate": "2026-12-22",
     "_id": {
-      "$oid": "6b0945a847040eff40688f38"
+      "$oid": "6b0962802d3e26fb3ae182b0"
     },
     "createdAt": {
-      "$date": "2026-11-20T20:02:00Z"
+      "$date": "2026-11-20T14:32:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-20T20:02:00Z"
+      "$date": "2026-11-20T14:32:00Z"
     }
   },
   {
@@ -17172,15 +17172,15 @@
       "Chyawanprash"
     ],
     "advice": "Walk 30 minutes daily",
-    "followUpDate": "2026-12-17",
+    "followUpDate": "2026-12-16",
     "_id": {
-      "$oid": "6b0945a847040eff40688f39"
+      "$oid": "6b0962802d3e26fb3ae182b1"
     },
     "createdAt": {
-      "$date": "2026-11-20T09:10:00Z"
+      "$date": "2026-11-20T03:40:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-20T09:10:00Z"
+      "$date": "2026-11-20T03:40:00Z"
     }
   },
   {
@@ -17313,15 +17313,15 @@
       "Hingvastak Churna"
     ],
     "advice": "Sleep before 11 PM",
-    "followUpDate": "2026-12-17",
+    "followUpDate": "2026-12-16",
     "_id": {
-      "$oid": "6b0945a847040eff40688f3a"
+      "$oid": "6b0962802d3e26fb3ae182b2"
     },
     "createdAt": {
-      "$date": "2026-11-20T11:47:00Z"
+      "$date": "2026-11-20T06:17:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-20T11:47:00Z"
+      "$date": "2026-11-20T06:17:00Z"
     }
   },
   {
@@ -17503,15 +17503,15 @@
       "Kaishore Guggulu"
     ],
     "advice": "Light diet, avoid fried food",
-    "followUpDate": "2026-12-24",
+    "followUpDate": "2026-12-23",
     "_id": {
-      "$oid": "6b0945a847040eff40688f3b"
+      "$oid": "6b0962802d3e26fb3ae182b3"
     },
     "createdAt": {
-      "$date": "2026-11-21T16:01:00Z"
+      "$date": "2026-11-21T10:31:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-21T16:01:00Z"
+      "$date": "2026-11-21T10:31:00Z"
     }
   },
   {
@@ -17647,15 +17647,15 @@
       "Brahmi Vati"
     ],
     "advice": "Warm water through the day",
-    "followUpDate": "2026-12-21",
+    "followUpDate": "2026-12-20",
     "_id": {
-      "$oid": "6b0945a847040eff40688f3c"
+      "$oid": "6b0962802d3e26fb3ae182b4"
     },
     "createdAt": {
-      "$date": "2026-11-21T19:17:00Z"
+      "$date": "2026-11-21T13:47:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-21T19:17:00Z"
+      "$date": "2026-11-21T13:47:00Z"
     }
   },
   {
@@ -17788,15 +17788,15 @@
       "Avipattikar Churna"
     ],
     "advice": "Walk 30 minutes daily",
-    "followUpDate": "2026-12-20",
+    "followUpDate": "2026-12-19",
     "_id": {
-      "$oid": "6b0945a847040eff40688f3d"
+      "$oid": "6b0962802d3e26fb3ae182b5"
     },
     "createdAt": {
-      "$date": "2026-11-21T10:04:00Z"
+      "$date": "2026-11-21T04:34:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-21T10:04:00Z"
+      "$date": "2026-11-21T04:34:00Z"
     }
   },
   {
@@ -17978,15 +17978,15 @@
       "Chandraprabha Vati"
     ],
     "advice": "Warm water through the day",
-    "followUpDate": "2026-12-19",
+    "followUpDate": "2026-12-18",
     "_id": {
-      "$oid": "6b0945a847040eff40688f3e"
+      "$oid": "6b0962802d3e26fb3ae182b6"
     },
     "createdAt": {
-      "$date": "2026-11-21T16:41:00Z"
+      "$date": "2026-11-21T11:11:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-21T16:41:00Z"
+      "$date": "2026-11-21T11:11:00Z"
     }
   },
   {
@@ -18119,15 +18119,15 @@
       "Avipattikar Churna"
     ],
     "advice": "Sleep before 11 PM",
-    "followUpDate": "2026-12-15",
+    "followUpDate": "2026-12-14",
     "_id": {
-      "$oid": "6b0945a847040eff40688f3f"
+      "$oid": "6b0962802d3e26fb3ae182b7"
     },
     "createdAt": {
-      "$date": "2026-11-21T14:41:00Z"
+      "$date": "2026-11-21T09:11:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-21T14:41:00Z"
+      "$date": "2026-11-21T09:11:00Z"
     }
   },
   {
@@ -18287,15 +18287,15 @@
       "Kanchanar Guggulu"
     ],
     "advice": "Sleep before 11 PM",
-    "followUpDate": "2026-12-12",
+    "followUpDate": "2026-12-11",
     "_id": {
-      "$oid": "6b0945a847040eff40688f40"
+      "$oid": "6b0962802d3e26fb3ae182b8"
     },
     "createdAt": {
-      "$date": "2026-11-21T19:47:00Z"
+      "$date": "2026-11-21T14:17:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-21T19:47:00Z"
+      "$date": "2026-11-21T14:17:00Z"
     }
   },
   {
@@ -18452,15 +18452,15 @@
       "Dashmool Kwath"
     ],
     "advice": "Walk 30 minutes daily",
-    "followUpDate": "2026-12-12",
+    "followUpDate": "2026-12-11",
     "_id": {
-      "$oid": "6b0945a847040eff40688f41"
+      "$oid": "6b0962802d3e26fb3ae182b9"
     },
     "createdAt": {
-      "$date": "2026-11-21T17:34:00Z"
+      "$date": "2026-11-21T12:04:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-21T17:34:00Z"
+      "$date": "2026-11-21T12:04:00Z"
     }
   },
   {
@@ -18645,15 +18645,15 @@
       "Chandraprabha Vati"
     ],
     "advice": "Warm water through the day",
-    "followUpDate": "2026-12-20",
+    "followUpDate": "2026-12-19",
     "_id": {
-      "$oid": "6b0945a847040eff40688f42"
+      "$oid": "6b0962802d3e26fb3ae182ba"
     },
     "createdAt": {
-      "$date": "2026-11-21T13:32:00Z"
+      "$date": "2026-11-21T08:02:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-21T13:32:00Z"
+      "$date": "2026-11-21T08:02:00Z"
     }
   },
   {
@@ -18810,15 +18810,15 @@
       "Chyawanprash"
     ],
     "advice": "Sleep before 11 PM",
-    "followUpDate": "2026-12-22",
+    "followUpDate": "2026-12-21",
     "_id": {
-      "$oid": "6b0945a847040eff40688f43"
+      "$oid": "6b0962802d3e26fb3ae182bb"
     },
     "createdAt": {
-      "$date": "2026-11-21T09:02:00Z"
+      "$date": "2026-11-21T03:32:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-21T09:02:00Z"
+      "$date": "2026-11-21T03:32:00Z"
     }
   },
   {
@@ -18953,15 +18953,15 @@
       "Brahmi Vati"
     ],
     "advice": "Sleep before 11 PM",
-    "followUpDate": "2026-12-19",
+    "followUpDate": "2026-12-18",
     "_id": {
-      "$oid": "6b0945a847040eff40688f44"
+      "$oid": "6b0962802d3e26fb3ae182bc"
     },
     "createdAt": {
-      "$date": "2026-11-21T12:13:00Z"
+      "$date": "2026-11-21T06:43:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-21T12:13:00Z"
+      "$date": "2026-11-21T06:43:00Z"
     }
   },
   {
@@ -19093,15 +19093,15 @@
       "Kanchanar Guggulu"
     ],
     "advice": "Warm water through the day",
-    "followUpDate": "2026-12-14",
+    "followUpDate": "2026-12-13",
     "_id": {
-      "$oid": "6b0945a847040eff40688f45"
+      "$oid": "6b0962802d3e26fb3ae182bd"
     },
     "createdAt": {
-      "$date": "2026-11-21T10:09:00Z"
+      "$date": "2026-11-21T04:39:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-21T10:09:00Z"
+      "$date": "2026-11-21T04:39:00Z"
     }
   },
   {
@@ -19258,15 +19258,15 @@
       "Brahmi Vati"
     ],
     "advice": "Sleep before 11 PM",
-    "followUpDate": "2026-12-20",
+    "followUpDate": "2026-12-19",
     "_id": {
-      "$oid": "6b0945a847040eff40688f46"
+      "$oid": "6b0962802d3e26fb3ae182be"
     },
     "createdAt": {
-      "$date": "2026-11-21T13:26:00Z"
+      "$date": "2026-11-21T07:56:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-21T13:26:00Z"
+      "$date": "2026-11-21T07:56:00Z"
     }
   },
   {
@@ -19424,15 +19424,15 @@
       "Triphala Churna"
     ],
     "advice": "Warm water through the day",
-    "followUpDate": "2026-12-18",
+    "followUpDate": "2026-12-17",
     "_id": {
-      "$oid": "6b0945a847040eff40688f47"
+      "$oid": "6b0962802d3e26fb3ae182bf"
     },
     "createdAt": {
-      "$date": "2026-11-22T11:39:00Z"
+      "$date": "2026-11-22T06:09:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-22T11:39:00Z"
+      "$date": "2026-11-22T06:09:00Z"
     }
   },
   {
@@ -19564,15 +19564,15 @@
       "Brahmi Vati"
     ],
     "advice": "Light diet, avoid fried food",
-    "followUpDate": "2026-12-10",
+    "followUpDate": "2026-12-09",
     "_id": {
-      "$oid": "6b0945a847040eff40688f48"
+      "$oid": "6b0962802d3e26fb3ae182c0"
     },
     "createdAt": {
-      "$date": "2026-11-22T15:31:00Z"
+      "$date": "2026-11-22T10:01:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-22T15:31:00Z"
+      "$date": "2026-11-22T10:01:00Z"
     }
   },
   {
@@ -19731,15 +19731,15 @@
       "Kaishore Guggulu"
     ],
     "advice": "Sleep before 11 PM",
-    "followUpDate": "2026-12-08",
+    "followUpDate": "2026-12-07",
     "_id": {
-      "$oid": "6b0945a847040eff40688f49"
+      "$oid": "6b0962802d3e26fb3ae182c1"
     },
     "createdAt": {
-      "$date": "2026-11-22T14:05:00Z"
+      "$date": "2026-11-22T08:35:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-22T14:05:00Z"
+      "$date": "2026-11-22T08:35:00Z"
     }
   },
   {
@@ -19897,15 +19897,15 @@
       "Sitopaladi Churna"
     ],
     "advice": "Walk 30 minutes daily",
-    "followUpDate": "2026-12-27",
+    "followUpDate": "2026-12-26",
     "_id": {
-      "$oid": "6b0945a847040eff40688f4a"
+      "$oid": "6b0962802d3e26fb3ae182c2"
     },
     "createdAt": {
-      "$date": "2026-11-22T19:21:00Z"
+      "$date": "2026-11-22T13:51:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-22T19:21:00Z"
+      "$date": "2026-11-22T13:51:00Z"
     }
   },
   {
@@ -20038,15 +20038,15 @@
       "Chyawanprash"
     ],
     "advice": "Walk 30 minutes daily",
-    "followUpDate": "2026-12-07",
+    "followUpDate": "2026-12-06",
     "_id": {
-      "$oid": "6b0945a847040eff40688f4b"
+      "$oid": "6b0962802d3e26fb3ae182c3"
     },
     "createdAt": {
-      "$date": "2026-11-22T17:35:00Z"
+      "$date": "2026-11-22T12:05:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-22T17:35:00Z"
+      "$date": "2026-11-22T12:05:00Z"
     }
   },
   {
@@ -20230,15 +20230,15 @@
       "Yograj Guggulu"
     ],
     "advice": "Sleep before 11 PM",
-    "followUpDate": "2026-12-08",
+    "followUpDate": "2026-12-07",
     "_id": {
-      "$oid": "6b0945a847040eff40688f4c"
+      "$oid": "6b0962802d3e26fb3ae182c4"
     },
     "createdAt": {
-      "$date": "2026-11-22T19:17:00Z"
+      "$date": "2026-11-22T13:47:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-22T19:17:00Z"
+      "$date": "2026-11-22T13:47:00Z"
     }
   },
   {
@@ -20422,15 +20422,15 @@
       "Triphala Churna"
     ],
     "advice": "Sleep before 11 PM",
-    "followUpDate": "2026-12-04",
+    "followUpDate": "2026-12-03",
     "_id": {
-      "$oid": "6b0945a847040eff40688f4d"
+      "$oid": "6b0962802d3e26fb3ae182c5"
     },
     "createdAt": {
-      "$date": "2026-11-22T18:15:00Z"
+      "$date": "2026-11-22T12:45:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-22T18:15:00Z"
+      "$date": "2026-11-22T12:45:00Z"
     }
   },
   {
@@ -20566,15 +20566,15 @@
       "Punarnava Mandur"
     ],
     "advice": "Warm water through the day",
-    "followUpDate": "2026-12-12",
+    "followUpDate": "2026-12-11",
     "_id": {
-      "$oid": "6b0945a847040eff40688f4e"
+      "$oid": "6b0962802d3e26fb3ae182c6"
     },
     "createdAt": {
-      "$date": "2026-11-22T09:23:00Z"
+      "$date": "2026-11-22T03:53:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-22T09:23:00Z"
+      "$date": "2026-11-22T03:53:00Z"
     }
   },
   {
@@ -20757,15 +20757,15 @@
       "Chyawanprash"
     ],
     "advice": "Light diet, avoid fried food",
-    "followUpDate": "2026-12-10",
+    "followUpDate": "2026-12-09",
     "_id": {
-      "$oid": "6b0945a847040eff40688f4f"
+      "$oid": "6b0962802d3e26fb3ae182c7"
     },
     "createdAt": {
-      "$date": "2026-11-22T09:02:00Z"
+      "$date": "2026-11-22T03:32:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-22T09:02:00Z"
+      "$date": "2026-11-22T03:32:00Z"
     }
   },
   {
@@ -20898,15 +20898,15 @@
       "Shatavari Churna"
     ],
     "advice": "Light diet, avoid fried food",
-    "followUpDate": "2026-12-08",
+    "followUpDate": "2026-12-07",
     "_id": {
-      "$oid": "6b0945a847040eff40688f50"
+      "$oid": "6b0962802d3e26fb3ae182c8"
     },
     "createdAt": {
-      "$date": "2026-11-22T20:20:00Z"
+      "$date": "2026-11-22T14:50:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-22T20:20:00Z"
+      "$date": "2026-11-22T14:50:00Z"
     }
   },
   {
@@ -21062,15 +21062,15 @@
       "Sitopaladi Churna"
     ],
     "advice": "Walk 30 minutes daily",
-    "followUpDate": "2026-12-15",
+    "followUpDate": "2026-12-14",
     "_id": {
-      "$oid": "6b0945a847040eff40688f51"
+      "$oid": "6b0962802d3e26fb3ae182c9"
     },
     "createdAt": {
-      "$date": "2026-11-22T16:44:00Z"
+      "$date": "2026-11-22T11:14:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-22T16:44:00Z"
+      "$date": "2026-11-22T11:14:00Z"
     }
   },
   {
@@ -21254,15 +21254,15 @@
       "Yograj Guggulu"
     ],
     "advice": "Walk 30 minutes daily",
-    "followUpDate": "2026-12-22",
+    "followUpDate": "2026-12-21",
     "_id": {
-      "$oid": "6b0945a847040eff40688f52"
+      "$oid": "6b0962802d3e26fb3ae182ca"
     },
     "createdAt": {
-      "$date": "2026-11-22T14:31:00Z"
+      "$date": "2026-11-22T09:01:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-22T14:31:00Z"
+      "$date": "2026-11-22T09:01:00Z"
     }
   },
   {
@@ -21420,15 +21420,15 @@
       "Giloy Ghan Vati"
     ],
     "advice": "Sleep before 11 PM",
-    "followUpDate": "2026-12-15",
+    "followUpDate": "2026-12-14",
     "_id": {
-      "$oid": "6b0945a847040eff40688f53"
+      "$oid": "6b0962802d3e26fb3ae182cb"
     },
     "createdAt": {
-      "$date": "2026-11-22T20:28:00Z"
+      "$date": "2026-11-22T14:58:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-22T20:28:00Z"
+      "$date": "2026-11-22T14:58:00Z"
     }
   },
   {
@@ -21560,15 +21560,15 @@
       "Kaishore Guggulu"
     ],
     "advice": "Light diet, avoid fried food",
-    "followUpDate": "2026-12-18",
+    "followUpDate": "2026-12-17",
     "_id": {
-      "$oid": "6b0945a847040eff40688f54"
+      "$oid": "6b0962802d3e26fb3ae182cc"
     },
     "createdAt": {
-      "$date": "2026-11-22T09:41:00Z"
+      "$date": "2026-11-22T04:11:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-22T09:41:00Z"
+      "$date": "2026-11-22T04:11:00Z"
     }
   },
   {
@@ -21703,15 +21703,15 @@
       "Punarnava Mandur"
     ],
     "advice": "Walk 30 minutes daily",
-    "followUpDate": "2026-12-16",
+    "followUpDate": "2026-12-15",
     "_id": {
-      "$oid": "6b0945a847040eff40688f55"
+      "$oid": "6b0962802d3e26fb3ae182cd"
     },
     "createdAt": {
-      "$date": "2026-11-23T17:43:00Z"
+      "$date": "2026-11-23T12:13:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-23T17:43:00Z"
+      "$date": "2026-11-23T12:13:00Z"
     }
   },
   {
@@ -21846,15 +21846,15 @@
       "Kanchanar Guggulu"
     ],
     "advice": "Warm water through the day",
-    "followUpDate": "2026-12-07",
+    "followUpDate": "2026-12-06",
     "_id": {
-      "$oid": "6b0945a847040eff40688f56"
+      "$oid": "6b0962802d3e26fb3ae182ce"
     },
     "createdAt": {
-      "$date": "2026-11-23T16:14:00Z"
+      "$date": "2026-11-23T10:44:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-23T16:14:00Z"
+      "$date": "2026-11-23T10:44:00Z"
     }
   },
   {
@@ -21987,15 +21987,15 @@
       "Brahmi Vati"
     ],
     "advice": "Warm water through the day",
-    "followUpDate": "2026-12-18",
+    "followUpDate": "2026-12-17",
     "_id": {
-      "$oid": "6b0945a847040eff40688f57"
+      "$oid": "6b0962802d3e26fb3ae182cf"
     },
     "createdAt": {
-      "$date": "2026-11-23T17:12:00Z"
+      "$date": "2026-11-23T11:42:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-23T17:12:00Z"
+      "$date": "2026-11-23T11:42:00Z"
     }
   },
   {
@@ -22154,15 +22154,15 @@
       "Trikatu Churna"
     ],
     "advice": "Warm water through the day",
-    "followUpDate": "2026-12-16",
+    "followUpDate": "2026-12-15",
     "_id": {
-      "$oid": "6b0945a847040eff40688f58"
+      "$oid": "6b0962802d3e26fb3ae182d0"
     },
     "createdAt": {
-      "$date": "2026-11-23T15:38:00Z"
+      "$date": "2026-11-23T10:08:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-23T15:38:00Z"
+      "$date": "2026-11-23T10:08:00Z"
     }
   },
   {
@@ -22346,15 +22346,15 @@
       "Giloy Ghan Vati"
     ],
     "advice": "Sleep before 11 PM",
-    "followUpDate": "2026-12-25",
+    "followUpDate": "2026-12-24",
     "_id": {
-      "$oid": "6b0945a847040eff40688f59"
+      "$oid": "6b0962802d3e26fb3ae182d1"
     },
     "createdAt": {
-      "$date": "2026-11-23T16:25:00Z"
+      "$date": "2026-11-23T10:55:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-23T16:25:00Z"
+      "$date": "2026-11-23T10:55:00Z"
     }
   },
   {
@@ -22490,15 +22490,15 @@
       "Mahanarayan Taila"
     ],
     "advice": "Sleep before 11 PM",
-    "followUpDate": "2026-12-07",
+    "followUpDate": "2026-12-06",
     "_id": {
-      "$oid": "6b0945a847040eff40688f5a"
+      "$oid": "6b0962802d3e26fb3ae182d2"
     },
     "createdAt": {
-      "$date": "2026-11-23T13:16:00Z"
+      "$date": "2026-11-23T07:46:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-23T13:16:00Z"
+      "$date": "2026-11-23T07:46:00Z"
     }
   },
   {
@@ -22633,15 +22633,15 @@
       "Hingvastak Churna"
     ],
     "advice": "Warm water through the day",
-    "followUpDate": "2026-12-17",
+    "followUpDate": "2026-12-16",
     "_id": {
-      "$oid": "6b0945a847040eff40688f5b"
+      "$oid": "6b0962802d3e26fb3ae182d3"
     },
     "createdAt": {
-      "$date": "2026-11-23T12:44:00Z"
+      "$date": "2026-11-23T07:14:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-23T12:44:00Z"
+      "$date": "2026-11-23T07:14:00Z"
     }
   },
   {
@@ -22797,15 +22797,15 @@
       "Kaishore Guggulu"
     ],
     "advice": "Walk 30 minutes daily",
-    "followUpDate": "2026-12-25",
+    "followUpDate": "2026-12-24",
     "_id": {
-      "$oid": "6b0945a847040eff40688f5c"
+      "$oid": "6b0962802d3e26fb3ae182d4"
     },
     "createdAt": {
-      "$date": "2026-11-23T13:47:00Z"
+      "$date": "2026-11-23T08:17:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-23T13:47:00Z"
+      "$date": "2026-11-23T08:17:00Z"
     }
   },
   {
@@ -22936,15 +22936,15 @@
       "Triphala Churna"
     ],
     "advice": "Light diet, avoid fried food",
-    "followUpDate": "2026-12-19",
+    "followUpDate": "2026-12-18",
     "_id": {
-      "$oid": "6b0945a847040eff40688f5d"
+      "$oid": "6b0962802d3e26fb3ae182d5"
     },
     "createdAt": {
-      "$date": "2026-11-23T09:14:00Z"
+      "$date": "2026-11-23T03:44:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-23T09:14:00Z"
+      "$date": "2026-11-23T03:44:00Z"
     }
   },
   {
@@ -23101,15 +23101,15 @@
       "Chyawanprash"
     ],
     "advice": "Light diet, avoid fried food",
-    "followUpDate": "2026-12-26",
+    "followUpDate": "2026-12-25",
     "_id": {
-      "$oid": "6b0945a847040eff40688f5e"
+      "$oid": "6b0962802d3e26fb3ae182d6"
     },
     "createdAt": {
-      "$date": "2026-11-23T13:00:00Z"
+      "$date": "2026-11-23T07:30:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-23T13:00:00Z"
+      "$date": "2026-11-23T07:30:00Z"
     }
   },
   {
@@ -23289,15 +23289,15 @@
       "Chyawanprash"
     ],
     "advice": "Walk 30 minutes daily",
-    "followUpDate": "2026-12-08",
+    "followUpDate": "2026-12-07",
     "_id": {
-      "$oid": "6b0945a847040eff40688f5f"
+      "$oid": "6b0962802d3e26fb3ae182d7"
     },
     "createdAt": {
-      "$date": "2026-11-23T11:13:00Z"
+      "$date": "2026-11-23T05:43:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-23T11:13:00Z"
+      "$date": "2026-11-23T05:43:00Z"
     }
   },
   {
@@ -23430,15 +23430,15 @@
       "Avipattikar Churna"
     ],
     "advice": "Warm water through the day",
-    "followUpDate": "2026-12-13",
+    "followUpDate": "2026-12-12",
     "_id": {
-      "$oid": "6b0945a847040eff40688f60"
+      "$oid": "6b0962802d3e26fb3ae182d8"
     },
     "createdAt": {
-      "$date": "2026-11-23T17:06:00Z"
+      "$date": "2026-11-23T11:36:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-23T17:06:00Z"
+      "$date": "2026-11-23T11:36:00Z"
     }
   },
   {
@@ -23597,15 +23597,15 @@
       "Amla Churna"
     ],
     "advice": "Walk 30 minutes daily",
-    "followUpDate": "2026-12-21",
+    "followUpDate": "2026-12-20",
     "_id": {
-      "$oid": "6b0945a847040eff40688f61"
+      "$oid": "6b0962802d3e26fb3ae182d9"
     },
     "createdAt": {
-      "$date": "2026-11-23T20:40:00Z"
+      "$date": "2026-11-23T15:10:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-23T20:40:00Z"
+      "$date": "2026-11-23T15:10:00Z"
     }
   },
   {
@@ -23739,15 +23739,15 @@
       "Chandraprabha Vati"
     ],
     "advice": "Walk 30 minutes daily",
-    "followUpDate": "2026-12-12",
+    "followUpDate": "2026-12-11",
     "_id": {
-      "$oid": "6b0945a847040eff40688f62"
+      "$oid": "6b0962802d3e26fb3ae182da"
     },
     "createdAt": {
-      "$date": "2026-11-24T13:37:00Z"
+      "$date": "2026-11-24T08:07:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-24T13:37:00Z"
+      "$date": "2026-11-24T08:07:00Z"
     }
   },
   {
@@ -23931,15 +23931,15 @@
       "Trikatu Churna"
     ],
     "advice": "Walk 30 minutes daily",
-    "followUpDate": "2026-12-23",
+    "followUpDate": "2026-12-22",
     "_id": {
-      "$oid": "6b0945a847040eff40688f63"
+      "$oid": "6b0962802d3e26fb3ae182db"
     },
     "createdAt": {
-      "$date": "2026-11-24T12:17:00Z"
+      "$date": "2026-11-24T06:47:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-24T12:17:00Z"
+      "$date": "2026-11-24T06:47:00Z"
     }
   },
   {
@@ -24072,15 +24072,15 @@
       "Sitopaladi Churna"
     ],
     "advice": "Walk 30 minutes daily",
-    "followUpDate": "2026-12-26",
+    "followUpDate": "2026-12-25",
     "_id": {
-      "$oid": "6b0945a847040eff40688f64"
+      "$oid": "6b0962802d3e26fb3ae182dc"
     },
     "createdAt": {
-      "$date": "2026-11-24T11:47:00Z"
+      "$date": "2026-11-24T06:17:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-24T11:47:00Z"
+      "$date": "2026-11-24T06:17:00Z"
     }
   },
   {
@@ -24264,15 +24264,15 @@
       "Arogyavardhini Vati"
     ],
     "advice": "Light diet, avoid fried food",
-    "followUpDate": "2026-12-17",
+    "followUpDate": "2026-12-16",
     "_id": {
-      "$oid": "6b0945a847040eff40688f65"
+      "$oid": "6b0962802d3e26fb3ae182dd"
     },
     "createdAt": {
-      "$date": "2026-11-24T09:33:00Z"
+      "$date": "2026-11-24T04:03:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-24T09:33:00Z"
+      "$date": "2026-11-24T04:03:00Z"
     }
   },
   {
@@ -24455,15 +24455,15 @@
       "Sitopaladi Churna"
     ],
     "advice": "Light diet, avoid fried food",
-    "followUpDate": "2026-12-10",
+    "followUpDate": "2026-12-09",
     "_id": {
-      "$oid": "6b0945a847040eff40688f66"
+      "$oid": "6b0962802d3e26fb3ae182de"
     },
     "createdAt": {
-      "$date": "2026-11-24T10:15:00Z"
+      "$date": "2026-11-24T04:45:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-24T10:15:00Z"
+      "$date": "2026-11-24T04:45:00Z"
     }
   },
   {
@@ -24646,15 +24646,15 @@
       "Giloy Ghan Vati"
     ],
     "advice": "Walk 30 minutes daily",
-    "followUpDate": "2026-12-11",
+    "followUpDate": "2026-12-10",
     "_id": {
-      "$oid": "6b0945a847040eff40688f67"
+      "$oid": "6b0962802d3e26fb3ae182df"
     },
     "createdAt": {
-      "$date": "2026-11-24T09:32:00Z"
+      "$date": "2026-11-24T04:02:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-24T09:32:00Z"
+      "$date": "2026-11-24T04:02:00Z"
     }
   },
   {
@@ -24788,15 +24788,15 @@
       "Shatavari Churna"
     ],
     "advice": "Sleep before 11 PM",
-    "followUpDate": "2026-12-19",
+    "followUpDate": "2026-12-18",
     "_id": {
-      "$oid": "6b0945a847040eff40688f68"
+      "$oid": "6b0962802d3e26fb3ae182e0"
     },
     "createdAt": {
-      "$date": "2026-11-24T10:12:00Z"
+      "$date": "2026-11-24T04:42:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-24T10:12:00Z"
+      "$date": "2026-11-24T04:42:00Z"
     }
   },
   {
@@ -24931,15 +24931,15 @@
       "Brahmi Vati"
     ],
     "advice": "Sleep before 11 PM",
-    "followUpDate": "2026-12-13",
+    "followUpDate": "2026-12-12",
     "_id": {
-      "$oid": "6b0945a847040eff40688f69"
+      "$oid": "6b0962802d3e26fb3ae182e1"
     },
     "createdAt": {
-      "$date": "2026-11-24T13:22:00Z"
+      "$date": "2026-11-24T07:52:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-24T13:22:00Z"
+      "$date": "2026-11-24T07:52:00Z"
     }
   },
   {
@@ -25095,15 +25095,15 @@
       "Trikatu Churna"
     ],
     "advice": "Light diet, avoid fried food",
-    "followUpDate": "2026-12-18",
+    "followUpDate": "2026-12-17",
     "_id": {
-      "$oid": "6b0945a847040eff40688f6a"
+      "$oid": "6b0962802d3e26fb3ae182e2"
     },
     "createdAt": {
-      "$date": "2026-11-24T10:27:00Z"
+      "$date": "2026-11-24T04:57:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-24T10:27:00Z"
+      "$date": "2026-11-24T04:57:00Z"
     }
   },
   {
@@ -25238,15 +25238,15 @@
       "Punarnava Mandur"
     ],
     "advice": "Walk 30 minutes daily",
-    "followUpDate": "2026-12-25",
+    "followUpDate": "2026-12-24",
     "_id": {
-      "$oid": "6b0945a847040eff40688f6b"
+      "$oid": "6b0962802d3e26fb3ae182e3"
     },
     "createdAt": {
-      "$date": "2026-11-24T09:12:00Z"
+      "$date": "2026-11-24T03:42:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-24T09:12:00Z"
+      "$date": "2026-11-24T03:42:00Z"
     }
   },
   {
@@ -25427,15 +25427,15 @@
       "Chandraprabha Vati"
     ],
     "advice": "Warm water through the day",
-    "followUpDate": "2026-12-09",
+    "followUpDate": "2026-12-08",
     "_id": {
-      "$oid": "6b0945a847040eff40688f6c"
+      "$oid": "6b0962802d3e26fb3ae182e4"
     },
     "createdAt": {
-      "$date": "2026-11-24T13:15:00Z"
+      "$date": "2026-11-24T07:45:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-24T13:15:00Z"
+      "$date": "2026-11-24T07:45:00Z"
     }
   },
   {
@@ -25569,15 +25569,15 @@
       "Chyawanprash"
     ],
     "advice": "Sleep before 11 PM",
-    "followUpDate": "2026-12-08",
+    "followUpDate": "2026-12-07",
     "_id": {
-      "$oid": "6b0945a847040eff40688f6d"
+      "$oid": "6b0962802d3e26fb3ae182e5"
     },
     "createdAt": {
-      "$date": "2026-11-24T14:46:00Z"
+      "$date": "2026-11-24T09:16:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-24T14:46:00Z"
+      "$date": "2026-11-24T09:16:00Z"
     }
   },
   {
@@ -25760,15 +25760,15 @@
       "Mahanarayan Taila"
     ],
     "advice": "Light diet, avoid fried food",
-    "followUpDate": "2026-12-12",
+    "followUpDate": "2026-12-11",
     "_id": {
-      "$oid": "6b0945a847040eff40688f6e"
+      "$oid": "6b0962802d3e26fb3ae182e6"
     },
     "createdAt": {
-      "$date": "2026-11-24T18:41:00Z"
+      "$date": "2026-11-24T13:11:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-24T18:41:00Z"
+      "$date": "2026-11-24T13:11:00Z"
     }
   },
   {
@@ -25950,15 +25950,15 @@
       "Kaishore Guggulu"
     ],
     "advice": "Walk 30 minutes daily",
-    "followUpDate": "2026-12-18",
+    "followUpDate": "2026-12-17",
     "_id": {
-      "$oid": "6b0945a847040eff40688f6f"
+      "$oid": "6b0962802d3e26fb3ae182e7"
     },
     "createdAt": {
-      "$date": "2026-11-24T14:37:00Z"
+      "$date": "2026-11-24T09:07:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-24T14:37:00Z"
+      "$date": "2026-11-24T09:07:00Z"
     }
   },
   {
@@ -26117,15 +26117,15 @@
       "Arogyavardhini Vati"
     ],
     "advice": "Sleep before 11 PM",
-    "followUpDate": "2026-12-10",
+    "followUpDate": "2026-12-09",
     "_id": {
-      "$oid": "6b0945a847040eff40688f70"
+      "$oid": "6b0962802d3e26fb3ae182e8"
     },
     "createdAt": {
-      "$date": "2026-11-24T17:30:00Z"
+      "$date": "2026-11-24T12:00:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-24T17:30:00Z"
+      "$date": "2026-11-24T12:00:00Z"
     }
   },
   {
@@ -26258,15 +26258,15 @@
       "Shatavari Churna"
     ],
     "advice": "Walk 30 minutes daily",
-    "followUpDate": "2026-12-27",
+    "followUpDate": "2026-12-26",
     "_id": {
-      "$oid": "6b0945a847040eff40688f71"
+      "$oid": "6b0962802d3e26fb3ae182e9"
     },
     "createdAt": {
-      "$date": "2026-11-24T13:27:00Z"
+      "$date": "2026-11-24T07:57:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-24T13:27:00Z"
+      "$date": "2026-11-24T07:57:00Z"
     }
   },
   {
@@ -26424,15 +26424,15 @@
       "Triphala Churna"
     ],
     "advice": "Sleep before 11 PM",
-    "followUpDate": "2026-12-15",
+    "followUpDate": "2026-12-14",
     "_id": {
-      "$oid": "6b0945a847040eff40688f72"
+      "$oid": "6b0962802d3e26fb3ae182ea"
     },
     "createdAt": {
-      "$date": "2026-11-25T15:35:00Z"
+      "$date": "2026-11-25T10:05:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-25T15:35:00Z"
+      "$date": "2026-11-25T10:05:00Z"
     }
   },
   {
@@ -26567,15 +26567,15 @@
       "Triphala Churna"
     ],
     "advice": "Sleep before 11 PM",
-    "followUpDate": "2026-12-23",
+    "followUpDate": "2026-12-22",
     "_id": {
-      "$oid": "6b0945a847040eff40688f73"
+      "$oid": "6b0962802d3e26fb3ae182eb"
     },
     "createdAt": {
-      "$date": "2026-11-25T20:42:00Z"
+      "$date": "2026-11-25T15:12:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-25T20:42:00Z"
+      "$date": "2026-11-25T15:12:00Z"
     }
   },
   {
@@ -26734,15 +26734,15 @@
       "Brahmi Vati"
     ],
     "advice": "Light diet, avoid fried food",
-    "followUpDate": "2026-12-05",
+    "followUpDate": "2026-12-04",
     "_id": {
-      "$oid": "6b0945a847040eff40688f74"
+      "$oid": "6b0962802d3e26fb3ae182ec"
     },
     "createdAt": {
-      "$date": "2026-11-25T15:12:00Z"
+      "$date": "2026-11-25T09:42:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-25T15:12:00Z"
+      "$date": "2026-11-25T09:42:00Z"
     }
   },
   {
@@ -26927,15 +26927,15 @@
       "Chyawanprash"
     ],
     "advice": "Warm water through the day",
-    "followUpDate": "2026-12-22",
+    "followUpDate": "2026-12-21",
     "_id": {
-      "$oid": "6b0945a847040eff40688f75"
+      "$oid": "6b0962802d3e26fb3ae182ed"
     },
     "createdAt": {
-      "$date": "2026-11-25T17:03:00Z"
+      "$date": "2026-11-25T11:33:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-25T17:03:00Z"
+      "$date": "2026-11-25T11:33:00Z"
     }
   },
   {
@@ -27067,15 +27067,15 @@
       "Mahasudarshan Churna"
     ],
     "advice": "Walk 30 minutes daily",
-    "followUpDate": "2026-12-17",
+    "followUpDate": "2026-12-16",
     "_id": {
-      "$oid": "6b0945a847040eff40688f76"
+      "$oid": "6b0962802d3e26fb3ae182ee"
     },
     "createdAt": {
-      "$date": "2026-11-25T10:21:00Z"
+      "$date": "2026-11-25T04:51:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-25T10:21:00Z"
+      "$date": "2026-11-25T04:51:00Z"
     }
   },
   {
@@ -27206,15 +27206,15 @@
       "Mahasudarshan Churna"
     ],
     "advice": "Light diet, avoid fried food",
-    "followUpDate": "2026-12-15",
+    "followUpDate": "2026-12-14",
     "_id": {
-      "$oid": "6b0945a847040eff40688f77"
+      "$oid": "6b0962802d3e26fb3ae182ef"
     },
     "createdAt": {
-      "$date": "2026-11-25T15:14:00Z"
+      "$date": "2026-11-25T09:44:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-25T15:14:00Z"
+      "$date": "2026-11-25T09:44:00Z"
     }
   },
   {
@@ -27397,15 +27397,15 @@
       "Chyawanprash"
     ],
     "advice": "Walk 30 minutes daily",
-    "followUpDate": "2026-12-15",
+    "followUpDate": "2026-12-14",
     "_id": {
-      "$oid": "6b0945a847040eff40688f78"
+      "$oid": "6b0962802d3e26fb3ae182f0"
     },
     "createdAt": {
-      "$date": "2026-11-25T17:17:00Z"
+      "$date": "2026-11-25T11:47:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-25T17:17:00Z"
+      "$date": "2026-11-25T11:47:00Z"
     }
   },
   {
@@ -27539,15 +27539,15 @@
       "Shatavari Churna"
     ],
     "advice": "Walk 30 minutes daily",
-    "followUpDate": "2026-12-27",
+    "followUpDate": "2026-12-26",
     "_id": {
-      "$oid": "6b0945a847040eff40688f79"
+      "$oid": "6b0962802d3e26fb3ae182f1"
     },
     "createdAt": {
-      "$date": "2026-11-25T19:17:00Z"
+      "$date": "2026-11-25T13:47:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-25T19:17:00Z"
+      "$date": "2026-11-25T13:47:00Z"
     }
   },
   {
@@ -27732,15 +27732,15 @@
       "Punarnava Mandur"
     ],
     "advice": "Warm water through the day",
-    "followUpDate": "2026-12-08",
+    "followUpDate": "2026-12-07",
     "_id": {
-      "$oid": "6b0945a847040eff40688f7a"
+      "$oid": "6b0962802d3e26fb3ae182f2"
     },
     "createdAt": {
-      "$date": "2026-11-25T15:06:00Z"
+      "$date": "2026-11-25T09:36:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-25T15:06:00Z"
+      "$date": "2026-11-25T09:36:00Z"
     }
   },
   {
@@ -27924,15 +27924,15 @@
       "Chyawanprash"
     ],
     "advice": "Sleep before 11 PM",
-    "followUpDate": "2026-12-16",
+    "followUpDate": "2026-12-15",
     "_id": {
-      "$oid": "6b0945a847040eff40688f7b"
+      "$oid": "6b0962802d3e26fb3ae182f3"
     },
     "createdAt": {
-      "$date": "2026-11-25T20:18:00Z"
+      "$date": "2026-11-25T14:48:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-25T20:18:00Z"
+      "$date": "2026-11-25T14:48:00Z"
     }
   },
   {
@@ -28091,15 +28091,15 @@
       "Kaishore Guggulu"
     ],
     "advice": "Walk 30 minutes daily",
-    "followUpDate": "2026-12-08",
+    "followUpDate": "2026-12-07",
     "_id": {
-      "$oid": "6b0945a847040eff40688f7c"
+      "$oid": "6b0962802d3e26fb3ae182f4"
     },
     "createdAt": {
-      "$date": "2026-11-26T16:23:00Z"
+      "$date": "2026-11-26T10:53:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-26T16:23:00Z"
+      "$date": "2026-11-26T10:53:00Z"
     }
   },
   {
@@ -28281,15 +28281,15 @@
       "Hingvastak Churna"
     ],
     "advice": "Light diet, avoid fried food",
-    "followUpDate": "2026-12-15",
+    "followUpDate": "2026-12-14",
     "_id": {
-      "$oid": "6b0945a847040eff40688f7d"
+      "$oid": "6b0962802d3e26fb3ae182f5"
     },
     "createdAt": {
-      "$date": "2026-11-26T10:47:00Z"
+      "$date": "2026-11-26T05:17:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-26T10:47:00Z"
+      "$date": "2026-11-26T05:17:00Z"
     }
   },
   {
@@ -28471,15 +28471,15 @@
       "Mahasudarshan Churna"
     ],
     "advice": "Warm water through the day",
-    "followUpDate": "2026-12-12",
+    "followUpDate": "2026-12-11",
     "_id": {
-      "$oid": "6b0945a847040eff40688f7e"
+      "$oid": "6b0962802d3e26fb3ae182f6"
     },
     "createdAt": {
-      "$date": "2026-11-26T17:03:00Z"
+      "$date": "2026-11-26T11:33:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-26T17:03:00Z"
+      "$date": "2026-11-26T11:33:00Z"
     }
   },
   {
@@ -28660,15 +28660,15 @@
       "Ashwagandha Churna"
     ],
     "advice": "Warm water through the day",
-    "followUpDate": "2026-12-18",
+    "followUpDate": "2026-12-17",
     "_id": {
-      "$oid": "6b0945a847040eff40688f7f"
+      "$oid": "6b0962802d3e26fb3ae182f7"
     },
     "createdAt": {
-      "$date": "2026-11-26T10:21:00Z"
+      "$date": "2026-11-26T04:51:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-26T10:21:00Z"
+      "$date": "2026-11-26T04:51:00Z"
     }
   },
   {
@@ -28800,15 +28800,15 @@
       "Hingvastak Churna"
     ],
     "advice": "Walk 30 minutes daily",
-    "followUpDate": "2026-12-10",
+    "followUpDate": "2026-12-09",
     "_id": {
-      "$oid": "6b0945a847040eff40688f80"
+      "$oid": "6b0962802d3e26fb3ae182f8"
     },
     "createdAt": {
-      "$date": "2026-11-26T17:25:00Z"
+      "$date": "2026-11-26T11:55:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-26T17:25:00Z"
+      "$date": "2026-11-26T11:55:00Z"
     }
   },
   {
@@ -28943,15 +28943,15 @@
       "Kaishore Guggulu"
     ],
     "advice": "Sleep before 11 PM",
-    "followUpDate": "2026-12-08",
+    "followUpDate": "2026-12-07",
     "_id": {
-      "$oid": "6b0945a847040eff40688f81"
+      "$oid": "6b0962802d3e26fb3ae182f9"
     },
     "createdAt": {
-      "$date": "2026-11-26T14:32:00Z"
+      "$date": "2026-11-26T09:02:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-26T14:32:00Z"
+      "$date": "2026-11-26T09:02:00Z"
     }
   },
   {
@@ -29134,15 +29134,15 @@
       "Dashmool Kwath"
     ],
     "advice": "Warm water through the day",
-    "followUpDate": "2026-12-20",
+    "followUpDate": "2026-12-19",
     "_id": {
-      "$oid": "6b0945a847040eff40688f82"
+      "$oid": "6b0962802d3e26fb3ae182fa"
     },
     "createdAt": {
-      "$date": "2026-11-26T15:17:00Z"
+      "$date": "2026-11-26T09:47:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-26T15:17:00Z"
+      "$date": "2026-11-26T09:47:00Z"
     }
   },
   {
@@ -29301,15 +29301,15 @@
       "Ashwagandha Churna"
     ],
     "advice": "Warm water through the day",
-    "followUpDate": "2026-12-16",
+    "followUpDate": "2026-12-15",
     "_id": {
-      "$oid": "6b0945a847040eff40688f83"
+      "$oid": "6b0962802d3e26fb3ae182fb"
     },
     "createdAt": {
-      "$date": "2026-11-26T18:16:00Z"
+      "$date": "2026-11-26T12:46:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-26T18:16:00Z"
+      "$date": "2026-11-26T12:46:00Z"
     }
   },
   {
@@ -29468,15 +29468,15 @@
       "Amla Churna"
     ],
     "advice": "Warm water through the day",
-    "followUpDate": "2026-12-06",
+    "followUpDate": "2026-12-05",
     "_id": {
-      "$oid": "6b0945a847040eff40688f84"
+      "$oid": "6b0962802d3e26fb3ae182fc"
     },
     "createdAt": {
-      "$date": "2026-11-26T12:35:00Z"
+      "$date": "2026-11-26T07:05:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-26T12:35:00Z"
+      "$date": "2026-11-26T07:05:00Z"
     }
   },
   {
@@ -29659,15 +29659,15 @@
       "Kanchanar Guggulu"
     ],
     "advice": "Warm water through the day",
-    "followUpDate": "2026-12-16",
+    "followUpDate": "2026-12-15",
     "_id": {
-      "$oid": "6b0945a847040eff40688f85"
+      "$oid": "6b0962802d3e26fb3ae182fd"
     },
     "createdAt": {
-      "$date": "2026-11-26T19:48:00Z"
+      "$date": "2026-11-26T14:18:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-26T19:48:00Z"
+      "$date": "2026-11-26T14:18:00Z"
     }
   },
   {
@@ -29801,15 +29801,15 @@
       "Kaishore Guggulu"
     ],
     "advice": "Walk 30 minutes daily",
-    "followUpDate": "2026-12-19",
+    "followUpDate": "2026-12-18",
     "_id": {
-      "$oid": "6b0945a847040eff40688f86"
+      "$oid": "6b0962802d3e26fb3ae182fe"
     },
     "createdAt": {
-      "$date": "2026-11-26T15:24:00Z"
+      "$date": "2026-11-26T09:54:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-26T15:24:00Z"
+      "$date": "2026-11-26T09:54:00Z"
     }
   },
   {
@@ -29941,15 +29941,15 @@
       "Yograj Guggulu"
     ],
     "advice": "Warm water through the day",
-    "followUpDate": "2026-12-23",
+    "followUpDate": "2026-12-22",
     "_id": {
-      "$oid": "6b0945a847040eff40688f87"
+      "$oid": "6b0962802d3e26fb3ae182ff"
     },
     "createdAt": {
-      "$date": "2026-11-27T09:38:00Z"
+      "$date": "2026-11-27T04:08:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-27T09:38:00Z"
+      "$date": "2026-11-27T04:08:00Z"
     }
   },
   {
@@ -30105,15 +30105,15 @@
       "Dashmool Kwath"
     ],
     "advice": "Walk 30 minutes daily",
-    "followUpDate": "2026-12-24",
+    "followUpDate": "2026-12-23",
     "_id": {
-      "$oid": "6b0945a847040eff40688f88"
+      "$oid": "6b0962802d3e26fb3ae18300"
     },
     "createdAt": {
-      "$date": "2026-11-27T10:41:00Z"
+      "$date": "2026-11-27T05:11:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-27T10:41:00Z"
+      "$date": "2026-11-27T05:11:00Z"
     }
   },
   {
@@ -30229,15 +30229,15 @@
     "medicineGiven": false,
     "medicinesGiven": [],
     "advice": "Light diet, avoid fried food",
-    "followUpDate": "2026-12-06",
+    "followUpDate": "2026-12-05",
     "_id": {
-      "$oid": "6b0945a847040eff40688f89"
+      "$oid": "6b0962802d3e26fb3ae18301"
     },
     "createdAt": {
-      "$date": "2026-11-27T11:35:00Z"
+      "$date": "2026-11-27T06:05:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-27T11:35:00Z"
+      "$date": "2026-11-27T06:05:00Z"
     },
     "givenMedicines": []
   },
@@ -30355,15 +30355,15 @@
     "medicineGiven": false,
     "medicinesGiven": [],
     "advice": "Sleep before 11 PM",
-    "followUpDate": "2026-12-05",
+    "followUpDate": "2026-12-04",
     "_id": {
-      "$oid": "6b0945a847040eff40688f8a"
+      "$oid": "6b0962802d3e26fb3ae18302"
     },
     "createdAt": {
-      "$date": "2026-11-27T12:46:00Z"
+      "$date": "2026-11-27T07:16:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-27T12:46:00Z"
+      "$date": "2026-11-27T07:16:00Z"
     },
     "givenMedicines": []
   },
@@ -30388,13 +30388,13 @@
     "medicineGiven": false,
     "medicinesGiven": [],
     "_id": {
-      "$oid": "6b0945a847040eff40688f8b"
+      "$oid": "6b0962802d3e26fb3ae18303"
     },
     "createdAt": {
-      "$date": "2026-11-27T13:32:00Z"
+      "$date": "2026-11-27T08:02:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-27T13:32:00Z"
+      "$date": "2026-11-27T08:02:00Z"
     },
     "prescribedMedicines": [],
     "givenMedicines": []
@@ -30419,13 +30419,13 @@
     "medicineGiven": false,
     "medicinesGiven": [],
     "_id": {
-      "$oid": "6b0945a847040eff40688f8c"
+      "$oid": "6b0962802d3e26fb3ae18304"
     },
     "createdAt": {
-      "$date": "2026-11-27T14:44:00Z"
+      "$date": "2026-11-27T09:14:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-27T14:44:00Z"
+      "$date": "2026-11-27T09:14:00Z"
     },
     "prescribedMedicines": [],
     "givenMedicines": []
@@ -30451,13 +30451,13 @@
     "medicineGiven": false,
     "medicinesGiven": [],
     "_id": {
-      "$oid": "6b0945a847040eff40688f8d"
+      "$oid": "6b0962802d3e26fb3ae18305"
     },
     "createdAt": {
-      "$date": "2026-11-27T15:36:00Z"
+      "$date": "2026-11-27T10:06:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-27T15:36:00Z"
+      "$date": "2026-11-27T10:06:00Z"
     },
     "prescribedMedicines": [],
     "givenMedicines": []
@@ -30641,15 +30641,15 @@
       "Sitopaladi Churna"
     ],
     "advice": "Sleep before 11 PM",
-    "followUpDate": "2026-12-07",
+    "followUpDate": "2026-12-06",
     "_id": {
-      "$oid": "6b0945a847040eff40688f8e"
+      "$oid": "6b0962802d3e26fb3ae18306"
     },
     "createdAt": {
-      "$date": "2026-11-27T09:38:00Z"
+      "$date": "2026-11-27T04:08:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-27T09:38:00Z"
+      "$date": "2026-11-27T04:08:00Z"
     }
   },
   {
@@ -30781,15 +30781,15 @@
       "Triphala Churna"
     ],
     "advice": "Sleep before 11 PM",
-    "followUpDate": "2026-12-09",
+    "followUpDate": "2026-12-08",
     "_id": {
-      "$oid": "6b0945a847040eff40688f8f"
+      "$oid": "6b0962802d3e26fb3ae18307"
     },
     "createdAt": {
-      "$date": "2026-11-27T10:40:00Z"
+      "$date": "2026-11-27T05:10:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-27T10:40:00Z"
+      "$date": "2026-11-27T05:10:00Z"
     }
   },
   {
@@ -30906,15 +30906,15 @@
     "medicineGiven": false,
     "medicinesGiven": [],
     "advice": "Sleep before 11 PM",
-    "followUpDate": "2026-12-18",
+    "followUpDate": "2026-12-17",
     "_id": {
-      "$oid": "6b0945a847040eff40688f90"
+      "$oid": "6b0962802d3e26fb3ae18308"
     },
     "createdAt": {
-      "$date": "2026-11-27T11:15:00Z"
+      "$date": "2026-11-27T05:45:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-27T11:15:00Z"
+      "$date": "2026-11-27T05:45:00Z"
     },
     "givenMedicines": []
   },
@@ -31040,15 +31040,15 @@
     "medicineGiven": false,
     "medicinesGiven": [],
     "advice": "Warm water through the day",
-    "followUpDate": "2026-12-14",
+    "followUpDate": "2026-12-13",
     "_id": {
-      "$oid": "6b0945a847040eff40688f91"
+      "$oid": "6b0962802d3e26fb3ae18309"
     },
     "createdAt": {
-      "$date": "2026-11-27T12:49:00Z"
+      "$date": "2026-11-27T07:19:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-27T12:49:00Z"
+      "$date": "2026-11-27T07:19:00Z"
     },
     "givenMedicines": []
   },
@@ -31073,13 +31073,13 @@
     "medicineGiven": false,
     "medicinesGiven": [],
     "_id": {
-      "$oid": "6b0945a847040eff40688f92"
+      "$oid": "6b0962802d3e26fb3ae1830a"
     },
     "createdAt": {
-      "$date": "2026-11-27T13:35:00Z"
+      "$date": "2026-11-27T08:05:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-27T13:35:00Z"
+      "$date": "2026-11-27T08:05:00Z"
     },
     "prescribedMedicines": [],
     "givenMedicines": []
@@ -31104,13 +31104,13 @@
     "medicineGiven": false,
     "medicinesGiven": [],
     "_id": {
-      "$oid": "6b0945a847040eff40688f93"
+      "$oid": "6b0962802d3e26fb3ae1830b"
     },
     "createdAt": {
-      "$date": "2026-11-27T14:37:00Z"
+      "$date": "2026-11-27T09:07:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-27T14:37:00Z"
+      "$date": "2026-11-27T09:07:00Z"
     },
     "prescribedMedicines": [],
     "givenMedicines": []
@@ -31136,13 +31136,13 @@
     "medicineGiven": false,
     "medicinesGiven": [],
     "_id": {
-      "$oid": "6b0945a847040eff40688f94"
+      "$oid": "6b0962802d3e26fb3ae1830c"
     },
     "createdAt": {
-      "$date": "2026-11-27T15:35:00Z"
+      "$date": "2026-11-27T10:05:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-27T15:35:00Z"
+      "$date": "2026-11-27T10:05:00Z"
     },
     "prescribedMedicines": [],
     "givenMedicines": []
@@ -31280,15 +31280,15 @@
       "Triphala Churna"
     ],
     "advice": "Light diet, avoid fried food",
-    "followUpDate": "2026-12-07",
+    "followUpDate": "2026-12-06",
     "_id": {
-      "$oid": "6b0945a847040eff40688f95"
+      "$oid": "6b0962802d3e26fb3ae1830d"
     },
     "createdAt": {
-      "$date": "2026-11-27T09:22:00Z"
+      "$date": "2026-11-27T03:52:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-27T09:22:00Z"
+      "$date": "2026-11-27T03:52:00Z"
     }
   },
   {
@@ -31447,15 +31447,15 @@
       "Chyawanprash"
     ],
     "advice": "Light diet, avoid fried food",
-    "followUpDate": "2026-12-11",
+    "followUpDate": "2026-12-10",
     "_id": {
-      "$oid": "6b0945a847040eff40688f96"
+      "$oid": "6b0962802d3e26fb3ae1830e"
     },
     "createdAt": {
-      "$date": "2026-11-27T10:16:00Z"
+      "$date": "2026-11-27T04:46:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-27T10:16:00Z"
+      "$date": "2026-11-27T04:46:00Z"
     }
   },
   {
@@ -31560,15 +31560,15 @@
     "medicineGiven": false,
     "medicinesGiven": [],
     "advice": "Walk 30 minutes daily",
-    "followUpDate": "2026-12-11",
+    "followUpDate": "2026-12-10",
     "_id": {
-      "$oid": "6b0945a847040eff40688f97"
+      "$oid": "6b0962802d3e26fb3ae1830f"
     },
     "createdAt": {
-      "$date": "2026-11-27T11:16:00Z"
+      "$date": "2026-11-27T05:46:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-27T11:16:00Z"
+      "$date": "2026-11-27T05:46:00Z"
     },
     "givenMedicines": []
   },
@@ -31685,15 +31685,15 @@
     "medicineGiven": false,
     "medicinesGiven": [],
     "advice": "Sleep before 11 PM",
-    "followUpDate": "2026-12-22",
+    "followUpDate": "2026-12-21",
     "_id": {
-      "$oid": "6b0945a847040eff40688f98"
+      "$oid": "6b0962802d3e26fb3ae18310"
     },
     "createdAt": {
-      "$date": "2026-11-27T12:15:00Z"
+      "$date": "2026-11-27T06:45:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-27T12:15:00Z"
+      "$date": "2026-11-27T06:45:00Z"
     },
     "givenMedicines": []
   },
@@ -31718,13 +31718,13 @@
     "medicineGiven": false,
     "medicinesGiven": [],
     "_id": {
-      "$oid": "6b0945a847040eff40688f99"
+      "$oid": "6b0962802d3e26fb3ae18311"
     },
     "createdAt": {
-      "$date": "2026-11-27T13:36:00Z"
+      "$date": "2026-11-27T08:06:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-27T13:36:00Z"
+      "$date": "2026-11-27T08:06:00Z"
     },
     "prescribedMedicines": [],
     "givenMedicines": []
@@ -31749,13 +31749,13 @@
     "medicineGiven": false,
     "medicinesGiven": [],
     "_id": {
-      "$oid": "6b0945a847040eff40688f9a"
+      "$oid": "6b0962802d3e26fb3ae18312"
     },
     "createdAt": {
-      "$date": "2026-11-27T14:49:00Z"
+      "$date": "2026-11-27T09:19:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-27T14:49:00Z"
+      "$date": "2026-11-27T09:19:00Z"
     },
     "prescribedMedicines": [],
     "givenMedicines": []
@@ -31781,13 +31781,13 @@
     "medicineGiven": false,
     "medicinesGiven": [],
     "_id": {
-      "$oid": "6b0945a847040eff40688f9b"
+      "$oid": "6b0962802d3e26fb3ae18313"
     },
     "createdAt": {
-      "$date": "2026-11-27T15:37:00Z"
+      "$date": "2026-11-27T10:07:00Z"
     },
     "updatedAt": {
-      "$date": "2026-11-27T15:37:00Z"
+      "$date": "2026-11-27T10:07:00Z"
     },
     "prescribedMedicines": [],
     "givenMedicines": []

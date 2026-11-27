@@ -17,7 +17,7 @@
  * Dates are relative to the day it runs ("today" data for receptionist, doctor and
  * pharmacist queues), so re-run it to refresh the demo.
  */
-process.env.TZ = "UTC"; // Match Render, where the API computes day boundaries in UTC
+import "../config/timezone"; // same time zone as the API (default Asia/Kolkata)
 
 import mongoose, { Types } from "mongoose";
 import dotenv from "dotenv";

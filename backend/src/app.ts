@@ -1,3 +1,4 @@
+import "./config/timezone"; // must stay first: sets process time zone
 import express, { Application } from "express";
 import cors from "cors";
 import cookieParser from "cookie-parser";

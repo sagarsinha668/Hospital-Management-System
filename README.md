@@ -417,7 +417,7 @@ A missing field returns `400` with `{ "message": "..." }`.
 | Part | Platform | Settings |
 |---|---|---|
 | Frontend | Vercel ([live](https://hospital-management-system-phi-three.vercel.app/)) | Preset **Vite**, root `./`, output `dist`. Env: `VITE_API_URL=/api`. `vercel.json` serves `index.html` for client routes and proxies `/api/*` to Render, so the auth cookie stays first-party. |
-| Backend | Render (`https://hospital-management-system-hqnw.onrender.com`) | Root `backend/`, build `npm ci --include=dev && npm run build`, start `npm start`. Env: `NODE_ENV=production`, `MONGODB_URI`, `JWT_SECRET`, `JWT_EXPIRES_IN`. |
+| Backend | Render (`https://hospital-management-system-hqnw.onrender.com`) | Root `backend/`, build `npm ci --include=dev && npm run build`, start `npm start`. Env: `NODE_ENV=production`, `MONGODB_URI`, `JWT_SECRET`, `JWT_EXPIRES_IN`. Optional `APP_TIMEZONE` (default `Asia/Kolkata`): slot times and "today" are computed in this zone. |
 | Database | MongoDB Atlas | Network Access must allow Render (free Render instances have no fixed IP, so `0.0.0.0/0`). |
 
 If you change the Render URL, update the `/api` rewrite in `vercel.json`. `VITE_API_URL` is read at build time, so redeploy after changing it.
