@@ -320,6 +320,9 @@ SEED_STAFF_PASSWORD="<password for doctor, reception and pharmacy accounts>" \
 npm run seed -- --confirm-reset
 ```
 
+> [!TIP]
+> `querySrv ECONNREFUSED _mongodb._tcp...mongodb.net` means your network's DNS refused the SRV lookup that `mongodb+srv://` needs. Atlas IP access is not the cause. Add `DNS_SERVERS=8.8.8.8,1.1.1.1` to `backend/.env` (local only) and run again.
+
 Accounts created: your admin, `viewer@gmail.com` / `viewer@123` (read-only demo), `reception@hms.demo`, `pharmacy@hms.demo` and 10 doctors (`<first>.<last>@hms.demo`).
 
 **Option B: import the JSON in `backend/pmsSeed/`**

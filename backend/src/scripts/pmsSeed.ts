@@ -33,6 +33,7 @@ import { Visit } from "../models/Visit";
 import { Token } from "../models/Token";
 import Lead from "../models/Lead";
 import { hashPassword } from "../utils/passwordHash";
+import { applyDnsOverride } from "../utils/dnsOverride";
 import { randomBytes } from "crypto";
 import fs from "fs";
 import path from "path";
@@ -187,6 +188,7 @@ async function main() {
 
   const models = [Hospital, User, Medicine, Metadata, Patient, SlotWindow, SlotLock, Appointment, Visit, Token, Lead];
   if (!DRY_RUN) {
+    applyDnsOverride();
     await mongoose.connect(uri);
     console.log(`Connected to ${mongoose.connection.name}. Resetting collections...`);
     for (const m of models) await (m as mongoose.Model<any>).deleteMany({});

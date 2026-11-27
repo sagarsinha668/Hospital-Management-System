@@ -1,8 +1,10 @@
 import mongoose from "mongoose";
 import { env } from "./env";
+import { applyDnsOverride } from "../utils/dnsOverride";
 
 export const connectDB = async (): Promise<void> => {
   try {
+    applyDnsOverride();
     const conn = await mongoose.connect(env.MONGODB_URI as string, {
       autoIndex: true,
     });
