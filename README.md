@@ -344,7 +344,7 @@ mongoimport --uri "$MONGODB_URI" --collection users --file users.json --jsonArra
 
 In MongoDB Compass you can instead open each collection, choose **Add Data → Import JSON**, and select the matching file.
 
-Demo booking link: `/book?leadId=65d000000000000000000001`.
+Demo booking link: `/book?leadId=65d000000000000000000001`, or start fresh at `/book/start`.
 
 ---
 
@@ -408,6 +408,8 @@ curl -X POST https://hospital-management-system-phi-three.vercel.app/api/leads \
 
 A missing field returns `400` with `{ "message": "..." }`.
 
+Patients without a link can start at **`/book/start`**: a short form (name, mobile, email, health concern, optional city) that creates the lead and continues straight into the booking wizard. Visiting `/book` without a `leadId` redirects there.
+
 > [!IMPORTANT]
 > Use the returned `_id` to build the patient's personal booking link:
 > `https://hospital-management-system-phi-three.vercel.app/book?leadId=64f1a2b3c4d5e6f7a8b9c0d1`
@@ -424,7 +426,7 @@ A missing field returns `400` with `{ "message": "..." }`.
 | Backend | Render (`https://hospital-management-system-hqnw.onrender.com`) | Root `backend/`, build `npm ci --include=dev && npm run build`, start `npm start`. Env: `NODE_ENV=production`, `MONGODB_URI`, `JWT_SECRET`, `JWT_EXPIRES_IN`. Optional `APP_TIMEZONE` (default `Asia/Kolkata`): slot times and "today" are computed in this zone. |
 | Database | MongoDB Atlas | Network Access must allow Render (free Render instances have no fixed IP, so `0.0.0.0/0`). |
 
-**Keep-alive:** free Render services sleep after 15 minutes without requests. The backend pings its own `/api/health` every 14 minutes (`backend/src/utils/keepAlive.ts`, using Render's `RENDER_EXTERNAL_URL`), so it stays awake. Render's free plan includes 750 instance hours per month per workspace; one always-on service uses about 730, so keep other free services asleep or set `KEEPALIVE_DISABLED=true` on them.
+**Cold starts:** free Render services sleep after 15 minutes without requests and take about a minute to wake. The frontend polls `/api/health` on load; if the API does not answer within 2 seconds it shows a "server is starting" screen with a noughts-and-crosses game, and continues automatically once the API is up (`src/components/common/ServerWakeGate.tsx`).
 
 If you change the Render URL, update the `/api` rewrite in `vercel.json`. `VITE_API_URL` is read at build time, so redeploy after changing it.
 

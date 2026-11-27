@@ -1,8 +1,6 @@
+/* Full-width app root (the Vite starter's 1280px cap, 2rem padding and centred text are removed) */
 #root {
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: 2rem;
-  text-align: center;
+  min-height: 100vh;
 }
 
 .logo {

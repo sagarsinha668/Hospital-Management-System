@@ -15,7 +15,6 @@ import bookingRoutes from "./routes/bookingRoutes";
 import anylyticsRoutes from "./routes/analyticsRoutes";
 import pharmacistRoutes from "./routes/pharmacistRoutes";
 import { connectDB } from "./config/db";
-import { startKeepAlive, getKeepAliveStatus } from "./utils/keepAlive";
 
 const app: Application = express();
 const PORT = process.env.PORT || 3000;
@@ -30,13 +29,12 @@ app.use(
 app.use(cookieParser());
 app.use(express.json());
 
-// Health check: deploy verification and uptime pings (keeps free Render instances awake)
+// Health check: deploy verification; the frontend polls it to detect a sleeping free Render instance
 app.get("/api/health", (_req, res) => {
   res.json({
     status: "ok",
     timezone: process.env.TZ,
     serverTime: new Date().toString(),
-    keepAlive: getKeepAliveStatus(),
   });
 });
 
@@ -58,5 +56,4 @@ connectDB();
 
 app.listen(PORT, () => {
   console.log(`Server is running on http://localhost:${PORT}`);
-  startKeepAlive();
 });

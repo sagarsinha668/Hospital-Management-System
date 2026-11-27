@@ -84,7 +84,7 @@ export function DashboardLayout({
         onLogout={logout}
       />
       
-      <div className="pl-55">
+      <div className="pl-64">{/* matches the fixed w-64 sidebar */}
         {/* Header */}
         <header className="h-16 border-b bg-card px-6 flex items-center justify-between sticky top-0 z-10 shadow-sm">
           <div className="flex items-center gap-4">

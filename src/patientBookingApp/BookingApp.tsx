@@ -8,6 +8,7 @@ import SlotSelectionStep from './components/SlotSelectionStep';
 import DoctorSelectionStep from './components/DoctorSelectionStep';
 import PaymentStep from './components/PaymentStep';
 import SuccessStep from './components/SuccessStep';
+import LeadFormPage from './LeadFormPage';
 import { getLeadById, updateLeadStatus, type ILead, type PublicSlot, type SlotLockResult } from '@/services/api';
 import type { Hospital } from '@/services/mocks/hospitalData';
 import type { Doctor } from '@/services/mocks/doctorData';
@@ -53,8 +54,11 @@ const ErrorScreen = ({ message }: { message: string }) => (
     <div className="h-16 w-16 bg-red-50 rounded-full flex items-center justify-center mb-4">
       <span className="text-2xl">⚠️</span>
     </div>
-    <h3 className="text-xl font-bold mb-2">Access Denied</h3>
+    <h3 className="text-xl font-bold mb-2">We couldn't find your booking details</h3>
     <p>{message}</p>
+    <a href="/book/start" className="mt-4 inline-flex items-center rounded-lg px-4 py-2 text-sm font-semibold text-white" style={{ background: 'var(--gradient-ayurveda)' }}>
+      Start a new booking
+    </a>
   </div>
 );
 
@@ -332,6 +336,8 @@ const LeadGuardWithContext = () => {
     fetchLead();
   }, [leadId]);
 
+  // No lead yet: collect details first
+  if (!leadId) return <Navigate to="/book/start" replace />;
   if (loading) return <LoadingScreen message="Loading..." />;
   if (error) return <ErrorScreen message={error} />;
 
@@ -368,6 +374,7 @@ const IndexRedirect = () => {
 const BookingApp: React.FC = () => {
   return (
     <Routes>
+      <Route path="start" element={<LeadFormPage />} />
       <Route element={<LeadGuardWithContext />}>
         <Route path="/" element={<IndexRedirect />} />
         <Route path="type" element={<TypePage />} />

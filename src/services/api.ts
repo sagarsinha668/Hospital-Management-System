@@ -613,12 +613,13 @@ export const getCurrentUser = async (): Promise<any> => {
     localStorage.setItem('auth_user', JSON.stringify(data.user));
     return data;
   } catch (error: any) {
-    // Server answered (401/403, bad payload): the session is invalid, drop the cache.
-    if (error.response || !error.isAxiosError) {
+    // Server rejected the session (401/403) or answered with a bad payload: drop the cache.
+    const status = error.response?.status;
+    if (status === 401 || status === 403 || !error.isAxiosError) {
       clearAuthCache();
       throw error;
     }
-    // Backend unreachable (network error): fall back to the cached user.
+    // Backend unreachable, waking up or erroring (network error, 5xx): keep the cached user.
     const saved = localStorage.getItem('auth_user');
     if (saved) {
       try {
@@ -962,35 +963,36 @@ export interface ILead {
   isConverted: boolean;
 }
 
-export const SEEDED_DEMO_LEAD_ID = '65d000000000000000000001';
-const DEMO_LEAD_CACHE_KEY = 'demo_lead_id';
+export interface NewLead {
+  name: string;
+  email: string;
+  phoneNumber: string;
+  city: string;
+  healthIssue: string;
+}
+
+/** Creates a lead (public endpoint) and returns its id for the booking link. */
+export const createLead = async (lead: NewLead): Promise<string> => {
+  if (USE_MOCK) {
+    await delay(400);
+    return '65d000000000000000000001';
+  }
+  const response = await api.post('/leads', lead);
+  return response.data._id;
+};
 
 /**
- * Lead id for the "Try Appointment Booking" demo button. Uses the seeded demo lead when it
- * exists, otherwise a lead this browser created before, otherwise creates one, so the demo
- * works even on an unseeded database.
+ * True when the API answers. Used to detect a sleeping free-tier backend.
+ * Mock mode has no backend, so it is always "up".
  */
-export const getDemoLeadId = async (): Promise<string> => {
-  if (USE_MOCK) return SEEDED_DEMO_LEAD_ID;
-  let cached: string | null = null;
-  try { cached = localStorage.getItem(DEMO_LEAD_CACHE_KEY); } catch { /* storage blocked */ }
-  for (const id of [SEEDED_DEMO_LEAD_ID, cached]) {
-    if (!id) continue;
-    try {
-      await api.get(`/leads/${id}`);
-      return id;
-    } catch { /* not found, try next */ }
+export const checkServerHealth = async (timeoutMs = 10000): Promise<boolean> => {
+  if (USE_MOCK) return true;
+  try {
+    const response = await api.get('/health', { timeout: timeoutMs });
+    return response.data?.status === 'ok';
+  } catch {
+    return false;
   }
-  const response = await api.post('/leads', {
-    name: 'Demo Visitor',
-    email: 'demo.visitor@example.com',
-    phoneNumber: '9800000000',
-    city: 'Pune',
-    healthIssue: 'Exploring the booking demo',
-  });
-  const id: string = response.data._id;
-  try { localStorage.setItem(DEMO_LEAD_CACHE_KEY, id); } catch { /* storage blocked */ }
-  return id;
 };
 
 export const getLeadById = async (id: string): Promise<ILead> => {
