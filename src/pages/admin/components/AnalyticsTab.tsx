@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useCallback, useEffect, useState } from 'react';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
@@ -23,11 +23,24 @@ import toast from 'react-hot-toast';
 
 type AnalysisMode = 'hospitals' | 'diseases' | 'treatments' | null;
 
+// yyyy-mm-dd in the browser's local time (toISOString would shift to UTC and can give yesterday)
+const toInputDate = (d: Date) =>
+  `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+const daysAgo = (n: number) => {
+  const d = new Date();
+  d.setDate(d.getDate() - n);
+  return d;
+};
+// Full local-day boundaries, so the end date includes that whole day
+const rangeStart = (day: string) => new Date(`${day}T00:00:00`).toISOString();
+const rangeEnd = (day: string) => new Date(`${day}T23:59:59.999`).toISOString();
+
 const AnalyticsTab: React.FC = () => {
-  const [startDate, setStartDate] = useState('');
-  const [endDate, setEndDate] = useState('');
+  // Default: last 30 days, Hospital Ranking selected and loaded on open
+  const [startDate, setStartDate] = useState(() => toInputDate(daysAgo(29)));
+  const [endDate, setEndDate] = useState(() => toInputDate(new Date()));
   const [loading, setLoading] = useState(false);
-  const [activeMode, setActiveMode] = useState<AnalysisMode>(null);
+  const [activeMode, setActiveMode] = useState<AnalysisMode>('hospitals');
   const [results, setResults] = useState<{
     hospitals: HospitalAnalytics[];
     diseases: FrequencyAnalytics[];
@@ -40,33 +53,52 @@ const AnalyticsTab: React.FC = () => {
 
   const [lastAnalysis, setLastAnalysis] = useState<AnalysisMode>(null);
 
-  const runAnalysis = async (mode: AnalysisMode) => {
+  const runAnalysis = useCallback(async (mode: AnalysisMode) => {
+    if (!mode) return;
     if (!startDate || !endDate) {
       toast.error('Please select a date range first');
+      return;
+    }
+    if (startDate > endDate) {
+      toast.error('Start date cannot be after end date');
       return;
     }
 
     setLoading(true);
     setActiveMode(mode);
+    const from = rangeStart(startDate);
+    const to = rangeEnd(endDate);
     try {
       if (mode === 'hospitals') {
-        const data = await getHospitalAnalytics(startDate, endDate);
+        const data = await getHospitalAnalytics(from, to);
         setResults(prev => ({ ...prev, hospitals: data }));
       } else if (mode === 'diseases') {
-        const data = await getDiseaseAnalytics(startDate, endDate);
+        const data = await getDiseaseAnalytics(from, to);
         setResults(prev => ({ ...prev, diseases: data }));
       } else if (mode === 'treatments') {
-        const data = await getTreatmentAnalytics(startDate, endDate);
+        const data = await getTreatmentAnalytics(from, to);
         setResults(prev => ({ ...prev, treatments: data }));
       }
       setLastAnalysis(mode);
-      toast.success(`${mode.charAt(0).toUpperCase() + mode.slice(1)} analysis complete`);
-    } catch (error) {
+    } catch {
       toast.error('Analysis failed');
     } finally {
       setLoading(false);
     }
-  };
+  }, [startDate, endDate]);
+
+  // Load the selected analysis on open and whenever the date range changes
+  useEffect(() => {
+    runAnalysis(activeMode ?? 'hospitals');
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [startDate, endDate]);
+
+  const emptyState = (message: string) => (
+    <div className="flex flex-col items-center justify-center py-16 text-muted-foreground border-2 border-dashed rounded-xl">
+      <BarChart className="h-10 w-10 mb-3 opacity-20" />
+      <p>{message}</p>
+    </div>
+  );
 
   const renderAnalysis = () => {
     const mode = activeMode || lastAnalysis;
@@ -93,6 +125,7 @@ const AnalyticsTab: React.FC = () => {
             </h3>
             <span className="text-xs bg-muted px-2 py-1 rounded">Sorted by Visit Count</span>
           </div>
+          {results.hospitals.length === 0 && emptyState('No visits recorded in this date range.')}
           <div className="grid grid-cols-1 gap-4">
             {results.hospitals.map((h, i) => (
               <div key={i} className="flex items-center justify-between p-4 bg-card border rounded-lg hover:shadow-md transition-shadow">
@@ -130,6 +163,7 @@ const AnalyticsTab: React.FC = () => {
             </h3>
             <span className="text-xs bg-muted px-2 py-1 rounded">Sorted by Frequency</span>
           </div>
+          {data.length === 0 && emptyState(`No ${label.toLowerCase()} data in this date range.`)}
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
             {data.map((item, i) => (
               <Card key={i} className="overflow-hidden border-primary/5 hover:border-primary/20 transition-all">
@@ -149,7 +183,7 @@ const AnalyticsTab: React.FC = () => {
     }
   };
 
-  const today = new Date().toISOString().split('T')[0];
+  const today = toInputDate(new Date());
 
   return (
     <div className="space-y-6">
