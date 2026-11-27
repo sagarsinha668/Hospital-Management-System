@@ -2,6 +2,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Status-Active%20Development-brightgreen" alt="Status" />
+  <img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License: MIT" />
   <img src="https://img.shields.io/badge/Frontend-React%2019%20%7C%20Vite%20%7C%20TypeScript-61DAFB?logo=react" alt="React 19" />
   <img src="https://img.shields.io/badge/Backend-Node.js%20%7C%20Express%205%20%7C%20TypeScript-339933?logo=nodedotjs" alt="Node Express" />
   <img src="https://img.shields.io/badge/Database-MongoDB%20%7C%20Mongoose%209-47A248?logo=mongodb" alt="MongoDB" />
@@ -482,4 +483,4 @@ Contributions make the open-source community an incredible place to learn, inspi
 
 ## 📜 License
 
-No license has been granted. All rights reserved © 2026 Sagar Sinha. You may view the code and the live demo; reuse, modification or redistribution needs the author's written permission.
+Distributed under the **MIT License**. See [`LICENSE`](LICENSE) for details. © 2026 Sagar Sinha.
