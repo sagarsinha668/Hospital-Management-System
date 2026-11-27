@@ -15,6 +15,7 @@ import bookingRoutes from "./routes/bookingRoutes";
 import anylyticsRoutes from "./routes/analyticsRoutes";
 import pharmacistRoutes from "./routes/pharmacistRoutes";
 import { connectDB } from "./config/db";
+import { startKeepAlive } from "./utils/keepAlive";
 
 const app: Application = express();
 const PORT = process.env.PORT || 3000;
@@ -56,4 +57,5 @@ connectDB();
 
 app.listen(PORT, () => {
   console.log(`Server is running on http://localhost:${PORT}`);
+  startKeepAlive();
 });

@@ -424,6 +424,8 @@ A missing field returns `400` with `{ "message": "..." }`.
 | Backend | Render (`https://hospital-management-system-hqnw.onrender.com`) | Root `backend/`, build `npm ci --include=dev && npm run build`, start `npm start`. Env: `NODE_ENV=production`, `MONGODB_URI`, `JWT_SECRET`, `JWT_EXPIRES_IN`. Optional `APP_TIMEZONE` (default `Asia/Kolkata`): slot times and "today" are computed in this zone. |
 | Database | MongoDB Atlas | Network Access must allow Render (free Render instances have no fixed IP, so `0.0.0.0/0`). |
 
+**Keep-alive:** free Render services sleep after 15 minutes without requests. The backend pings its own `/api/health` every 14 minutes (`backend/src/utils/keepAlive.ts`, using Render's `RENDER_EXTERNAL_URL`), so it stays awake. Render's free plan includes 750 instance hours per month per workspace; one always-on service uses about 730, so keep other free services asleep or set `KEEPALIVE_DISABLED=true` on them.
+
 If you change the Render URL, update the `/api` rewrite in `vercel.json`. `VITE_API_URL` is read at build time, so redeploy after changing it.
 
 ---|---|---|
