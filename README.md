@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <strong>Live demo:</strong> <a href="https://open-hms.vercel.app/">open-hms.vercel.app</a>
+  <strong>Live demo:</strong> <a href="https://hospital-management-system-phi-three.vercel.app/">hospital-management-system-phi-three.vercel.app</a>
 </p>
 
 <p align="center">
@@ -246,8 +246,8 @@ flowchart TD
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/sagarsinha668/OpenHMS.git
-cd OpenHMS
+git clone https://github.com/sagarsinha668/Hospital-Management-System.git
+cd Hospital-Management-System
 ```
 
 ---
@@ -303,18 +303,24 @@ cd OpenHMS
 
 ---
 
-### 4. Seeding Test Data (Optional)
+### 4. Seeding Demo Data
 
-You can generate mock patients, hospitals, and visit history using the included generator:
+`backend/src/scripts/seedDemo.ts` rebuilds every collection with linked data (hospitals, users, doctors, medicines, metadata, patients, slots, appointments, visits, tokens, leads), using the same Mongoose schemas as the API. Dates are relative to the day it runs, so the receptionist, doctor and pharmacist queues all have entries for "today". Re-run it to refresh the demo.
 
 ```bash
-# Run python seed generator to produce mock JSON datasets
-python generate_seed.py
+cd backend
 
-# Import into MongoDB (using mongoimport)
-mongoimport --uri="mongodb://localhost:27017/openhms" --collection=patients --file=database_seed/patients.json --jsonArray
-mongoimport --uri="mongodb://localhost:27017/openhms" --collection=visits --file=database_seed/visits.json --jsonArray
+# 1. Check every document against the schemas (no database needed)
+SEED_ADMIN_EMAIL=admin@example.com SEED_ADMIN_PASSWORD=x SEED_STAFF_PASSWORD=y npm run seed -- --dry-run
+
+# 2. Wipe and seed the database (destructive)
+MONGODB_URI="<your connection string>" \
+SEED_ADMIN_EMAIL="<admin email>" SEED_ADMIN_PASSWORD="<admin password>" \
+SEED_STAFF_PASSWORD="<password for doctor, reception and pharmacy accounts>" \
+npm run seed -- --confirm-reset
 ```
+
+Accounts created: your admin, `viewer@gmail.com` / `viewer@123` (read-only demo), `reception@hms.demo`, `pharmacy@hms.demo` and 10 doctors (`<first>.<last>@hms.demo`). Demo booking link: `/book?leadId=65d000000000000000000001`.
 
 ---
 

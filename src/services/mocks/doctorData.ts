@@ -10,9 +10,10 @@ export interface Doctor {
   reviews: number;
 }
 
+// IDs match the doctor users created by backend/src/scripts/seedDemo.ts
 export const mockDoctors: Doctor[] = [
   {
-    id: 'DOC001',
+    id: '65b000000000000000000001',
     name: 'Dr. Sameer Khan',
     specialty: 'Ayurvedic Consultant',
     experience: '15+ Years',
@@ -23,7 +24,7 @@ export const mockDoctors: Doctor[] = [
     reviews: 120
   },
   {
-    id: 'DOC002',
+    id: '65b000000000000000000002',
     name: 'Dr. Anjali Verma',
     specialty: 'Panchakarma Specialist',
     experience: '10+ Years',
@@ -34,7 +35,7 @@ export const mockDoctors: Doctor[] = [
     reviews: 85
   },
   {
-    id: 'DOC003',
+    id: '65b000000000000000000003',
     name: 'Dr. Vikram Malhotra',
     specialty: 'Ayurvedic Dietician',
     experience: '8+ Years',
@@ -45,7 +46,7 @@ export const mockDoctors: Doctor[] = [
     reviews: 64
   },
   {
-    id: 'DOC004',
+    id: '65b000000000000000000004',
     name: 'Dr. Priya Sharma',
     specialty: 'Skin & Hair Expert',
     experience: '12+ Years',
@@ -56,7 +57,7 @@ export const mockDoctors: Doctor[] = [
     reviews: 150
   },
   {
-    id: 'DOC005',
+    id: '65b000000000000000000005',
     name: 'Dr. Rajesh Iyer',
     specialty: 'Joint & Bone Care',
     experience: '20+ Years',
@@ -67,7 +68,7 @@ export const mockDoctors: Doctor[] = [
     reviews: 210
   },
   {
-    id: 'DOC006',
+    id: '65b000000000000000000006',
     name: 'Dr. Sneha Reddy',
     specialty: 'Women\'s Health',
     experience: '9+ Years',
@@ -78,7 +79,7 @@ export const mockDoctors: Doctor[] = [
     reviews: 92
   },
   {
-    id: 'DOC007',
+    id: '65b000000000000000000007',
     name: 'Dr. Amit Trivedi',
     specialty: 'Stress & Anxiety',
     experience: '11+ Years',
@@ -89,7 +90,7 @@ export const mockDoctors: Doctor[] = [
     reviews: 78
   },
   {
-    id: 'DOC008',
+    id: '65b000000000000000000008',
     name: 'Dr. Kavita Joshi',
     specialty: 'Digestive Health',
     experience: '14+ Years',
@@ -100,7 +101,7 @@ export const mockDoctors: Doctor[] = [
     reviews: 115
   },
   {
-    id: 'DOC009',
+    id: '65b000000000000000000009',
     name: 'Dr. Manoj Gupta',
     specialty: 'Respiratory Care',
     experience: '16+ Years',
@@ -111,7 +112,7 @@ export const mockDoctors: Doctor[] = [
     reviews: 88
   },
   {
-    id: 'DOC010',
+    id: '65b00000000000000000000a',
     name: 'Dr. Meera Nair',
     specialty: 'Ayurvedic Neurology',
     experience: '18+ Years',

@@ -311,7 +311,7 @@ export const confirmBooking = async (data: ConfirmBookingData) => {
           amountPaid: amount,
           duration: duration,
           appointmentDate: slot.slotDate,
-          doctorId: doctorId ? new Types.ObjectId(doctorId) : undefined,
+          doctorId: doctorId && Types.ObjectId.isValid(doctorId) ? new Types.ObjectId(doctorId) : undefined,
           doctorName,
           slotWindowId: slot._id,
           slotNumber: slot.slotNumber,

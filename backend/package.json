@@ -6,7 +6,8 @@
   "scripts": {
     "start": "node dist/app.js",
     "build": "npx tsc",
-    "dev": "ts-node-dev --respawn --transpile-only src/app.ts"
+    "dev": "ts-node-dev --respawn --transpile-only src/app.ts",
+    "seed": "ts-node src/scripts/seedDemo.ts"
   },
   "compilerOptions": {
     "strict": false,

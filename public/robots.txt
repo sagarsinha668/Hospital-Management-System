@@ -3,4 +3,4 @@ Allow: /
 Allow: /login
 Allow: /book
 
-Sitemap: https://open-hms.vercel.app/sitemap.xml
+Sitemap: https://hospital-management-system-phi-three.vercel.app/sitemap.xml

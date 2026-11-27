@@ -59,7 +59,7 @@ It supports:
 | **Viewer** | Auditor / Read-Only user: can view all 4 dashboards but cannot create, edit, or delete any data |
 | **Patient** (public) | Book an appointment online via a public booking widget without login |
 
-The system is deployed with the backend on **Render** (`https://openhms.onrender.com`) and the frontend on **Vercel** (`https://open-hms.vercel.app`).
+The system is deployed with the backend on **Render** (`https://hospital-management-system-hqnw.onrender.com`) and the frontend on **Vercel** (`https://hospital-management-system-phi-three.vercel.app`).
 
 ---
 
@@ -607,7 +607,7 @@ Step 7: Success
 
 Central module for all HTTP calls. Uses environment variable:
 ```ts
-const API_URL = import.meta.env.VITE_API_URL || 'https://openhms.onrender.com/api';
+const API_URL = import.meta.env.VITE_API_URL || 'https://hospital-management-system-hqnw.onrender.com/api';
 const USE_MOCK = !API_URL;
 ```
 
@@ -822,7 +822,7 @@ Hospital ──(1:N)──► SlotWindow ──(1:N)──► SlotLock
 
 | Variable | Default | Description |
 |---|---|---|
-| `VITE_API_URL` | `https://openhms.onrender.com/api` | Backend API base URL |
+| `VITE_API_URL` | `https://hospital-management-system-hqnw.onrender.com/api` | Backend API base URL |
 
 > If `VITE_API_URL` is empty/undefined → `USE_MOCK = true` → all API calls use in-memory mock data.
 

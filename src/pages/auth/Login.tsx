@@ -17,9 +17,14 @@ import {
   CheckCircle2,
   Stethoscope,
   Building2,
-  Package
+  Package,
+  CalendarCheck,
+  ExternalLink
 } from 'lucide-react';
 import toast from 'react-hot-toast';
+
+// Seeded by backend/src/scripts/seedDemo.ts so visitors can walk through patient booking
+const DEMO_BOOKING_URL = '/book?leadId=65d000000000000000000001';
 import SEO from '@/components/common/SEO';
 
 const Login: React.FC = () => {
@@ -61,7 +66,7 @@ const Login: React.FC = () => {
         title="Sign In & Guest Demo Explorer"
         description="Sign in to OpenHMS Open Source Hospital Management System. Explore all 4 clinical and administrative dashboards with read-only viewer mode."
         keywords="open source hospital management system login, open source EMR login, open source clinic management demo, HMIS portal"
-        canonical="https://open-hms.vercel.app/login"
+        canonical="https://hospital-management-system-phi-three.vercel.app/login"
       />
       {/* Background Decorations */}
       <div className="absolute top-[-10%] right-[-10%] w-[45%] h-[45%] bg-primary/5 rounded-full blur-3xl animate-pulse"></div>
@@ -233,6 +238,23 @@ const Login: React.FC = () => {
               <Sparkles className="h-3.5 w-3.5 text-indigo-600" />
               Auto-fill Viewer Credentials
             </Button>
+
+            <div className="mt-3 rounded-lg border border-emerald-200 bg-emerald-50/80 p-2.5">
+              <p className="text-[11px] text-emerald-900 leading-relaxed mb-2">
+                <span className="font-semibold">Patient booking flow:</span> see how a lead books an appointment
+                (consultation type, hospital, doctor, slot, payment). No login needed.
+              </p>
+              <a
+                href={DEMO_BOOKING_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-full h-9 rounded-md bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs flex items-center justify-center gap-2 transition-colors"
+              >
+                <CalendarCheck className="h-3.5 w-3.5" />
+                Try Appointment Booking
+                <ExternalLink className="h-3 w-3" />
+              </a>
+            </div>
           </div>
         </div>
       </div>
