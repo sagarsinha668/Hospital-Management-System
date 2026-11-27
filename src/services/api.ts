@@ -962,6 +962,37 @@ export interface ILead {
   isConverted: boolean;
 }
 
+export const SEEDED_DEMO_LEAD_ID = '65d000000000000000000001';
+const DEMO_LEAD_CACHE_KEY = 'demo_lead_id';
+
+/**
+ * Lead id for the "Try Appointment Booking" demo button. Uses the seeded demo lead when it
+ * exists, otherwise a lead this browser created before, otherwise creates one, so the demo
+ * works even on an unseeded database.
+ */
+export const getDemoLeadId = async (): Promise<string> => {
+  if (USE_MOCK) return SEEDED_DEMO_LEAD_ID;
+  let cached: string | null = null;
+  try { cached = localStorage.getItem(DEMO_LEAD_CACHE_KEY); } catch { /* storage blocked */ }
+  for (const id of [SEEDED_DEMO_LEAD_ID, cached]) {
+    if (!id) continue;
+    try {
+      await api.get(`/leads/${id}`);
+      return id;
+    } catch { /* not found, try next */ }
+  }
+  const response = await api.post('/leads', {
+    name: 'Demo Visitor',
+    email: 'demo.visitor@example.com',
+    phoneNumber: '9800000000',
+    city: 'Pune',
+    healthIssue: 'Exploring the booking demo',
+  });
+  const id: string = response.data._id;
+  try { localStorage.setItem(DEMO_LEAD_CACHE_KEY, id); } catch { /* storage blocked */ }
+  return id;
+};
+
 export const getLeadById = async (id: string): Promise<ILead> => {
   if (USE_MOCK) {
     await delay(500);

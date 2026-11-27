@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { useAuth } from '../../context/AuthContext';
+import { getDemoLeadId, SEEDED_DEMO_LEAD_ID } from '@/services/api';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Card, CardHeader, CardTitle, CardDescription, CardContent, CardFooter } from '@/components/ui/card';
@@ -24,7 +25,6 @@ import {
 import toast from 'react-hot-toast';
 
 // Seeded by backend/src/scripts/seedDemo.ts so visitors can walk through patient booking
-const DEMO_BOOKING_URL = '/book?leadId=65d000000000000000000001';
 // Same-origin API (Vercel proxies /api to the backend), so this is the real public endpoint
 const LEAD_API_URL = `${typeof window !== 'undefined' ? window.location.origin : ''}/api/leads`;
 import SEO from '@/components/common/SEO';
@@ -35,6 +35,25 @@ const Login: React.FC = () => {
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [showPassword, setShowPassword] = useState(false);
   const { login } = useAuth();
+
+  const [openingDemo, setOpeningDemo] = useState(false);
+  const handleOpenBookingDemo = async (e: React.MouseEvent<HTMLAnchorElement>) => {
+    e.preventDefault();
+    // Open the tab synchronously so popup blockers allow it, then point it at the lead
+    const tab = window.open('', '_blank');
+    setOpeningDemo(true);
+    try {
+      const leadId = await getDemoLeadId();
+      const url = `/book?leadId=${leadId}`;
+      if (tab) tab.location.href = url;
+      else window.location.href = url;
+    } catch {
+      tab?.close();
+      toast.error('Booking demo is unavailable right now. Please try again.');
+    } finally {
+      setOpeningDemo(false);
+    }
+  };
 
   const handleFillDemo = (demoEmail: string, demoPass: string) => {
     setEmail(demoEmail);
@@ -247,13 +266,15 @@ const Login: React.FC = () => {
                 (consultation type, hospital, doctor, slot, payment). No login needed.
               </p>
               <a
-                href={DEMO_BOOKING_URL}
+                href={`/book?leadId=${SEEDED_DEMO_LEAD_ID}`}
+                onClick={handleOpenBookingDemo}
+                aria-busy={openingDemo}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full h-9 rounded-md bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs flex items-center justify-center gap-2 transition-colors"
               >
                 <CalendarCheck className="h-3.5 w-3.5" />
-                Try Appointment Booking
+                {openingDemo ? 'Opening…' : 'Try Appointment Booking'}
                 <ExternalLink className="h-3 w-3" />
               </a>
               <div className="mt-2.5 border-t border-emerald-200 pt-2 text-[11px] text-emerald-900 leading-relaxed">

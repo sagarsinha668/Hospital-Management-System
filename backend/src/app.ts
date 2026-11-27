@@ -29,6 +29,15 @@ app.use(
 app.use(cookieParser());
 app.use(express.json());
 
+// Health check: deploy verification and uptime pings (keeps free Render instances awake)
+app.get("/api/health", (_req, res) => {
+  res.json({
+    status: "ok",
+    timezone: process.env.TZ,
+    serverTime: new Date().toString(),
+  });
+});
+
 // Route mounting
 app.use("/api/users", userRoutes);
 app.use("/api/hospitals", hospitalRoutes);

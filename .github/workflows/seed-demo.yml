@@ -1,0 +1,40 @@
+# Rebuilds the demo database with backend/src/scripts/pmsSeed.ts.
+# Runs on GitHub's servers, so it works even when a local network blocks MongoDB Atlas.
+#
+# One-time setup: Settings > Secrets and variables > Actions > New repository secret
+#   MONGODB_URI, SEED_ADMIN_EMAIL, SEED_ADMIN_PASSWORD, SEED_STAFF_PASSWORD
+# Run: Actions > "Seed demo database" > Run workflow > type RESET.
+name: Seed demo database
+
+on:
+  workflow_dispatch:
+    inputs:
+      confirm:
+        description: 'Deletes ALL data in the database first. Type RESET to continue.'
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  seed:
+    if: ${{ inputs.confirm == 'RESET' }}
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: backend/package-lock.json
+      - run: npm ci --include=dev
+      - name: Seed
+        env:
+          MONGODB_URI: ${{ secrets.MONGODB_URI }}
+          SEED_ADMIN_EMAIL: ${{ secrets.SEED_ADMIN_EMAIL }}
+          SEED_ADMIN_PASSWORD: ${{ secrets.SEED_ADMIN_PASSWORD }}
+          SEED_STAFF_PASSWORD: ${{ secrets.SEED_STAFF_PASSWORD }}
+        run: npm run seed -- --confirm-reset

@@ -325,6 +325,10 @@ npm run seed -- --confirm-reset
 
 Accounts created: your admin, `viewer@gmail.com` / `viewer@123` (read-only demo), `reception@hms.demo`, `pharmacy@hms.demo` and 10 doctors (`<first>.<last>@hms.demo`).
 
+**Option A2: run the seed on GitHub** (no local setup, works when your network blocks Atlas)
+
+Add repository secrets `MONGODB_URI`, `SEED_ADMIN_EMAIL`, `SEED_ADMIN_PASSWORD`, `SEED_STAFF_PASSWORD` (Settings → Secrets and variables → Actions), then open **Actions → Seed demo database → Run workflow** and type `RESET`.
+
 **Option B: import the JSON in `backend/pmsSeed/`**
 
 The files are Extended JSON arrays (one per collection). They contain no admin account, and staff accounts have an unusable random password: keep your existing admin and set staff passwords from the admin panel. Their dates are fixed to the day they were exported; regenerate with `npm run seed -- --export pmsSeed`.
