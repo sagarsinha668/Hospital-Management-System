@@ -107,8 +107,8 @@ Designed to handle real-world clinical traffic, OpenHMS includes an advanced **s
 ### Utility & Database Seeding
 | Tool | Description |
 |---|---|
-| **Python 3** | Automated mock seed generation script (`generate_seed.py`) |
-| **JSON Seed Sets** | Pre-generated dummy datasets (`database_seed/patients.json`, `database_seed/visits.json`) |
+| **`pmsSeed.ts`** | Seed script that rebuilds every collection with linked demo data (`backend/src/scripts/pmsSeed.ts`) |
+| **`pmsSeed/` JSON** | Extended JSON export of the same data for `mongoimport` / MongoDB Compass (`backend/pmsSeed/`) |
 
 ---
 
@@ -199,12 +199,10 @@ flowchart TD
 │   │   ├── utils/                 # Password hashing, JWT, time helpers, nanoid
 │   │   ├── app.ts                 # Express application instantiation & route mounts
 │   │   └── server.ts              # Server lifecycle entry point
+│   │   ├── scripts/pmsSeed.ts     # Demo data seed (npm run seed)
+│   ├── pmsSeed/                   # Seed data as JSON, one file per collection
 │   ├── package.json
 │   └── tsconfig.json
-│
-├── database_seed/                 # Sample Seed Data
-│   ├── patients.json              # Mock patient records
-│   └── visits.json                # Mock clinical consultation visits
 │
 ├── src/                           # React 19 Frontend
 │   ├── components/                # Reusable UI & Layout components
@@ -225,7 +223,8 @@ flowchart TD
 │   ├── App.tsx                    # React root component with routing & toast providers
 │   └── main.tsx                   # DOM mounting point
 │
-├── generate_seed.py               # Python utility to generate random clinic seed data
+├── vercel.json                    # SPA fallback + /api proxy to the Render backend
+├── SECURITY.md                    # Security model and deployment checklist
 ├── index.html                     # HTML root template
 ├── package.json                   # Frontend dependencies
 ├── tailwind.config.js             # Tailwind CSS configuration
@@ -240,7 +239,6 @@ flowchart TD
 * **Node.js**: v18.0.0 or higher (v20+ recommended)
 * **npm** or **pnpm** / **yarn**
 * **MongoDB**: Local MongoDB instance or MongoDB Atlas cluster URI
-* **Python 3** (Optional): If you wish to run the database seed generator
 
 ---
 
@@ -305,31 +303,123 @@ cd Hospital-Management-System
 
 ### 4. Seeding Demo Data
 
-`backend/src/scripts/seedDemo.ts` rebuilds every collection with linked data (hospitals, users, doctors, medicines, metadata, patients, slots, appointments, visits, tokens, leads), using the same Mongoose schemas as the API. Dates are relative to the day it runs, so the receptionist, doctor and pharmacist queues all have entries for "today". Re-run it to refresh the demo.
+`backend/src/scripts/pmsSeed.ts` rebuilds every collection with linked data (hospitals, users, doctors, medicines, metadata, patients, slots, appointments, visits, tokens, leads) and validates each document against the same Mongoose schemas the API uses. Dates are relative to the day it runs, so the receptionist, doctor and pharmacist queues all have entries for "today". Re-run it to refresh the demo.
+
+**Option A: seed script (recommended)**
 
 ```bash
 cd backend
 
-# 1. Check every document against the schemas (no database needed)
+# Check every document against the schemas (no database needed)
 SEED_ADMIN_EMAIL=admin@example.com SEED_ADMIN_PASSWORD=x SEED_STAFF_PASSWORD=y npm run seed -- --dry-run
 
-# 2. Wipe and seed the database (destructive)
+# Wipe and seed the database (destructive)
 MONGODB_URI="<your connection string>" \
 SEED_ADMIN_EMAIL="<admin email>" SEED_ADMIN_PASSWORD="<admin password>" \
 SEED_STAFF_PASSWORD="<password for doctor, reception and pharmacy accounts>" \
 npm run seed -- --confirm-reset
 ```
 
-Accounts created: your admin, `viewer@gmail.com` / `viewer@123` (read-only demo), `reception@hms.demo`, `pharmacy@hms.demo` and 10 doctors (`<first>.<last>@hms.demo`). Demo booking link: `/book?leadId=65d000000000000000000001`.
+Accounts created: your admin, `viewer@gmail.com` / `viewer@123` (read-only demo), `reception@hms.demo`, `pharmacy@hms.demo` and 10 doctors (`<first>.<last>@hms.demo`).
+
+**Option B: import the JSON in `backend/pmsSeed/`**
+
+The files are Extended JSON arrays (one per collection). They contain no admin account, and staff accounts have an unusable random password: keep your existing admin and set staff passwords from the admin panel. Their dates are fixed to the day they were exported; regenerate with `npm run seed -- --export pmsSeed`.
+
+```bash
+cd backend/pmsSeed
+for c in hospitals medicines metadatas patients slotwindows appointments visits tokens leads; do
+  mongoimport --uri "$MONGODB_URI" --collection "$c" --file "$c.json" --jsonArray --drop
+done
+# users: upsert by email so your admin account is kept
+mongoimport --uri "$MONGODB_URI" --collection users --file users.json --jsonArray --mode=upsert --upsertFields=email
+```
+
+In MongoDB Compass you can instead open each collection, choose **Add Data → Import JSON**, and select the matching file.
+
+Demo booking link: `/book?leadId=65d000000000000000000001`.
 
 ---
 
 ## 📡 API Reference Overview
 
-The backend exposes structured RESTful endpoints under `/api`:
+All endpoints live under `/api`. In production the frontend calls them on its own origin (`https://hospital-management-system-phi-three.vercel.app/api/...`) and Vercel forwards them to the Render backend. Viewers can call every `GET` that their dashboards use, and are refused on any write.
 
-| Base Endpoint | Role / Auth | Description |
+| Endpoint | Access | Description |
 |---|---|---|
+| `POST /api/users/login` / `POST /api/users/logout` | Public | Sign in (sets an HTTP-only JWT cookie) / sign out |
+| `GET /api/users/me` | Logged in | Current user and roles |
+| `GET, POST /api/users`, `PUT /api/users/:userId`, `POST /api/users/:userId/change-password` | Admin | Staff management |
+| `GET /api/hospitals` | Public | List hospitals |
+| `POST /api/hospitals`, `PUT /api/hospitals/:hospitalId` | Admin | Create / update a hospital |
+| `POST /api/slots`, `GET /api/slots/hospital/:hospitalId`, `DELETE /api/slots/:slotId` | Admin | Generate and manage slot windows |
+| `GET /api/public/booking/slots/:hospitalId` | Public | Available slots for booking |
+| `POST /api/public/booking/slots/lock`, `POST /api/public/booking/confirm` | Public | Lock a slot, then confirm the booking |
+| `POST /api/leads` | Public | Create a lead (see Lead Generation API below) |
+| `GET /api/leads/:id`, `PATCH /api/leads/:id/status` | Public | Used by the booking flow |
+| `GET /api/leads/analysis/unconverted` | Admin | Missed leads |
+| `GET /api/appointments/today`, `PATCH /api/appointments/:appointmentId/check-in` | Receptionist, Admin | Front desk |
+| `GET /api/appointments/admin/all`, `/admin/analysis` | Admin | Upcoming appointments and analysis |
+| `GET /api/patients/:patientId`, `POST /api/patients` | Receptionist, Admin | Patient lookup and registration |
+| `POST /api/visits`, `POST /api/visits/offline` | Receptionist, Admin | Check in a booked or walk-in patient |
+| `GET /api/visits/today`, `/search`, `PUT /api/visits/:visitId` | Doctor, Admin | Doctor queue and consultation notes |
+| `GET /api/pharmacist/medicines`, `POST /api/pharmacist/give-medicine` | Admin | Inventory and dispensing |
+| `GET /api/metadata`, `PATCH /api/metadata` | Public read, Admin write | Diseases, treatments, symptoms, medicines lists |
+| `GET /api/analytics/hospitals`, `/diseases`, `/treatments` | Admin | Analytics |
+
+---
+
+## 📈 Lead Generation API
+
+For external systems (website forms, ad landing pages, CRMs) that send patient enquiries into the system.
+
+### Create a lead
+
+- **Endpoint**: `POST https://hospital-management-system-phi-three.vercel.app/api/leads`
+- **Content-Type**: `application/json`
+- **Auth**: none
+
+| Field | Type | Description | Required |
+| :--- | :--- | :--- | :--- |
+| `name` | `string` | Full name | Yes |
+| `email` | `string` | Email address | Yes |
+| `phoneNumber` | `string` | Contact phone number | Yes |
+| `city` | `string` | City of residence | Yes |
+| `healthIssue` | `string` | Short description of the health concern | Yes |
+
+```bash
+curl -X POST https://hospital-management-system-phi-three.vercel.app/api/leads \
+  -H "Content-Type: application/json" \
+  -d '{"name":"Amit Sharma","email":"amit.sharma@example.com","phoneNumber":"9876543210","city":"Lucknow","healthIssue":"Chronic Lower Back Pain"}'
+```
+
+**Success** (`201 Created`):
+
+```json
+{ "_id": "64f1a2b3c4d5e6f7a8b9c0d1" }
+```
+
+A missing field returns `400` with `{ "message": "..." }`.
+
+> [!IMPORTANT]
+> Use the returned `_id` to build the patient's personal booking link:
+> `https://hospital-management-system-phi-three.vercel.app/book?leadId=64f1a2b3c4d5e6f7a8b9c0d1`
+>
+> Opening `/api/leads` in a browser shows `Cannot GET /api/leads`. That is expected: the endpoint only accepts `POST`.
+
+---
+
+## ☁️ Deployment
+
+| Part | Platform | Settings |
+|---|---|---|
+| Frontend | Vercel ([live](https://hospital-management-system-phi-three.vercel.app/)) | Preset **Vite**, root `./`, output `dist`. Env: `VITE_API_URL=/api`. `vercel.json` serves `index.html` for client routes and proxies `/api/*` to Render, so the auth cookie stays first-party. |
+| Backend | Render (`https://hospital-management-system-hqnw.onrender.com`) | Root `backend/`, build `npm ci --include=dev && npm run build`, start `npm start`. Env: `NODE_ENV=production`, `MONGODB_URI`, `JWT_SECRET`, `JWT_EXPIRES_IN`. |
+| Database | MongoDB Atlas | Network Access must allow Render (free Render instances have no fixed IP, so `0.0.0.0/0`). |
+
+If you change the Render URL, update the `/api` rewrite in `vercel.json`. `VITE_API_URL` is read at build time, so redeploy after changing it.
+
+---|---|---|
 | `POST /api/users/login` | Public | Authenticates user and issues HTTP-only JWT cookie |
 | `POST /api/users/register` | Public / Admin | Registers new staff or user credentials |
 | `GET /api/users` | Admin | Fetches paginated staff users |
@@ -349,6 +439,8 @@ The backend exposes structured RESTful endpoints under `/api`:
 ---
 
 ## 🔒 Security & Best Practices
+
+See [`SECURITY.md`](SECURITY.md) for the full security model, known limitations and the deployment checklist.
 
 * **HTTP-Only Cookies**: Prevents client-side script access to JWT tokens, mitigating XSS attacks.
 * **Role-Based Guards**: Every private endpoint is validated through `authMiddleware` and `roleMiddleware`.

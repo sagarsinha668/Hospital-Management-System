@@ -1,0 +1,41 @@
+[
+  {
+    "name": "Ayurvedic Hospital - Pune",
+    "city": "Pune",
+    "_id": {
+      "$oid": "65a000000000000000000001"
+    },
+    "createdAt": {
+      "$date": "2026-11-27T08:56:08.352Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-27T08:56:08.352Z"
+    }
+  },
+  {
+    "name": "Wellness Center - Mumbai",
+    "city": "Mumbai",
+    "_id": {
+      "$oid": "65a000000000000000000002"
+    },
+    "createdAt": {
+      "$date": "2026-11-27T08:56:08.353Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-27T08:56:08.353Z"
+    }
+  },
+  {
+    "name": "Holistic Clinic - Nashik",
+    "city": "Nashik",
+    "_id": {
+      "$oid": "65a000000000000000000003"
+    },
+    "createdAt": {
+      "$date": "2026-11-27T08:56:08.353Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-27T08:56:08.353Z"
+    }
+  }
+]

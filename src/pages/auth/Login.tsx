@@ -25,6 +25,8 @@ import toast from 'react-hot-toast';
 
 // Seeded by backend/src/scripts/seedDemo.ts so visitors can walk through patient booking
 const DEMO_BOOKING_URL = '/book?leadId=65d000000000000000000001';
+// Same-origin API (Vercel proxies /api to the backend), so this is the real public endpoint
+const LEAD_API_URL = `${typeof window !== 'undefined' ? window.location.origin : ''}/api/leads`;
 import SEO from '@/components/common/SEO';
 
 const Login: React.FC = () => {
@@ -254,6 +256,17 @@ const Login: React.FC = () => {
                 Try Appointment Booking
                 <ExternalLink className="h-3 w-3" />
               </a>
+              <div className="mt-2.5 border-t border-emerald-200 pt-2 text-[11px] text-emerald-900 leading-relaxed">
+                <span className="font-semibold">Lead API:</span> your website form sends a{' '}
+                <code className="font-mono font-bold">POST</code> to
+                <code className="block mt-1 font-mono text-[10.5px] bg-white border border-emerald-200 rounded px-1.5 py-1 break-all">
+                  {LEAD_API_URL}
+                </code>
+                <span className="block mt-1 text-emerald-800">
+                  with name, email, phoneNumber, city, healthIssue. It returns an <code className="font-mono">_id</code>;
+                  the booking link is <code className="font-mono break-all">/book?leadId=&lt;_id&gt;</code>.
+                </span>
+              </div>
             </div>
           </div>
         </div>

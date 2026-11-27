@@ -9,6 +9,11 @@
  * Validate everything against the schemas without touching a database:
  *   SEED_ADMIN_EMAIL=a@b.c SEED_ADMIN_PASSWORD=x SEED_STAFF_PASSWORD=y npm run seed -- --dry-run
  *
+ * Write the data as Extended JSON files (one per collection) for mongoimport / Compass:
+ *   npm run seed -- --export pmsSeed
+ * The export leaves out the admin account and gives staff accounts an unusable random
+ * password, so no real credential lands in the repo. Set staff passwords from the admin panel.
+ *
  * Dates are relative to the day it runs ("today" data for receptionist, doctor and
  * pharmacist queues), so re-run it to refresh the demo.
  */
@@ -28,6 +33,9 @@ import { Visit } from "../models/Visit";
 import { Token } from "../models/Token";
 import Lead from "../models/Lead";
 import { hashPassword } from "../utils/passwordHash";
+import { randomBytes } from "crypto";
+import fs from "fs";
+import path from "path";
 
 dotenv.config();
 
@@ -135,7 +143,9 @@ const required = (name: string) => {
 
 // Validate through the Mongoose schema, then insert raw so seeded createdAt/updatedAt
 // (spread across past days) are kept instead of being overwritten by timestamps.
-const DRY_RUN = process.argv.includes("--dry-run");
+const exportIdx = process.argv.indexOf("--export");
+const EXPORT_DIR = exportIdx > -1 ? path.resolve(process.argv[exportIdx + 1] || "pmsSeed") : "";
+const DRY_RUN = process.argv.includes("--dry-run") || Boolean(EXPORT_DIR);
 const dryRunCounts: Record<string, number> = {};
 
 async function insertValidated(model: mongoose.Model<any>, docs: any[]) {
@@ -152,7 +162,12 @@ async function insertValidated(model: mongoose.Model<any>, docs: any[]) {
     return o;
   });
   if (DRY_RUN) {
-    dryRunCounts[model.collection.collectionName] = objs.length;
+    const name = model.collection.collectionName;
+    dryRunCounts[name] = objs.length;
+    if (EXPORT_DIR && objs.length) {
+      const json = mongoose.mongo.BSON.EJSON.stringify(objs, undefined, 2, { relaxed: true });
+      fs.writeFileSync(path.join(EXPORT_DIR, `${name}.json`), json + "\n");
+    }
     return;
   }
   if (objs.length) await model.collection.insertMany(objs);
@@ -164,9 +179,11 @@ async function main() {
     process.exit(1);
   }
   const uri = DRY_RUN ? "" : required("MONGODB_URI");
-  const adminEmail = required("SEED_ADMIN_EMAIL").toLowerCase();
-  const adminPassword = required("SEED_ADMIN_PASSWORD");
-  const staffPassword = required("SEED_STAFF_PASSWORD");
+  // Export mode: no admin, and staff get a random password nobody knows
+  const adminEmail = EXPORT_DIR ? "" : required("SEED_ADMIN_EMAIL").toLowerCase();
+  const adminPassword = EXPORT_DIR ? "" : required("SEED_ADMIN_PASSWORD");
+  const staffPassword = EXPORT_DIR ? randomBytes(24).toString("base64") : required("SEED_STAFF_PASSWORD");
+  if (EXPORT_DIR) fs.mkdirSync(EXPORT_DIR, { recursive: true });
 
   const models = [Hospital, User, Medicine, Metadata, Patient, SlotWindow, SlotLock, Appointment, Visit, Token, Lead];
   if (!DRY_RUN) {
@@ -191,9 +208,12 @@ async function main() {
     userRoles: ["doctor"],
     consultationFee: fee,
   }));
-  await insertValidated(User, [
+  const adminUser = EXPORT_DIR ? [] : [
     { _id: oid("65e", 1), email: adminEmail, passwordHash: await hashPassword(adminPassword),
       fullName: "Hospital Administrator", userRoles: ["admin"], departments: [], specializations: [] },
+  ];
+  await insertValidated(User, [
+    ...adminUser,
     { _id: oid("65e", 2), email: "viewer@gmail.com", passwordHash: await hashPassword("viewer@123"),
       fullName: "Clinical Quality Auditor (Viewer)", userRoles: ["viewer"], departments: [], specializations: [] },
     { _id: oid("65e", 3), email: "reception@hms.demo", passwordHash: staffHash,
@@ -404,7 +424,8 @@ async function main() {
   }
   await insertValidated(Lead, leads);
 
-  console.log(DRY_RUN ? "Dry run OK, every document passed schema validation:" : "Seed complete:");
+  console.log(EXPORT_DIR ? `Exported to ${EXPORT_DIR} (every document passed schema validation):`
+    : DRY_RUN ? "Dry run OK, every document passed schema validation:" : "Seed complete:");
   for (const m of models) {
     const model = m as mongoose.Model<any>;
     const name = model.collection.collectionName;

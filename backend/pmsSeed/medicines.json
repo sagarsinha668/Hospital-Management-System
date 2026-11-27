@@ -1,0 +1,162 @@
+[
+  {
+    "name": "Triphala Churna",
+    "quantity": 13,
+    "lowStockThreshold": 20,
+    "_id": {
+      "$oid": "65c000000000000000000001"
+    }
+  },
+  {
+    "name": "Ashwagandha Churna",
+    "quantity": 170,
+    "lowStockThreshold": 20,
+    "_id": {
+      "$oid": "65c000000000000000000002"
+    }
+  },
+  {
+    "name": "Brahmi Vati",
+    "quantity": 207,
+    "lowStockThreshold": 20,
+    "_id": {
+      "$oid": "65c000000000000000000003"
+    }
+  },
+  {
+    "name": "Chyawanprash",
+    "quantity": 264,
+    "lowStockThreshold": 20,
+    "_id": {
+      "$oid": "65c000000000000000000004"
+    }
+  },
+  {
+    "name": "Arogyavardhini Vati",
+    "quantity": 195,
+    "lowStockThreshold": 20,
+    "_id": {
+      "$oid": "65c000000000000000000005"
+    }
+  },
+  {
+    "name": "Mahasudarshan Churna",
+    "quantity": 63,
+    "lowStockThreshold": 20,
+    "_id": {
+      "$oid": "65c000000000000000000006"
+    }
+  },
+  {
+    "name": "Avipattikar Churna",
+    "quantity": 3,
+    "lowStockThreshold": 20,
+    "_id": {
+      "$oid": "65c000000000000000000007"
+    }
+  },
+  {
+    "name": "Kaishore Guggulu",
+    "quantity": 287,
+    "lowStockThreshold": 20,
+    "_id": {
+      "$oid": "65c000000000000000000008"
+    }
+  },
+  {
+    "name": "Yograj Guggulu",
+    "quantity": 281,
+    "lowStockThreshold": 20,
+    "_id": {
+      "$oid": "65c000000000000000000009"
+    }
+  },
+  {
+    "name": "Punarnava Mandur",
+    "quantity": 272,
+    "lowStockThreshold": 20,
+    "_id": {
+      "$oid": "65c00000000000000000000a"
+    }
+  },
+  {
+    "name": "Sitopaladi Churna",
+    "quantity": 183,
+    "lowStockThreshold": 20,
+    "_id": {
+      "$oid": "65c00000000000000000000b"
+    }
+  },
+  {
+    "name": "Giloy Ghan Vati",
+    "quantity": 87,
+    "lowStockThreshold": 20,
+    "_id": {
+      "$oid": "65c00000000000000000000c"
+    }
+  },
+  {
+    "name": "Dashmool Kwath",
+    "quantity": 9,
+    "lowStockThreshold": 20,
+    "_id": {
+      "$oid": "65c00000000000000000000d"
+    }
+  },
+  {
+    "name": "Mahanarayan Taila",
+    "quantity": 107,
+    "lowStockThreshold": 20,
+    "_id": {
+      "$oid": "65c00000000000000000000e"
+    }
+  },
+  {
+    "name": "Shatavari Churna",
+    "quantity": 286,
+    "lowStockThreshold": 20,
+    "_id": {
+      "$oid": "65c00000000000000000000f"
+    }
+  },
+  {
+    "name": "Hingvastak Churna",
+    "quantity": 254,
+    "lowStockThreshold": 20,
+    "_id": {
+      "$oid": "65c000000000000000000010"
+    }
+  },
+  {
+    "name": "Chandraprabha Vati",
+    "quantity": 80,
+    "lowStockThreshold": 20,
+    "_id": {
+      "$oid": "65c000000000000000000011"
+    }
+  },
+  {
+    "name": "Kanchanar Guggulu",
+    "quantity": 256,
+    "lowStockThreshold": 20,
+    "_id": {
+      "$oid": "65c000000000000000000012"
+    }
+  },
+  {
+    "name": "Trikatu Churna",
+    "quantity": 8,
+    "lowStockThreshold": 20,
+    "_id": {
+      "$oid": "65c000000000000000000013"
+    }
+  },
+  {
+    "name": "Amla Churna",
+    "quantity": 55,
+    "lowStockThreshold": 20,
+    "_id": {
+      "$oid": "65c000000000000000000014"
+    }
+  }
+]

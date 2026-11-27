@@ -101,7 +101,7 @@ openHMS/
 │   └── src/
 │       ├── app.ts             ← Express app setup, route mounting
 │       ├── server.ts          ← (unused / future separation)
-│       ├── seed.ts            ← Database seed script (run once)
+│       ├── scripts/pmsSeed.ts ← Demo data seed (npm run seed)
 │       ├── config/
 │       │   ├── db.ts          ← Mongoose connect
 │       │   ├── env.ts         ← Centralised env variable access
@@ -137,8 +137,8 @@ openHMS/
 │   ├── patientBookingApp/     ← Public multi-step booking wizard
 │   └── utils/dateUtils.ts
 │
-├── database_seed/             ← JSON fixtures (patients, visits)
-├── generate_seed.py           ← Python script that generated those JSON files
+├── backend/pmsSeed/           ← Seed data as Extended JSON, one file per collection
+├── SECURITY.md                ← Security model and checklist
 ├── AGENT.md                   ← This file
 └── vite.config.ts
 ```
@@ -830,40 +830,24 @@ Hospital ──(1:N)──► SlotWindow ──(1:N)──► SlotLock
 
 ## 10. Seed Script
 
-**[`backend/src/seed.ts`](backend/src/seed.ts)**
-
-Populates the database with realistic demo data. Run once after cloning:
-
-```bash
-cd backend
-npx ts-node src/seed.ts
-```
-
-**What it creates:**
+**[`backend/src/scripts/pmsSeed.ts`](backend/src/scripts/pmsSeed.ts)**, run with `npm run seed` from `backend/`. Wipes and rebuilds every collection; every document is validated against the Mongoose schemas. Dates are relative to the run day so all "today" queues have data.
 
 | Collection | Count | Details |
 |---|---|---|
-| Hospitals | 2 | Pune + Mumbai clinics |
-| Users | 5 | Admin, 2 Doctors, Receptionist, Pharmacist |
-| Patients | 5 | With addresses, DOB, referral source |
-| Metadata | 1 | Treatments, diseases, medicines list, symptoms |
-| Medicines | 8 | Including 1 intentionally low-stock item |
-| SlotWindows | 84 | 7 days × 2 hospitals × 6 slots each |
-| Appointments | 3 | Mixed statuses: booked, checked_in |
-| Visits | 3 | 2 completed (with prescription), 1 waiting |
+| hospitals | 3 | Pune, Mumbai, Nashik (fixed ids `65a…01`–`03`) |
+| users | 14 | Admin (from env), viewer, receptionist, pharmacist, 10 doctors (ids `65b…01`–`0a`, match the booking doctor list in `src/services/mocks/doctorData.ts`) |
+| medicines | 20 | 4 below low-stock threshold |
+| metadatas | 1 | Treatments, diseases, symptoms, medicines |
+| patients | 40 | |
+| slotwindows | 1620 | 14 days back to 30 days ahead, hourly 09:00–21:00 |
+| appointments | ~234 | Past (checked_in / cancelled), today (booked + checked_in), next 7 days |
+| visits | ~202 | Past done + dispensed; today waiting / prescribed / dispensed |
+| tokens | ~45 | One per hospital per day with visits |
+| leads | 28 | Includes demo lead `65d000000000000000000001` used by the login page booking link |
 
-**Login credentials after seed:**
+Modes: `--dry-run` (validate only), `--confirm-reset` (write; needs `MONGODB_URI`, `SEED_ADMIN_EMAIL`, `SEED_ADMIN_PASSWORD`, `SEED_STAFF_PASSWORD`), `--export <dir>` (Extended JSON for mongoimport; no admin, staff get a random unusable password). No credentials are stored in the repo; the only fixed login is the public demo viewer `viewer@gmail.com` / `viewer@123`.
 
-| Role | Email | Password |
-|---|---|---|
-| Admin | `admin@openhms.com` | `Admin@1234` |
-| Doctor | `dr.sharma@openhms.com` | `Doctor@1234` |
-| Doctor | `dr.kulkarni@openhms.com` | `Doctor@1234` |
-| Receptionist | `receptionist@openhms.com` | `Recept@1234` |
-| Pharmacist | `pharmacist@openhms.com` | `Pharma@1234` |
-| Viewer | `viewer@openhms.com` | `Viewer@1234` |
-
-> ⚠️ The seed script **clears all existing data** before inserting. Do not run on production.
+> ⚠️ `--confirm-reset` **deletes all existing data** before inserting.
 
 ---
 

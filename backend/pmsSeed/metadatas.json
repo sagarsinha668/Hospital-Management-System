@@ -1,0 +1,75 @@
+[
+  {
+    "treatments": [
+      "Nadi Pariksha",
+      "Panchakarma",
+      "Shirodhara",
+      "Abhyanga",
+      "Nasya",
+      "Virechana",
+      "Basti",
+      "Prakriti Parikshan",
+      "Diet Counselling",
+      "Yoga Therapy"
+    ],
+    "medicines": [
+      "Triphala Churna",
+      "Ashwagandha Churna",
+      "Brahmi Vati",
+      "Chyawanprash",
+      "Arogyavardhini Vati",
+      "Mahasudarshan Churna",
+      "Avipattikar Churna",
+      "Kaishore Guggulu",
+      "Yograj Guggulu",
+      "Punarnava Mandur",
+      "Sitopaladi Churna",
+      "Giloy Ghan Vati",
+      "Dashmool Kwath",
+      "Mahanarayan Taila",
+      "Shatavari Churna",
+      "Hingvastak Churna",
+      "Chandraprabha Vati",
+      "Kanchanar Guggulu",
+      "Trikatu Churna",
+      "Amla Churna"
+    ],
+    "diseases": [
+      "Diabetes",
+      "Hypertension",
+      "Thyroid",
+      "Joint Pain",
+      "Migraine",
+      "Gastritis",
+      "Skin Allergy",
+      "Arthritis",
+      "Asthma",
+      "PCOS",
+      "Insomnia",
+      "Hair Fall"
+    ],
+    "symptoms": [
+      "Fatigue",
+      "Headache",
+      "Joint stiffness",
+      "Acidity",
+      "Bloating",
+      "Itching",
+      "Breathlessness",
+      "Poor sleep",
+      "Weight gain",
+      "Low appetite",
+      "Constipation",
+      "Anxiety"
+    ],
+    "_id": {
+      "$oid": "6b0945a847040eff40688117"
+    },
+    "createdAt": {
+      "$date": "2026-11-27T08:56:08.497Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-27T08:56:08.497Z"
+    }
+  }
+]

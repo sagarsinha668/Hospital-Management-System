@@ -1,0 +1,313 @@
+[
+  {
+    "email": "viewer@gmail.com",
+    "passwordHash": "$2b$10$YRgoWs/wBEzEX5loA6NTS.jsOQBCwKm39q.dsUHCATfx5ZCa/068W",
+    "fullName": "Clinical Quality Auditor (Viewer)",
+    "departments": [],
+    "specializations": [],
+    "userRoles": [
+      "viewer"
+    ],
+    "_id": {
+      "$oid": "65e000000000000000000002"
+    },
+    "createdAt": {
+      "$date": "2026-11-27T08:56:08.492Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-27T08:56:08.492Z"
+    }
+  },
+  {
+    "email": "reception@hms.demo",
+    "passwordHash": "$2b$10$C1b0uXwEkuZplKm5D40IVObJldZDiaaX4nFETwYQrcklqgHYelUSK",
+    "fullName": "Front Desk Reception",
+    "departments": [
+      "Front Office"
+    ],
+    "specializations": [],
+    "userRoles": [
+      "receptionist"
+    ],
+    "_id": {
+      "$oid": "65e000000000000000000003"
+    },
+    "createdAt": {
+      "$date": "2026-11-27T08:56:08.493Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-27T08:56:08.493Z"
+    }
+  },
+  {
+    "email": "pharmacy@hms.demo",
+    "passwordHash": "$2b$10$C1b0uXwEkuZplKm5D40IVObJldZDiaaX4nFETwYQrcklqgHYelUSK",
+    "fullName": "Main Pharmacy",
+    "departments": [
+      "Pharmacy"
+    ],
+    "specializations": [],
+    "userRoles": [
+      "pharmacist"
+    ],
+    "_id": {
+      "$oid": "65e000000000000000000004"
+    },
+    "createdAt": {
+      "$date": "2026-11-27T08:56:08.493Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-27T08:56:08.493Z"
+    }
+  },
+  {
+    "email": "sameer.khan@hms.demo",
+    "passwordHash": "$2b$10$C1b0uXwEkuZplKm5D40IVObJldZDiaaX4nFETwYQrcklqgHYelUSK",
+    "fullName": "Dr. Sameer Khan",
+    "departments": [
+      "General Medicine"
+    ],
+    "specializations": [
+      "Ayurvedic Consultant"
+    ],
+    "extraLine": "9 years experience",
+    "userRoles": [
+      "doctor"
+    ],
+    "consultationFee": 500,
+    "_id": {
+      "$oid": "65b000000000000000000001"
+    },
+    "createdAt": {
+      "$date": "2026-11-27T08:56:08.494Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-27T08:56:08.494Z"
+    }
+  },
+  {
+    "email": "anjali.verma@hms.demo",
+    "passwordHash": "$2b$10$C1b0uXwEkuZplKm5D40IVObJldZDiaaX4nFETwYQrcklqgHYelUSK",
+    "fullName": "Dr. Anjali Verma",
+    "departments": [
+      "Panchakarma"
+    ],
+    "specializations": [
+      "Panchakarma Specialist"
+    ],
+    "extraLine": "7 years experience",
+    "userRoles": [
+      "doctor"
+    ],
+    "consultationFee": 800,
+    "_id": {
+      "$oid": "65b000000000000000000002"
+    },
+    "createdAt": {
+      "$date": "2026-11-27T08:56:08.494Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-27T08:56:08.494Z"
+    }
+  },
+  {
+    "email": "vikram.malhotra@hms.demo",
+    "passwordHash": "$2b$10$C1b0uXwEkuZplKm5D40IVObJldZDiaaX4nFETwYQrcklqgHYelUSK",
+    "fullName": "Dr. Vikram Malhotra",
+    "departments": [
+      "Nutrition"
+    ],
+    "specializations": [
+      "Ayurvedic Dietician"
+    ],
+    "extraLine": "14 years experience",
+    "userRoles": [
+      "doctor"
+    ],
+    "consultationFee": 600,
+    "_id": {
+      "$oid": "65b000000000000000000003"
+    },
+    "createdAt": {
+      "$date": "2026-11-27T08:56:08.494Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-27T08:56:08.494Z"
+    }
+  },
+  {
+    "email": "priya.sharma@hms.demo",
+    "passwordHash": "$2b$10$C1b0uXwEkuZplKm5D40IVObJldZDiaaX4nFETwYQrcklqgHYelUSK",
+    "fullName": "Dr. Priya Sharma",
+    "departments": [
+      "Dermatology"
+    ],
+    "specializations": [
+      "Skin & Hair Expert"
+    ],
+    "extraLine": "9 years experience",
+    "userRoles": [
+      "doctor"
+    ],
+    "consultationFee": 700,
+    "_id": {
+      "$oid": "65b000000000000000000004"
+    },
+    "createdAt": {
+      "$date": "2026-11-27T08:56:08.494Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-27T08:56:08.494Z"
+    }
+  },
+  {
+    "email": "rajesh.iyer@hms.demo",
+    "passwordHash": "$2b$10$C1b0uXwEkuZplKm5D40IVObJldZDiaaX4nFETwYQrcklqgHYelUSK",
+    "fullName": "Dr. Rajesh Iyer",
+    "departments": [
+      "Orthopedics"
+    ],
+    "specializations": [
+      "Joint & Bone Care"
+    ],
+    "extraLine": "11 years experience",
+    "userRoles": [
+      "doctor"
+    ],
+    "consultationFee": 750,
+    "_id": {
+      "$oid": "65b000000000000000000005"
+    },
+    "createdAt": {
+      "$date": "2026-11-27T08:56:08.494Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-27T08:56:08.494Z"
+    }
+  },
+  {
+    "email": "sneha.reddy@hms.demo",
+    "passwordHash": "$2b$10$C1b0uXwEkuZplKm5D40IVObJldZDiaaX4nFETwYQrcklqgHYelUSK",
+    "fullName": "Dr. Sneha Reddy",
+    "departments": [
+      "Gynecology"
+    ],
+    "specializations": [
+      "Women's Health"
+    ],
+    "extraLine": "6 years experience",
+    "userRoles": [
+      "doctor"
+    ],
+    "consultationFee": 700,
+    "_id": {
+      "$oid": "65b000000000000000000006"
+    },
+    "createdAt": {
+      "$date": "2026-11-27T08:56:08.494Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-27T08:56:08.494Z"
+    }
+  },
+  {
+    "email": "amit.trivedi@hms.demo",
+    "passwordHash": "$2b$10$C1b0uXwEkuZplKm5D40IVObJldZDiaaX4nFETwYQrcklqgHYelUSK",
+    "fullName": "Dr. Amit Trivedi",
+    "departments": [
+      "Psychiatry"
+    ],
+    "specializations": [
+      "Stress & Anxiety"
+    ],
+    "extraLine": "12 years experience",
+    "userRoles": [
+      "doctor"
+    ],
+    "consultationFee": 900,
+    "_id": {
+      "$oid": "65b000000000000000000007"
+    },
+    "createdAt": {
+      "$date": "2026-11-27T08:56:08.494Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-27T08:56:08.494Z"
+    }
+  },
+  {
+    "email": "kavita.joshi@hms.demo",
+    "passwordHash": "$2b$10$C1b0uXwEkuZplKm5D40IVObJldZDiaaX4nFETwYQrcklqgHYelUSK",
+    "fullName": "Dr. Kavita Joshi",
+    "departments": [
+      "Gastroenterology"
+    ],
+    "specializations": [
+      "Digestive Health"
+    ],
+    "extraLine": "7 years experience",
+    "userRoles": [
+      "doctor"
+    ],
+    "consultationFee": 650,
+    "_id": {
+      "$oid": "65b000000000000000000008"
+    },
+    "createdAt": {
+      "$date": "2026-11-27T08:56:08.495Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-27T08:56:08.495Z"
+    }
+  },
+  {
+    "email": "manoj.gupta@hms.demo",
+    "passwordHash": "$2b$10$C1b0uXwEkuZplKm5D40IVObJldZDiaaX4nFETwYQrcklqgHYelUSK",
+    "fullName": "Dr. Manoj Gupta",
+    "departments": [
+      "Pulmonology"
+    ],
+    "specializations": [
+      "Respiratory Care"
+    ],
+    "extraLine": "19 years experience",
+    "userRoles": [
+      "doctor"
+    ],
+    "consultationFee": 650,
+    "_id": {
+      "$oid": "65b000000000000000000009"
+    },
+    "createdAt": {
+      "$date": "2026-11-27T08:56:08.495Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-27T08:56:08.495Z"
+    }
+  },
+  {
+    "email": "meera.nair@hms.demo",
+    "passwordHash": "$2b$10$C1b0uXwEkuZplKm5D40IVObJldZDiaaX4nFETwYQrcklqgHYelUSK",
+    "fullName": "Dr. Meera Nair",
+    "departments": [
+      "Neurology"
+    ],
+    "specializations": [
+      "Ayurvedic Neurology"
+    ],
+    "extraLine": "20 years experience",
+    "userRoles": [
+      "doctor"
+    ],
+    "consultationFee": 1000,
+    "_id": {
+      "$oid": "65b00000000000000000000a"
+    },
+    "createdAt": {
+      "$date": "2026-11-27T08:56:08.495Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-27T08:56:08.495Z"
+    }
+  }
+]
