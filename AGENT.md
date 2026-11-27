@@ -56,7 +56,7 @@ It supports:
 | **Doctor** | View today's patient queue (visits), fill in full Ayurvedic examination notes & prescriptions |
 | **Receptionist** | View today's appointments, check patients in, create walk-in patients & offline visits |
 | **Pharmacist** | Search a visit by token, see prescribed medicines, mark medicines as given, manage inventory |
-| **Viewer** | Auditor / Read-Only user: can view all 4 dashboards but cannot create, edit, or delete any data |
+| **Manager** | Full access to Doctor, Receptionist and Pharmacist dashboards; Admin dashboard view-only (server-enforced). Public demo account `manager@hms.demo` |
 | **Patient** (public) | Book an appointment online via a public booking widget without login |
 
 The system is deployed with the backend on **Render** (`https://hospital-management-system-hqnw.onrender.com`) and the frontend on **Vercel** (`https://hospital-management-system-phi-three.vercel.app`).
@@ -207,7 +207,7 @@ User {
   email (unique, indexed)
   passwordHash
   fullName
-  userRoles: ['admin' | 'doctor' | 'receptionist' | 'viewer']   ← NOTE: pharmacist NOT in enum yet
+  userRoles: ['admin' | 'doctor' | 'receptionist' | 'pharmacist' | 'manager']
   departments[]
   specializations[]
   consultationFee?
@@ -835,7 +835,7 @@ Hospital ──(1:N)──► SlotWindow ──(1:N)──► SlotLock
 | Collection | Count | Details |
 |---|---|---|
 | hospitals | 3 | Pune, Mumbai, Nashik (fixed ids `65a…01`–`03`) |
-| users | 14 | Admin (from env), viewer, receptionist, pharmacist, 10 doctors (ids `65b…01`–`0a`, match the booking doctor list in `src/services/mocks/doctorData.ts`) |
+| users | 14 | Admin (from env), demo manager, receptionist, pharmacist, 10 doctors (ids `65b…01`–`0a`, match the booking doctor list in `src/services/mocks/doctorData.ts`) |
 | medicines | 20 | 4 below low-stock threshold |
 | metadatas | 1 | Treatments, diseases, symptoms, medicines |
 | patients | 40 | |
@@ -845,7 +845,7 @@ Hospital ──(1:N)──► SlotWindow ──(1:N)──► SlotLock
 | tokens | ~45 | One per hospital per day with visits |
 | leads | 28 | Includes demo lead `65d000000000000000000001` used by the login page booking link |
 
-Modes: `--dry-run` (validate only), `--confirm-reset` (write; needs `MONGODB_URI`, `SEED_ADMIN_EMAIL`, `SEED_ADMIN_PASSWORD`, `SEED_STAFF_PASSWORD`), `--export <dir>` (Extended JSON for mongoimport; no admin, staff get a random unusable password). No credentials are stored in the repo; the only fixed login is the public demo viewer `viewer@gmail.com` / `viewer@123`.
+Modes: `--dry-run` (validate only), `--confirm-reset` (write; needs `MONGODB_URI`, `SEED_ADMIN_EMAIL`, `SEED_ADMIN_PASSWORD`, `SEED_STAFF_PASSWORD`), `--export <dir>` (Extended JSON for mongoimport; no admin, staff get a random unusable password). No credentials are stored in the repo; the only fixed login is the public demo manager `manager@hms.demo` / `manager@123`.
 
 > ⚠️ `--confirm-reset` **deletes all existing data** before inserting.
 

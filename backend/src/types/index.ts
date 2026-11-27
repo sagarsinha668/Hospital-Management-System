@@ -1,6 +1,9 @@
 // Centralized shared enums and interfaces for models
 
-export type UserRole = 'admin' | 'doctor' | 'receptionist' | 'pharmacist' | 'viewer';
+export type UserRole = 'admin' | 'doctor' | 'receptionist' | 'pharmacist' | 'manager';
+
+// Roles whose dashboards a manager can fully operate
+export const CLINICAL_ROLES: UserRole[] = ['doctor', 'receptionist', 'pharmacist'];
 
 export type Sex = 'male' | 'female' | 'other';
 

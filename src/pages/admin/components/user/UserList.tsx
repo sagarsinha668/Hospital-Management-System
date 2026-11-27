@@ -30,7 +30,7 @@ const UserList: React.FC = () => {
   const [loading, setLoading] = useState(true);
   const [editingUser, setEditingUser] = useState<User | null>(null);
   const [changingPasswordUser, setChangingPasswordUser] = useState<User | null>(null);
-  const { isViewer } = useAuth();
+  const { adminReadOnly } = useAuth();
 
   useEffect(() => {
     fetchUsers();
@@ -49,16 +49,16 @@ const UserList: React.FC = () => {
   };
 
   const handleEditClick = (user: User) => {
-    if (isViewer) {
-      toast.error("Viewers have read-only access and cannot edit users.");
+    if (adminReadOnly) {
+      toast.error("Managers have view-only access to the admin dashboard.");
       return;
     }
     setEditingUser(user);
   };
 
   const handleChangePasswordClick = (user: User) => {
-    if (isViewer) {
-      toast.error("Viewers have read-only access and cannot change passwords.");
+    if (adminReadOnly) {
+      toast.error("Managers have view-only access to the admin dashboard.");
       return;
     }
     setChangingPasswordUser(user);
@@ -93,10 +93,10 @@ const UserList: React.FC = () => {
                     {user.userRoles.map((role) => (
                       <Badge 
                         key={role} 
-                        variant={role === 'viewer' ? 'secondary' : 'outline'} 
-                        className={`capitalize ${role === 'viewer' ? 'bg-amber-100 text-amber-800 border-amber-300' : ''}`}
+                        variant={role === 'manager' ? 'secondary' : 'outline'} 
+                        className={`capitalize ${role === 'manager' ? 'bg-indigo-100 text-indigo-800 border-indigo-300' : ''}`}
                       >
-                        {role === 'viewer' && <Eye className="h-3 w-3 mr-1 inline" />}
+                        {role === 'manager' && <Eye className="h-3 w-3 mr-1 inline" />}
                         {role}
                       </Badge>
                     ))}
@@ -114,8 +114,8 @@ const UserList: React.FC = () => {
                   <Button 
                     variant="ghost" 
                     size="icon" 
-                    disabled={isViewer} 
-                    title={isViewer ? "Viewers cannot edit" : "Edit user"}
+                    disabled={adminReadOnly} 
+                    title={adminReadOnly ? "View only for managers" : "Edit user"}
                     onClick={() => handleEditClick(user)}
                   >
                     <Edit className="h-4 w-4" />
@@ -123,8 +123,8 @@ const UserList: React.FC = () => {
                   <Button 
                     variant="ghost" 
                     size="icon" 
-                    disabled={isViewer} 
-                    title={isViewer ? "Viewers cannot change passwords" : "Change password"}
+                    disabled={adminReadOnly} 
+                    title={adminReadOnly ? "View only for managers" : "Change password"}
                     onClick={() => handleChangePasswordClick(user)}
                   >
                     <Key className="h-4 w-4" />
@@ -137,7 +137,7 @@ const UserList: React.FC = () => {
       )}
 
       {/* Edit User Dialog */}
-      {editingUser && !isViewer && (
+      {editingUser && !adminReadOnly && (
         <EditUserDialog 
           user={editingUser} 
           open={!!editingUser} 
@@ -150,7 +150,7 @@ const UserList: React.FC = () => {
       )}
 
       {/* Change Password Dialog */}
-      {changingPasswordUser && !isViewer && (
+      {changingPasswordUser && !adminReadOnly && (
         <ChangePasswordDialog 
           user={changingPasswordUser} 
           open={!!changingPasswordUser} 

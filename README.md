@@ -2,7 +2,6 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Status-Active%20Development-brightgreen" alt="Status" />
-  <img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License" />
   <img src="https://img.shields.io/badge/Frontend-React%2019%20%7C%20Vite%20%7C%20TypeScript-61DAFB?logo=react" alt="React 19" />
   <img src="https://img.shields.io/badge/Backend-Node.js%20%7C%20Express%205%20%7C%20TypeScript-339933?logo=nodedotjs" alt="Node Express" />
   <img src="https://img.shields.io/badge/Database-MongoDB%20%7C%20Mongoose%209-47A248?logo=mongodb" alt="MongoDB" />
@@ -323,7 +322,7 @@ npm run seed -- --confirm-reset
 > [!TIP]
 > `querySrv ECONNREFUSED _mongodb._tcp...mongodb.net` means your network's DNS refused the SRV lookup that `mongodb+srv://` needs. Atlas IP access is not the cause. Add `DNS_SERVERS=8.8.8.8,1.1.1.1` to `backend/.env` (local only) and run again.
 
-Accounts created: your admin, `viewer@gmail.com` / `viewer@123` (read-only demo), `reception@hms.demo`, `pharmacy@hms.demo` and 10 doctors (`<first>.<last>@hms.demo`).
+Accounts created: your admin, `manager@hms.demo` / `manager@123` (public demo manager: full doctor, reception and pharmacy access, admin view-only), `reception@hms.demo`, `pharmacy@hms.demo` and 10 doctors (`<first>.<last>@hms.demo`).
 
 **Option A2: run the seed on GitHub** (no local setup, works when your network blocks Atlas)
 
@@ -350,7 +349,7 @@ Demo booking link: `/book?leadId=65d000000000000000000001`, or start fresh at `/
 
 ## 📡 API Reference Overview
 
-All endpoints live under `/api`. In production the frontend calls them on its own origin (`https://hospital-management-system-phi-three.vercel.app/api/...`) and Vercel forwards them to the Render backend. Viewers can call every `GET` that their dashboards use, and are refused on any write.
+All endpoints live under `/api`. In production the frontend calls them on its own origin (`https://hospital-management-system-phi-three.vercel.app/api/...`) and Vercel forwards them to the Render backend. Managers can fully use the doctor, reception and pharmacy endpoints; on admin-only endpoints they can read but every write is refused.
 
 | Endpoint | Access | Description |
 |---|---|---|
@@ -370,7 +369,7 @@ All endpoints live under `/api`. In production the frontend calls them on its ow
 | `GET /api/patients/:patientId`, `POST /api/patients` | Receptionist, Admin | Patient lookup and registration |
 | `POST /api/visits`, `POST /api/visits/offline` | Receptionist, Admin | Check in a booked or walk-in patient |
 | `GET /api/visits/today`, `/search`, `PUT /api/visits/:visitId` | Doctor, Admin | Doctor queue and consultation notes |
-| `GET /api/pharmacist/medicines`, `POST /api/pharmacist/give-medicine` | Admin | Inventory and dispensing |
+| `GET /api/pharmacist/medicines`, `POST /api/pharmacist/give-medicine` | Pharmacist, Admin | Inventory and dispensing |
 | `GET /api/metadata`, `PATCH /api/metadata` | Public read, Admin write | Diseases, treatments, symptoms, medicines lists |
 | `GET /api/analytics/hospitals`, `/diseases`, `/treatments` | Admin | Analytics |
 
@@ -483,10 +482,4 @@ Contributions make the open-source community an incredible place to learn, inspi
 
 ## 📜 License
 
-Distributed under the **MIT License**. See `LICENSE` for more information.
-
----
-
-<p align="center">
-  Built with ❤️ for the global open-source healthcare community.
-</p>
+No license has been granted. All rights reserved © 2026 Sagar Sinha. You may view the code and the live demo; reuse, modification or redistribution needs the author's written permission.

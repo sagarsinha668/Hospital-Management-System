@@ -25,7 +25,8 @@ In production the browser talks only to the Vercel domain. `vercel.json` forward
 
 - Private routes use `authMiddleware` (valid JWT) and `requireRole([...])`.
 - **Admin** can call every endpoint.
-- **Viewer** (the public demo account) can call every `GET` endpoint behind `requireRole`, and is refused (`403`) on any `POST`, `PUT`, `PATCH` or `DELETE`. This is enforced on the server in `roleMiddleware.ts` and `authMiddleware.ts`; the disabled buttons in the UI are only a convenience.
+- **Manager** (the public demo account, `manager@hms.demo`) can fully use every doctor, receptionist and pharmacist endpoint. On admin-only endpoints it gets `GET` only; any `POST`, `PUT`, `PATCH` or `DELETE` there is refused (`403`), so it cannot create users, change passwords, edit hospitals, generate or delete slots, or change form settings. This is enforced on the server in `roleMiddleware.ts` and `authMiddleware.ts`; the disabled buttons in the UI are only a convenience.
+- Because the demo manager can write clinical data, the demo database should be reset regularly (see the seed workflow).
 - **Receptionist** and **Doctor** get only their own endpoints. See the API table in the README.
 
 ### Configuration
@@ -54,8 +55,7 @@ These are open. Fix them before handling real patient data at scale.
 2. **No rate limiting** on `POST /api/users/login` (password guessing) or `POST /api/leads` (spam). Add `express-rate-limit` or Vercel Firewall rate-limit rules.
 3. **Lead ids act as access keys.** MongoDB ObjectIds are partly predictable (timestamp + counter), so `GET /api/leads/:id` can leak contact details of leads created around the same time. Use a random booking token instead of the raw `_id` in booking links.
 4. **No request validation library.** Controllers pass request bodies to Mongoose, which enforces types and required fields but not formats (email, phone). Add `zod` or `express-validator` on public endpoints.
-5. **Mock mode passwords in the frontend bundle.** `src/services/api.ts` accepts `admin123` / `doctor123` / `viewer@123`, but only in offline mock mode (no backend configured). They grant nothing against the real API. Do not reuse them as real passwords.
-6. **Pharmacist endpoints are admin-only.** `/api/pharmacist/*` uses `requireRole(['admin'])`, so a user with only the `pharmacist` role gets `403`. This is a functional gap, not a leak.
+5. **Mock mode passwords in the frontend bundle.** `src/services/api.ts` accepts `admin123` / `doctor123` / `manager@123`, but only in offline mock mode (no backend configured). They grant nothing against the real API. Do not reuse them as real passwords.
 
 ---
 
@@ -99,7 +99,7 @@ node -e "console.log(require('crypto').randomBytes(24).toString('base64url'))"
 
 **General**
 - [ ] No `.env` files tracked: `git ls-files | grep -E '(^|/)\.env($|\.)' | grep -v example` prints nothing
-- [ ] Demo viewer password is the only credential shown publicly
+- [ ] Demo manager password is the only credential shown publicly
 - [ ] Known limitations above reviewed
 
 ## Verify
@@ -108,9 +108,9 @@ node -e "console.log(require('crypto').randomBytes(24).toString('base64url'))"
 # Backend refuses to start without secrets in production (expect a CRITICAL error)
 cd backend && NODE_ENV=production MONGODB_URI= JWT_SECRET= npm run dev
 
-# Viewer cannot write (expect 403)
+# Demo manager cannot write to admin endpoints (expect 403)
 curl -s -c /tmp/c -H 'Content-Type: application/json' \
-  -d '{"email":"viewer@gmail.com","password":"viewer@123"}' https://<your-domain>/api/users/login >/dev/null
+  -d '{"email":"manager@hms.demo","password":"manager@123"}' https://<your-domain>/api/users/login >/dev/null
 curl -s -b /tmp/c -X POST -H 'Content-Type: application/json' -d '{"name":"x","city":"y"}' \
   -o /dev/null -w '%{http_code}\n' https://<your-domain>/api/hospitals
 ```

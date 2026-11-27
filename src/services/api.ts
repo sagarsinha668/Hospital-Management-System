@@ -517,14 +517,14 @@ export const changePassword = async (id: string, newPassword: string): Promise<v
 // --- Auth APIs ---
 export const login = async (email: string, password: string): Promise<any> => {
   const normEmail = email.toLowerCase().trim();
-  const isViewer = normEmail === 'viewer@gmail.com';
+  const isDemoManager = normEmail === 'manager@hms.demo';
 
   if (USE_MOCK) {
     await delay(500);
     const user = mockUsers.find(u => u.email.toLowerCase() === normEmail);
     if (!user) throw new Error('Invalid email or password');
-    if (isViewer) {
-      if (password !== 'viewer@123') {
+    if (isDemoManager) {
+      if (password !== 'manager@123') {
         throw new Error('Invalid email or password');
       }
     } else {
@@ -554,9 +554,9 @@ export const login = async (email: string, password: string): Promise<any> => {
     const isNetworkError = !error.response || error.code === 'ERR_NETWORK' || error.message?.includes('Network Error');
     if (isNetworkError) {
       const user = mockUsers.find(u => u.email.toLowerCase() === normEmail);
-      const isViewerValid = isViewer && password === 'viewer@123';
-      const isOtherValid = !isViewer && (password === 'admin123' || password === 'doctor123');
-      if (user && (isViewerValid || isOtherValid)) {
+      const isDemoValid = isDemoManager && password === 'manager@123';
+      const isOtherValid = !isDemoManager && (password === 'admin123' || password === 'doctor123');
+      if (user && (isDemoValid || isOtherValid)) {
         const userData = {
           name: user.fullName,
           email: user.email,

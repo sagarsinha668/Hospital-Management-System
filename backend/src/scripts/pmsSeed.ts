@@ -42,6 +42,9 @@ dotenv.config();
 
 // Fixed IDs shared with the frontend (booking doctor list, demo lead link)
 export const DEMO_LEAD_ID = "65d000000000000000000001";
+// Must match DEMO_EMAIL / DEMO_PASSWORD in src/pages/auth/Login.tsx
+const DEMO_MANAGER_EMAIL = "manager@hms.demo";
+const DEMO_MANAGER_PASSWORD = "manager@123";
 const oid = (prefix: string, n: number) =>
   new Types.ObjectId(prefix + n.toString(16).padStart(24 - prefix.length, "0"));
 
@@ -216,8 +219,9 @@ async function main() {
   ];
   await insertValidated(User, [
     ...adminUser,
-    { _id: oid("65e", 2), email: "viewer@gmail.com", passwordHash: await hashPassword("viewer@123"),
-      fullName: "Clinical Quality Auditor (Viewer)", userRoles: ["viewer"], departments: [], specializations: [] },
+    // Public demo account shown on the login page: full doctor/reception/pharmacy access, admin view-only
+    { _id: oid("65e", 2), email: DEMO_MANAGER_EMAIL, passwordHash: await hashPassword(DEMO_MANAGER_PASSWORD),
+      fullName: "Demo Manager", userRoles: ["manager"], departments: ["Operations"], specializations: [] },
     { _id: oid("65e", 3), email: "reception@hms.demo", passwordHash: staffHash,
       fullName: "Front Desk Reception", userRoles: ["receptionist"], departments: ["Front Office"], specializations: [] },
     { _id: oid("65e", 4), email: "pharmacy@hms.demo", passwordHash: staffHash,

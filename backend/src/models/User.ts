@@ -23,7 +23,7 @@ const userSchema = new Schema<UserDocument>(
     specializations: [{ type: String }],
     extraLine: { type: String },
     userRoles: {
-      type: [{ type: String, enum: ['admin', 'doctor', 'receptionist', 'pharmacist', 'viewer'] }],
+      type: [{ type: String, enum: ['admin', 'doctor', 'receptionist', 'pharmacist', 'manager'] }],
       default: [],
     },
     consultationFee: { type: Number },

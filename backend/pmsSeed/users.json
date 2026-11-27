@@ -1,26 +1,28 @@
 [
   {
-    "email": "viewer@gmail.com",
-    "passwordHash": "$2b$10$VnX/8Tgn0JNdgeZow9iJ2OI.MkdNc6nEB3sjagVrmVXdMXm/QH/sm",
-    "fullName": "Clinical Quality Auditor (Viewer)",
-    "departments": [],
+    "email": "manager@hms.demo",
+    "passwordHash": "$2b$10$DPdbqvxSrv0bF/c76d/8D.vLSiHGxWzJvxLxEP4gLqFkLbhMAyhRe",
+    "fullName": "Demo Manager",
+    "departments": [
+      "Operations"
+    ],
     "specializations": [],
     "userRoles": [
-      "viewer"
+      "manager"
     ],
     "_id": {
       "$oid": "65e000000000000000000002"
     },
     "createdAt": {
-      "$date": "2026-11-27T10:59:12.151Z"
+      "$date": "2026-11-27T16:25:11.784Z"
     },
     "updatedAt": {
-      "$date": "2026-11-27T10:59:12.151Z"
+      "$date": "2026-11-27T16:25:11.784Z"
     }
   },
   {
     "email": "reception@hms.demo",
-    "passwordHash": "$2b$10$CbJeROfnpGTHs8JUEseRZ./2l.2xe6GsoEahsPH5TC6UKkOzX/1tK",
+    "passwordHash": "$2b$10$7opIpp3lfTDqwhisiC0FEuU8Y07DXeSdasKPyJtDvH5Zw2EVwtxq6",
     "fullName": "Front Desk Reception",
     "departments": [
       "Front Office"
@@ -33,15 +35,15 @@
       "$oid": "65e000000000000000000003"
     },
     "createdAt": {
-      "$date": "2026-11-27T10:59:12.152Z"
+      "$date": "2026-11-27T16:25:11.784Z"
     },
     "updatedAt": {
-      "$date": "2026-11-27T10:59:12.152Z"
+      "$date": "2026-11-27T16:25:11.784Z"
     }
   },
   {
     "email": "pharmacy@hms.demo",
-    "passwordHash": "$2b$10$CbJeROfnpGTHs8JUEseRZ./2l.2xe6GsoEahsPH5TC6UKkOzX/1tK",
+    "passwordHash": "$2b$10$7opIpp3lfTDqwhisiC0FEuU8Y07DXeSdasKPyJtDvH5Zw2EVwtxq6",
     "fullName": "Main Pharmacy",
     "departments": [
       "Pharmacy"
@@ -54,15 +56,15 @@
       "$oid": "65e000000000000000000004"
     },
     "createdAt": {
-      "$date": "2026-11-27T10:59:12.153Z"
+      "$date": "2026-11-27T16:25:11.785Z"
     },
     "updatedAt": {
-      "$date": "2026-11-27T10:59:12.153Z"
+      "$date": "2026-11-27T16:25:11.785Z"
     }
   },
   {
     "email": "sameer.khan@hms.demo",
-    "passwordHash": "$2b$10$CbJeROfnpGTHs8JUEseRZ./2l.2xe6GsoEahsPH5TC6UKkOzX/1tK",
+    "passwordHash": "$2b$10$7opIpp3lfTDqwhisiC0FEuU8Y07DXeSdasKPyJtDvH5Zw2EVwtxq6",
     "fullName": "Dr. Sameer Khan",
     "departments": [
       "General Medicine"
@@ -79,15 +81,15 @@
       "$oid": "65b000000000000000000001"
     },
     "createdAt": {
-      "$date": "2026-11-27T10:59:12.153Z"
+      "$date": "2026-11-27T16:25:11.785Z"
     },
     "updatedAt": {
-      "$date": "2026-11-27T10:59:12.153Z"
+      "$date": "2026-11-27T16:25:11.785Z"
     }
   },
   {
     "email": "anjali.verma@hms.demo",
-    "passwordHash": "$2b$10$CbJeROfnpGTHs8JUEseRZ./2l.2xe6GsoEahsPH5TC6UKkOzX/1tK",
+    "passwordHash": "$2b$10$7opIpp3lfTDqwhisiC0FEuU8Y07DXeSdasKPyJtDvH5Zw2EVwtxq6",
     "fullName": "Dr. Anjali Verma",
     "departments": [
       "Panchakarma"
@@ -104,15 +106,15 @@
       "$oid": "65b000000000000000000002"
     },
     "createdAt": {
-      "$date": "2026-11-27T10:59:12.153Z"
+      "$date": "2026-11-27T16:25:11.785Z"
     },
     "updatedAt": {
-      "$date": "2026-11-27T10:59:12.153Z"
+      "$date": "2026-11-27T16:25:11.785Z"
     }
   },
   {
     "email": "vikram.malhotra@hms.demo",
-    "passwordHash": "$2b$10$CbJeROfnpGTHs8JUEseRZ./2l.2xe6GsoEahsPH5TC6UKkOzX/1tK",
+    "passwordHash": "$2b$10$7opIpp3lfTDqwhisiC0FEuU8Y07DXeSdasKPyJtDvH5Zw2EVwtxq6",
     "fullName": "Dr. Vikram Malhotra",
     "departments": [
       "Nutrition"
@@ -129,15 +131,15 @@
       "$oid": "65b000000000000000000003"
     },
     "createdAt": {
-      "$date": "2026-11-27T10:59:12.153Z"
+      "$date": "2026-11-27T16:25:11.785Z"
     },
     "updatedAt": {
-      "$date": "2026-11-27T10:59:12.153Z"
+      "$date": "2026-11-27T16:25:11.785Z"
     }
   },
   {
     "email": "priya.sharma@hms.demo",
-    "passwordHash": "$2b$10$CbJeROfnpGTHs8JUEseRZ./2l.2xe6GsoEahsPH5TC6UKkOzX/1tK",
+    "passwordHash": "$2b$10$7opIpp3lfTDqwhisiC0FEuU8Y07DXeSdasKPyJtDvH5Zw2EVwtxq6",
     "fullName": "Dr. Priya Sharma",
     "departments": [
       "Dermatology"
@@ -154,15 +156,15 @@
       "$oid": "65b000000000000000000004"
     },
     "createdAt": {
-      "$date": "2026-11-27T10:59:12.154Z"
+      "$date": "2026-11-27T16:25:11.786Z"
     },
     "updatedAt": {
-      "$date": "2026-11-27T10:59:12.154Z"
+      "$date": "2026-11-27T16:25:11.786Z"
     }
   },
   {
     "email": "rajesh.iyer@hms.demo",
-    "passwordHash": "$2b$10$CbJeROfnpGTHs8JUEseRZ./2l.2xe6GsoEahsPH5TC6UKkOzX/1tK",
+    "passwordHash": "$2b$10$7opIpp3lfTDqwhisiC0FEuU8Y07DXeSdasKPyJtDvH5Zw2EVwtxq6",
     "fullName": "Dr. Rajesh Iyer",
     "departments": [
       "Orthopedics"
@@ -179,15 +181,15 @@
       "$oid": "65b000000000000000000005"
     },
     "createdAt": {
-      "$date": "2026-11-27T10:59:12.154Z"
+      "$date": "2026-11-27T16:25:11.786Z"
     },
     "updatedAt": {
-      "$date": "2026-11-27T10:59:12.154Z"
+      "$date": "2026-11-27T16:25:11.786Z"
     }
   },
   {
     "email": "sneha.reddy@hms.demo",
-    "passwordHash": "$2b$10$CbJeROfnpGTHs8JUEseRZ./2l.2xe6GsoEahsPH5TC6UKkOzX/1tK",
+    "passwordHash": "$2b$10$7opIpp3lfTDqwhisiC0FEuU8Y07DXeSdasKPyJtDvH5Zw2EVwtxq6",
     "fullName": "Dr. Sneha Reddy",
     "departments": [
       "Gynecology"
@@ -204,15 +206,15 @@
       "$oid": "65b000000000000000000006"
     },
     "createdAt": {
-      "$date": "2026-11-27T10:59:12.154Z"
+      "$date": "2026-11-27T16:25:11.786Z"
     },
     "updatedAt": {
-      "$date": "2026-11-27T10:59:12.154Z"
+      "$date": "2026-11-27T16:25:11.786Z"
     }
   },
   {
     "email": "amit.trivedi@hms.demo",
-    "passwordHash": "$2b$10$CbJeROfnpGTHs8JUEseRZ./2l.2xe6GsoEahsPH5TC6UKkOzX/1tK",
+    "passwordHash": "$2b$10$7opIpp3lfTDqwhisiC0FEuU8Y07DXeSdasKPyJtDvH5Zw2EVwtxq6",
     "fullName": "Dr. Amit Trivedi",
     "departments": [
       "Psychiatry"
@@ -229,15 +231,15 @@
       "$oid": "65b000000000000000000007"
     },
     "createdAt": {
-      "$date": "2026-11-27T10:59:12.154Z"
+      "$date": "2026-11-27T16:25:11.786Z"
     },
     "updatedAt": {
-      "$date": "2026-11-27T10:59:12.154Z"
+      "$date": "2026-11-27T16:25:11.786Z"
     }
   },
   {
     "email": "kavita.joshi@hms.demo",
-    "passwordHash": "$2b$10$CbJeROfnpGTHs8JUEseRZ./2l.2xe6GsoEahsPH5TC6UKkOzX/1tK",
+    "passwordHash": "$2b$10$7opIpp3lfTDqwhisiC0FEuU8Y07DXeSdasKPyJtDvH5Zw2EVwtxq6",
     "fullName": "Dr. Kavita Joshi",
     "departments": [
       "Gastroenterology"
@@ -254,15 +256,15 @@
       "$oid": "65b000000000000000000008"
     },
     "createdAt": {
-      "$date": "2026-11-27T10:59:12.154Z"
+      "$date": "2026-11-27T16:25:11.786Z"
     },
     "updatedAt": {
-      "$date": "2026-11-27T10:59:12.154Z"
+      "$date": "2026-11-27T16:25:11.786Z"
     }
   },
   {
     "email": "manoj.gupta@hms.demo",
-    "passwordHash": "$2b$10$CbJeROfnpGTHs8JUEseRZ./2l.2xe6GsoEahsPH5TC6UKkOzX/1tK",
+    "passwordHash": "$2b$10$7opIpp3lfTDqwhisiC0FEuU8Y07DXeSdasKPyJtDvH5Zw2EVwtxq6",
     "fullName": "Dr. Manoj Gupta",
     "departments": [
       "Pulmonology"
@@ -279,15 +281,15 @@
       "$oid": "65b000000000000000000009"
     },
     "createdAt": {
-      "$date": "2026-11-27T10:59:12.154Z"
+      "$date": "2026-11-27T16:25:11.786Z"
     },
     "updatedAt": {
-      "$date": "2026-11-27T10:59:12.154Z"
+      "$date": "2026-11-27T16:25:11.786Z"
     }
   },
   {
     "email": "meera.nair@hms.demo",
-    "passwordHash": "$2b$10$CbJeROfnpGTHs8JUEseRZ./2l.2xe6GsoEahsPH5TC6UKkOzX/1tK",
+    "passwordHash": "$2b$10$7opIpp3lfTDqwhisiC0FEuU8Y07DXeSdasKPyJtDvH5Zw2EVwtxq6",
     "fullName": "Dr. Meera Nair",
     "departments": [
       "Neurology"
@@ -304,10 +306,10 @@
       "$oid": "65b00000000000000000000a"
     },
     "createdAt": {
-      "$date": "2026-11-27T10:59:12.154Z"
+      "$date": "2026-11-27T16:25:11.786Z"
     },
     "updatedAt": {
-      "$date": "2026-11-27T10:59:12.154Z"
+      "$date": "2026-11-27T16:25:11.786Z"
     }
   }
 ]

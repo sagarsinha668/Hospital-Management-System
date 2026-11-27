@@ -1,14 +1,14 @@
 import { Response, NextFunction } from 'express';
-import { UserRole } from '../types';
+import { UserRole, CLINICAL_ROLES } from '../types';
 import { AuthRequest } from './authMiddleware';
 
 /**
  * Authorization middleware to check if user has one of the required roles
  * This middleware should be used AFTER authMiddleware
  *
- * Special Viewer Rule:
- * Users with the 'viewer' role have universal READ-ONLY access to all dashboards/data (GET requests).
- * Any mutation request (POST, PUT, PATCH, DELETE) made by a viewer is rejected with 403 Forbidden.
+ * Manager rule:
+ * Users with the 'manager' role can fully use doctor, receptionist and pharmacist endpoints.
+ * On admin-only endpoints they get read access only; writes are rejected with 403.
  *
  * @param allowedRoles - Array of UserRole enums that can access the route
  * @returns Middleware function
@@ -21,16 +21,15 @@ export const requireRole = (allowedRoles: UserRole[]) => {
         return;
       }
 
-      // Check if user has the 'viewer' role
-      const isViewer = req.user.roles.includes('viewer');
-      if (isViewer) {
-        // Safe read-only HTTP methods are permitted
-        if (req.method === 'GET' || req.method === 'HEAD' || req.method === 'OPTIONS') {
-          return next();
-        }
+      // Manager: full access to doctor, reception and pharmacy endpoints;
+      // admin-only endpoints are view-only (GET/HEAD/OPTIONS)
+      if (req.user.roles.includes('manager') && !req.user.roles.includes('admin')) {
+        const isClinical = allowedRoles.some((r) => CLINICAL_ROLES.includes(r));
+        const isRead = req.method === 'GET' || req.method === 'HEAD' || req.method === 'OPTIONS';
+        if (isClinical || isRead) return next();
         res.status(403).json({
           success: false,
-          message: 'Forbidden: Viewer has read-only access and cannot create, edit, or delete data.',
+          message: 'Forbidden: Managers have view-only access to the admin dashboard.',
         });
         return;
       }

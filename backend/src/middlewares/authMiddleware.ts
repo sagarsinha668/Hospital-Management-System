@@ -52,14 +52,14 @@ export const restrictTo = (...roles: string[]) => {
       return res.status(401).json({ success: false, message: 'Unauthorized' });
     }
 
-    // Viewer read-only rule
-    if (req.user.roles.includes('viewer')) {
-      if (req.method === 'GET' || req.method === 'HEAD' || req.method === 'OPTIONS') {
-        return next();
-      }
+    // Manager: view-only on admin-only routes (restrictTo is used for admin routes such as analytics)
+    if (req.user.roles.includes('manager') && !req.user.roles.includes('admin')) {
+      const isClinical = roles.some((r) => ['DOCTOR', 'RECEPTIONIST', 'PHARMACIST'].includes(r.toUpperCase()));
+      const isRead = req.method === 'GET' || req.method === 'HEAD' || req.method === 'OPTIONS';
+      if (isClinical || isRead) return next();
       return res.status(403).json({
         success: false,
-        message: 'Forbidden: Viewer has read-only access and cannot modify data.',
+        message: 'Forbidden: Managers have view-only access to the admin dashboard.',
       });
     }
 

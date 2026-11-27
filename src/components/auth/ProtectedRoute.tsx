@@ -27,8 +27,8 @@ const ProtectedRoute: React.FC<ProtectedRouteProps> = ({ children, allowedRoles 
     return <Navigate to="/login" state={{ from: location }} replace />;
   }
 
-  // Viewers have read-only access to all dashboards
-  if (user.roles?.includes('viewer')) {
+  // Managers can open all dashboards (admin is view-only for them)
+  if (user.roles?.includes('manager')) {
     return <>{children}</>;
   }
 

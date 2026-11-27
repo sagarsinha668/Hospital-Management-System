@@ -17,7 +17,7 @@ const HospitalList: React.FC = () => {
   const [isFormOpen, setIsFormOpen] = useState(false);
   const [editingHospital, setEditingHospital] = useState<Hospital | null>(null);
   const [selectedHospital, setSelectedHospital] = useState<Hospital | null>(null);
-  const { isViewer } = useAuth();
+  const { adminReadOnly } = useAuth();
 
   const fetchHospitals = async () => {
     setLoading(true);
@@ -37,8 +37,8 @@ const HospitalList: React.FC = () => {
   }, []);
 
   const handleEdit = (hospital: Hospital) => {
-    if (isViewer) {
-      toast.error("Viewers have read-only access and cannot edit hospitals.");
+    if (adminReadOnly) {
+      toast.error("Managers have view-only access to the admin dashboard.");
       return;
     }
     setEditingHospital(hospital);
@@ -50,8 +50,8 @@ const HospitalList: React.FC = () => {
   };
 
   const handleAddNew = () => {
-    if (isViewer) {
-      toast.error("Viewers have read-only access and cannot add hospitals.");
+    if (adminReadOnly) {
+      toast.error("Managers have view-only access to the admin dashboard.");
       return;
     }
     setEditingHospital(null);
@@ -77,12 +77,12 @@ const HospitalList: React.FC = () => {
         </div>
         <Button 
           onClick={handleAddNew} 
-          disabled={isViewer} 
-          title={isViewer ? "Viewers cannot add hospitals" : "Add Hospital"}
+          disabled={adminReadOnly} 
+          title={adminReadOnly ? "View only for managers" : "Add Hospital"}
           className="gap-2"
         >
           <Plus size={16} />
-          {isViewer ? "Add Hospital (Disabled)" : "Add Hospital"}
+          {adminReadOnly ? "Add Hospital (view only)" : "Add Hospital"}
         </Button>
       </div>
 
@@ -133,8 +133,8 @@ const HospitalList: React.FC = () => {
               <Button 
                 variant="ghost" 
                 size="icon"
-                disabled={isViewer}
-                title={isViewer ? "Viewers cannot edit" : "Edit hospital"}
+                disabled={adminReadOnly}
+                title={adminReadOnly ? "View only for managers" : "Edit hospital"}
                 className="text-muted-foreground hover:text-foreground"
                 onClick={() => handleEdit(hospital)}
               >
@@ -145,7 +145,7 @@ const HospitalList: React.FC = () => {
         ))}
       </div>
 
-      {!isViewer && (
+      {!adminReadOnly && (
         <HospitalFormModal
           isOpen={isFormOpen}
           onClose={() => setIsFormOpen(false)}

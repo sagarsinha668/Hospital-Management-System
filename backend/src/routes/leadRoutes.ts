@@ -7,7 +7,7 @@ const router = express.Router();
 
 // Public: external lead forms and the patient booking flow
 router.post('/', createLead);
-// Lists every missed lead with contact details, so admin only (viewers get read-only access)
+// Lists every missed lead with contact details: admin (managers can view)
 router.get('/analysis/unconverted', authMiddleware, requireRole(['admin']), getUnconvertedLeads);
 router.get('/:id', getLead);
 router.patch('/:id/status', updateLeadStatus);

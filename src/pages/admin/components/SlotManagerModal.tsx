@@ -31,7 +31,7 @@ const SlotManagerModal: React.FC<SlotManagerModalProps> = ({ isOpen, onClose, ho
   const [loadingMore, setLoadingMore] = useState(false);
   const [currentPage, setCurrentPage] = useState(1);
   const [totalSlots, setTotalSlots] = useState(0);
-  const { isViewer } = useAuth();
+  const { adminReadOnly } = useAuth();
   const limit = 50;
 
   const fetchSlots = async (page: number = 1, append: boolean = false) => {
@@ -80,8 +80,8 @@ const SlotManagerModal: React.FC<SlotManagerModalProps> = ({ isOpen, onClose, ho
   }, [isOpen, hospital]);
 
   const handleDeleteSlot = async (slotId: string) => {
-    if (isViewer) {
-      toast.error('Viewers have read-only access and cannot delete slots.');
+    if (adminReadOnly) {
+      toast.error('Managers have view-only access to the admin dashboard.');
       return;
     }
     try {
@@ -96,8 +96,8 @@ const SlotManagerModal: React.FC<SlotManagerModalProps> = ({ isOpen, onClose, ho
   };
 
   const handleBulkDelete = async (date: string) => {
-    if (isViewer) {
-      toast.error('Viewers have read-only access and cannot delete slots.');
+    if (adminReadOnly) {
+      toast.error('Managers have view-only access to the admin dashboard.');
       return;
     }
     if (!hospital) return;
@@ -128,13 +128,13 @@ const SlotManagerModal: React.FC<SlotManagerModalProps> = ({ isOpen, onClose, ho
         <DialogHeader className="p-6 pb-2">
           <DialogTitle>Manage Slots</DialogTitle>
           <DialogDescription>
-            {isViewer ? 'Viewing slots for ' : 'Manage appointment slots for '}
+            {adminReadOnly ? 'Viewing slots for ' : 'Manage appointment slots for '}
             <span className="font-medium text-foreground">{hospital?.name}</span>
           </DialogDescription>
         </DialogHeader>
         
         <ScrollArea className="flex-1 p-6 pt-2">
-          {!isViewer && hospital && (
+          {!adminReadOnly && hospital && (
             <>
               <SlotCreationForm hospitalId={hospital.id} onSuccess={() => {
                 setSlots([]);
@@ -168,7 +168,7 @@ const SlotManagerModal: React.FC<SlotManagerModalProps> = ({ isOpen, onClose, ho
                           {daySlots.length} slots
                         </Badge>
                       </div>
-                      {!isViewer && (
+                      {!adminReadOnly && (
                         <Button 
                           variant="destructive" 
                           size="sm" 
@@ -200,7 +200,7 @@ const SlotManagerModal: React.FC<SlotManagerModalProps> = ({ isOpen, onClose, ho
                               />
                             </div>
                           </div>
-                          {!isViewer && (
+                          {!adminReadOnly && (
                             <Button
                               variant="ghost"
                               size="icon"

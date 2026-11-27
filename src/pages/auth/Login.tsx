@@ -25,8 +25,9 @@ import {
 import toast from 'react-hot-toast';
 import SEO from '@/components/common/SEO';
 
-const DEMO_EMAIL = 'viewer@gmail.com';
-const DEMO_PASSWORD = 'viewer@123';
+// Seeded by backend/src/scripts/pmsSeed.ts (role: manager)
+const DEMO_EMAIL = 'manager@hms.demo';
+const DEMO_PASSWORD = 'manager@123';
 const REPO_URL = 'https://github.com/sagarsinha668/Hospital-Management-System';
 
 const ROLES = [
@@ -94,7 +95,7 @@ const Login: React.FC = () => {
     <div className="min-h-screen w-full flex items-center justify-center bg-slate-50 relative overflow-hidden px-4 py-6">
       <SEO
         title="Sign In & Guest Demo Explorer"
-        description="Sign in to OpenHMS Open Source Hospital Management System. Explore all 4 clinical and administrative dashboards with read-only viewer mode."
+        description="Sign in to OpenHMS Open Source Hospital Management System. Try all 4 dashboards with a demo manager account: full doctor, reception and pharmacy access."
         keywords="open source hospital management system login, open source EMR login, open source clinic management demo, HMIS portal"
         canonical="https://hospital-management-system-phi-three.vercel.app/login"
       />
@@ -110,7 +111,7 @@ const Login: React.FC = () => {
             </div>
             <div>
               <h1 className="text-xl font-extrabold tracking-tight text-slate-900 leading-none">OpenHMS</h1>
-              <p className="text-xs text-slate-500 mt-1">Open-source hospital management: booking, reception, doctor and pharmacy</p>
+              <p className="text-xs text-slate-500 mt-1">Hospital management: online booking, reception, doctor and pharmacy</p>
             </div>
           </div>
           <a
@@ -178,12 +179,13 @@ const Login: React.FC = () => {
 
             <div className="mt-auto pt-5">
               <div className="rounded-xl bg-slate-50 border border-slate-200 p-3.5">
-                <p className="text-xs font-semibold text-slate-800">Hosting this for your own clinic?</p>
+                <p className="text-xs font-semibold text-slate-800">How it is built</p>
                 <p className="text-[11px] text-slate-500 mt-0.5 leading-relaxed">
-                  OpenHMS is MIT licensed. Deploy the React frontend and Node API, point it at MongoDB, and run the seed script.
+                  React 19 + TypeScript, Node/Express API, MongoDB. Role-based access enforced on the server, and slot
+                  locking so two patients can never book the same seat.
                 </p>
                 <a href={REPO_URL} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 text-[11px] font-semibold text-primary hover:underline mt-1.5">
-                  Setup guide on GitHub <ExternalLink className="h-3 w-3" />
+                  View the code on GitHub <ExternalLink className="h-3 w-3" />
                 </a>
               </div>
             </div>
@@ -199,13 +201,16 @@ const Login: React.FC = () => {
                   <p className="text-xs text-indigo-700/80">For recruiters, clients and evaluators</p>
                 </div>
               </div>
-              <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-indigo-100 text-indigo-800 border border-indigo-200 whitespace-nowrap">Read-only</span>
+              <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-indigo-100 text-indigo-800 border border-indigo-200 whitespace-nowrap">Manager access</span>
             </div>
 
             {/* Step 1: dashboards */}
             <div className="rounded-xl bg-white border border-indigo-100 p-3.5">
               <p className="text-xs font-semibold text-slate-800 mb-2">
-                <span className="text-indigo-600">1.</span> Explore all 4 dashboards with sample data
+                <span className="text-indigo-600">1.</span> Run the hospital with sample data
+              </p>
+              <p className="text-[11px] text-slate-500 -mt-1 mb-2">
+                Full access to Doctor, Reception and Pharmacy. Admin is view-only.
               </p>
               <div className="flex flex-wrap gap-1.5 mb-3">
                 {ROLES.map(({ label, icon: Icon, color }) => (

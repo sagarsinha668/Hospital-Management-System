@@ -2,7 +2,7 @@ import React, { createContext, useContext, useState, useEffect, useCallback } fr
 import { useNavigate, useLocation } from 'react-router-dom';
 import * as api from '../services/api';
 
-export type UserRole = 'admin' | 'doctor' | 'receptionist' | 'pharmacist' | 'viewer' | 'patient';
+export type UserRole = 'admin' | 'doctor' | 'receptionist' | 'pharmacist' | 'manager' | 'patient';
 
 interface User {
   name: string;
@@ -13,7 +13,10 @@ interface User {
 interface AuthContextType {
   user: User | null;
   activeRole: UserRole | null;
-  isViewer: boolean;
+  /** Manager: full access to doctor, reception and pharmacy dashboards */
+  isManager: boolean;
+  /** True when the admin dashboard must be view-only (managers) */
+  adminReadOnly: boolean;
   loading: boolean;
   login: (email: string, password: string) => Promise<void>;
   logout: () => Promise<void>;
@@ -41,7 +44,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
       const saved = localStorage.getItem('auth_user');
       if (saved) {
         const u = JSON.parse(saved);
-        if (u.roles?.includes('viewer')) return 'admin';
+        if (u.roles?.includes('manager')) return 'admin';
         return u.roles?.[0] || null;
       }
       return null;
@@ -60,12 +63,13 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
       case 'doctor': return '/doctor';
       case 'receptionist': return '/receptionist';
       case 'pharmacist': return '/pharmacist';
-      case 'viewer': return '/admin';
+      case 'manager': return '/admin';
       default: return '/login';
     }
   };
 
-  const isViewer = Boolean(user?.roles?.includes('viewer'));
+  const isManager = Boolean(user?.roles?.includes('manager'));
+  const adminReadOnly = isManager && !user?.roles?.includes('admin');
 
   const normalizeUser = (userObj: any, fallbackEmail: string = ''): User => {
     const rawRoles = userObj.roles || userObj.userRoles || [];
@@ -91,10 +95,10 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
         localStorage.setItem('auth_user', JSON.stringify(formattedUser));
         
         const savedRole = localStorage.getItem('activeRole') as UserRole;
-        if (savedRole && (formattedUser.roles.includes(savedRole) || formattedUser.roles.includes('viewer'))) {
+        if (savedRole && (formattedUser.roles.includes(savedRole) || formattedUser.roles.includes('manager'))) {
           setActiveRole(savedRole);
         } else if (formattedUser.roles.length > 0) {
-          const defaultRole = formattedUser.roles.includes('viewer') ? 'admin' : formattedUser.roles[0];
+          const defaultRole = formattedUser.roles.includes('manager') ? 'admin' : formattedUser.roles[0];
           setActiveRole(defaultRole);
           localStorage.setItem('activeRole', defaultRole);
         }
@@ -129,7 +133,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
     setUser(formattedUser);
     localStorage.setItem('auth_user', JSON.stringify(formattedUser));
     
-    if (formattedUser.roles.includes('viewer')) {
+    if (formattedUser.roles.includes('manager')) {
       setActiveRole('admin');
       localStorage.setItem('activeRole', 'admin');
       navigate('/admin', { replace: true });
@@ -153,7 +157,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
   };
 
   const switchRole = (role: UserRole) => {
-    if (user?.roles.includes(role) || user?.roles.includes('admin') || user?.roles.includes('viewer')) {
+    if (user?.roles.includes(role) || user?.roles.includes('admin') || user?.roles.includes('manager')) {
       setActiveRole(role);
       localStorage.setItem('activeRole', role);
       navigate(getDashboardPath(role));
@@ -161,7 +165,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
   };
 
   return (
-    <AuthContext.Provider value={{ user, activeRole, isViewer, loading, login, logout, switchRole }}>
+    <AuthContext.Provider value={{ user, activeRole, isManager, adminReadOnly, loading, login, logout, switchRole }}>
       {children}
     </AuthContext.Provider>
   );

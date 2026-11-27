@@ -1,4 +1,4 @@
-export type UserRole = 'admin' | 'doctor' | 'receptionist' | 'pharmacist' | 'viewer';
+export type UserRole = 'admin' | 'doctor' | 'receptionist' | 'pharmacist' | 'manager';
 
 export interface User {
   id: string; // This corresponds to _id from MongoDB in live API
@@ -13,13 +13,13 @@ export interface User {
 
 export const mockUsers: User[] = [
   {
-    id: 'usr_viewer_01',
-    fullName: 'Clinical Quality Auditor (Viewer)',
-    email: 'viewer@gmail.com',
-    userRoles: ['viewer'],
+    id: 'usr_manager_01',
+    fullName: 'Demo Manager',
+    email: 'manager@hms.demo',
+    userRoles: ['manager'],
     departments: ['Clinical Audit & Quality Assurance'],
     specializations: ['Read-Only Inspection Across All 4 Dashboards'],
-    extraLine: 'All Dashboard Read-Only Viewer',
+    extraLine: 'Clinical dashboards, admin view-only',
   },
   {
     id: 'usr_admin_01',
