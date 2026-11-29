@@ -1,4 +1,4 @@
-# OpenHMS — Open-Source Hospital & Clinic Management System
+# Special Hospital — Open-Source Hospital & Clinic Management System
 
 <p align="center">
   <img src="https://img.shields.io/badge/Status-Active%20Development-brightgreen" alt="Status" />
@@ -33,9 +33,9 @@
 
 ## 📌 Overview
 
-**OpenHMS** is a full-stack, open-source clinic and hospital management solution engineered to streamline healthcare operations. It delivers a self-service public appointment booking engine along with dedicated, role-protected dashboards for **Administrators**, **Doctors**, **Receptionists**, and **Pharmacists**.
+**Special Hospital** is a full-stack, open-source clinic and hospital management solution engineered to streamline healthcare operations. It delivers a self-service public appointment booking engine along with dedicated, role-protected dashboards for **Administrators**, **Doctors**, **Receptionists**, and **Pharmacists**.
 
-Designed to handle real-world clinical traffic, OpenHMS includes an advanced **slot-locking engine** that eliminates race conditions and double bookings during concurrent appointment scheduling.
+Designed to handle real-world clinical traffic, Special Hospital includes an advanced **slot-locking engine** that eliminates race conditions and double bookings during concurrent appointment scheduling.
 
 ---
 

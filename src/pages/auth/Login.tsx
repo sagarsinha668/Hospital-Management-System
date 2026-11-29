@@ -74,7 +74,7 @@ const Login: React.FC = () => {
     setBusy(true);
     try {
       await login(e, p);
-      toast.success('Welcome to OpenHMS');
+      toast.success('Welcome to Special Hospital');
     } catch (error) {
       toast.error((error as Error).message || 'Login failed. Please check your credentials.');
     } finally {
@@ -95,7 +95,7 @@ const Login: React.FC = () => {
     <div className="min-h-screen w-full flex items-center justify-center bg-slate-50 relative overflow-hidden px-4 py-6">
       <SEO
         title="Sign In & Guest Demo Explorer"
-        description="Sign in to OpenHMS Open Source Hospital Management System. Try all 4 dashboards with a demo manager account: full doctor, reception and pharmacy access."
+        description="Sign in to Special Hospital Open Source Hospital Management System. Try all 4 dashboards with a demo manager account: full doctor, reception and pharmacy access."
         keywords="open source hospital management system login, open source EMR login, open source clinic management demo, HMIS portal"
         canonical="https://hospital-management-system-phi-three.vercel.app/login"
       />
@@ -110,7 +110,7 @@ const Login: React.FC = () => {
               <Activity className="h-5 w-5 text-white" />
             </div>
             <div>
-              <h1 className="text-xl font-extrabold tracking-tight text-slate-900 leading-none">OpenHMS</h1>
+              <h1 className="text-xl font-extrabold tracking-tight text-slate-900 leading-none">Special Hospital</h1>
               <p className="text-xs text-slate-500 mt-1">Hospital management: online booking, reception, doctor and pharmacy</p>
             </div>
           </div>

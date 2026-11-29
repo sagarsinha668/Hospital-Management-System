@@ -150,11 +150,11 @@ const PatientSlipModal: React.FC<PatientSlipModalProps> = ({ isOpen, onClose, sl
           <div className="header">
             <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '15px' }}>
               {/* Inline mark: an <img> to /src/assets breaks in production builds */}
-              <svg viewBox="0 0 24 24" width="46" height="46" fill="none" stroke="#ffffff" strokeWidth="2.25" strokeLinecap="round" strokeLinejoin="round" aria-label="Healthcare logo">
+              <svg viewBox="0 0 24 24" width="46" height="46" fill="none" stroke="#ffffff" strokeWidth="2.25" strokeLinecap="round" strokeLinejoin="round" aria-label="Special Hospital logo">
                 <path d="M22 12h-4l-3 9L9 3l-3 9H2" />
               </svg>
               <div style={{ textAlign: 'left' }}>
-                <h1 style={{ margin: 0 }}>Healthcare</h1>
+                <h1 style={{ margin: 0 }}>Special Hospital</h1>
                 <p style={{ margin: 0 }}>{hospital.address?.street}, {hospital.address?.city}, {hospital.address?.state}</p>
                 <p style={{ marginTop: '2px', fontSize: '12px' }}>
                   {hospital.phone && `Phone: ${hospital.phone}`}
@@ -361,7 +361,7 @@ const PatientSlipModal: React.FC<PatientSlipModalProps> = ({ isOpen, onClose, sl
 
           {/* Footer */}
           <div className="footer">
-            <p>Thank you for choosing Healthcare. Get well soon! 🌿</p>
+            <p>Thank you for choosing Special Hospital. Get well soon! 🌿</p>
             <p style={{ marginTop: '5px' }}>For queries, contact: {hospital.phone || 'N/A'}</p>
           </div>
         </div>

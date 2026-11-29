@@ -78,8 +78,8 @@ const LeadFormPage: React.FC = () => {
       />
       <div className="booking-container">
         <div className="booking-nav">
-          <div className="booking-logo">OpenHMS</div>
-          <span className="text-xs text-[var(--booking-text-light)] flex items-center gap-1">
+          <div className="booking-logo">Special Hospital</div>
+          <span className="hidden sm:flex text-xs text-[var(--booking-text-light)] items-center gap-1">
             <Lock className="h-3 w-3" /> Your details stay private
           </span>
         </div>

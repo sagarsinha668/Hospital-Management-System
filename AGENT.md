@@ -1,4 +1,4 @@
-# AGENT.md — OpenHMS Project Reference
+# AGENT.md — Special Hospital Project Reference
 
 > **Purpose:** Everything an AI agent (or new developer) needs to understand
 > how this project is built, why decisions were made, and what patterns to follow
@@ -8,7 +8,7 @@
 
 ## Table of Contents
 
-1. [What is OpenHMS?](#1-what-is-openhms)
+1. [What is Special Hospital?](#1-what-is-openhms)
 2. [Tech Stack at a Glance](#2-tech-stack-at-a-glance)
 3. [Project Layout](#3-project-layout)
 4. [Backend Deep-Dive](#4-backend-deep-dive)
@@ -44,9 +44,9 @@
 
 ---
 
-## 1. What is OpenHMS?
+## 1. What is Special Hospital?
 
-**OpenHMS** is a multi-hospital, multi-role Health Management System built for **Ayurvedic clinics**.
+**Special Hospital** is a multi-hospital, multi-role Health Management System built for **Ayurvedic clinics**.
 
 It supports:
 

@@ -56,6 +56,13 @@
   /* Remove gradient text for a more solid, premium look */
   background: none;
   -webkit-text-fill-color: initial;
+  white-space: nowrap; /* keep the two-word brand on one line */
+}
+
+@media (max-width: 480px) {
+  .booking-logo {
+    font-size: 1.25rem;
+  }
 }
 
 .booking-card-main {

@@ -21,7 +21,7 @@ interface AppSidebarProps {
 }
 
 export function AppSidebar({ 
-  brandName = 'Healthcare',
+  brandName = 'Special Hospital',
   brandIcon: BrandIcon = LayoutDashboard,
   menuItems, 
   activeTab, 

@@ -38,7 +38,7 @@ const SuccessStep: React.FC<SuccessStepProps> = ({ state, onReset }) => {
         </head>
         <body>
           <div class="header">
-            <div class="logo">OpenHMS</div>
+            <div class="logo">Special Hospital</div>
             <div class="status">Confirmed</div>
           </div>
           
@@ -96,7 +96,7 @@ const SuccessStep: React.FC<SuccessStepProps> = ({ state, onReset }) => {
 
           <div class="footer">
             <p>This is an electronically generated appointment confirmation.</p>
-            <p>&copy; ${new Date().getFullYear()} OpenHMS. All Rights Reserved.</p>
+            <p>&copy; ${new Date().getFullYear()} Special Hospital. All Rights Reserved.</p>
           </div>
           <script>window.print();</script>
         </body>

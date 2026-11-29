@@ -18,7 +18,7 @@ const HospitalSelectionStep: React.FC<HospitalSelectionStepProps> = ({ onSelect,
         </Button>
         <div>
           <h2 className="text-2xl font-bold text-slate-900">Select a Hospital</h2>
-          <p className="text-slate-500">Find an OpenHMS clinic near you for your visit.</p>
+          <p className="text-slate-500">Find a Special Hospital clinic near you for your visit.</p>
         </div>
       </div>
 

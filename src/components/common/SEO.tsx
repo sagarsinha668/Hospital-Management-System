@@ -16,8 +16,8 @@ export const SEO: React.FC<SEOProps> = ({
   ogImage = 'https://hospital-management-system-phi-three.vercel.app/og-image.png',
 }) => {
   const fullTitle = title 
-    ? `${title} | OpenHMS — Open Source Hospital Management System`
-    : 'OpenHMS — Open Source Hospital Management System | Integrated EMR & HMIS';
+    ? `${title} | Special Hospital — Open Source Hospital Management System`
+    : 'Special Hospital — Open Source Hospital Management System | Integrated EMR & HMIS';
 
   const defaultDesc = 
     'An integrated Open Source EMR and Hospital Information System (HMIS). One of the most popular open-source electronic health records and medical practice management solutions globally, supporting scheduling, billing, clinical notes, and prescriptions.';

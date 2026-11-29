@@ -105,7 +105,7 @@ const LeadGuard: React.FC = () => {
     <div className="booking-app-wrapper">
       <div className="booking-container">
         <div className="booking-nav">
-          <div className="booking-logo">OpenHMS</div>
+          <div className="booking-logo">Special Hospital</div>
           <div className="text-right">
              <div className="flex flex-col items-end">
                 <span className="text-sm font-semibold text-primary">{leadData?.name}</span>
@@ -346,7 +346,7 @@ const LeadGuardWithContext = () => {
          <div className="booking-app-wrapper">
           <div className="booking-container">
             <div className="booking-nav">
-              <div className="booking-logo">OpenHMS</div>
+              <div className="booking-logo">Special Hospital</div>
               <div className="text-right">
                  <div className="flex flex-col items-end">
                     <span className="text-sm font-semibold text-primary">{leadData?.name}</span>
