@@ -13,7 +13,7 @@ export const SEO: React.FC<SEOProps> = ({
   description,
   keywords,
   canonical,
-  ogImage = 'https://hospital-management-system-phi-three.vercel.app/faviconV2.jpg',
+  ogImage = 'https://hospital-management-system-phi-three.vercel.app/og-image.png',
 }) => {
   const fullTitle = title 
     ? `${title} | OpenHMS — Open Source Hospital Management System`

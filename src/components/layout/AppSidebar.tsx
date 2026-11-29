@@ -21,7 +21,7 @@ interface AppSidebarProps {
 }
 
 export function AppSidebar({ 
-  brandName = 'Ayurvishwa Health',
+  brandName = 'Healthcare',
   brandIcon: BrandIcon = LayoutDashboard,
   menuItems, 
   activeTab, 

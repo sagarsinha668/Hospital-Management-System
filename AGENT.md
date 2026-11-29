@@ -46,7 +46,7 @@
 
 ## 1. What is OpenHMS?
 
-**OpenHMS** is a multi-hospital, multi-role Health Management System built for **Ayurvedic clinics** (the product name used with clients is **Ayurvishwa**).
+**OpenHMS** is a multi-hospital, multi-role Health Management System built for **Ayurvedic clinics**.
 
 It supports:
 
