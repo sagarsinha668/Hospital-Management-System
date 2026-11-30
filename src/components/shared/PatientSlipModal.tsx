@@ -7,6 +7,7 @@ import {
 } from '@/components/ui/dialog';
 import { Button } from '@/components/ui/button';
 import { Printer } from 'lucide-react';
+import { escapeHtml } from '@/lib/utils';
 import { format } from 'date-fns';
 
 interface PatientSlipModalProps {
@@ -38,7 +39,7 @@ const PatientSlipModal: React.FC<PatientSlipModalProps> = ({ isOpen, onClose, sl
       <!DOCTYPE html>
       <html>
       <head>
-        <title>Patient Slip - ${slipData?.patient?.name || 'Patient'}</title>
+        <title>Patient Slip - ${escapeHtml(slipData?.patient?.name || 'Patient')}</title>
         <style>
           * { margin: 0; padding: 0; box-sizing: border-box; }
           body { 

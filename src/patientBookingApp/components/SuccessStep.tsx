@@ -1,4 +1,5 @@
 import React, { useContext } from 'react';
+import { escapeHtml } from '@/lib/utils';
 import { LeadContext, type BookingState } from '../BookingApp';
 import { CheckCircle2, Calendar, Clock, MapPin, User, ArrowRight, Video, Home, ShieldCheck, Download, Printer } from 'lucide-react';
 import { Button } from '@/components/ui/button';
@@ -21,7 +22,7 @@ const SuccessStep: React.FC<SuccessStepProps> = ({ state, onReset }) => {
     const printContent = `
       <html>
         <head>
-          <title>Appointment Receipt - ${state.appointmentId}</title>
+          <title>Appointment Receipt - ${escapeHtml(state.appointmentId)}</title>
           <style>
             body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; padding: 40px; color: #1b4332; line-height: 1.6; }
             .header { border-bottom: 2px solid #52b788; padding-bottom: 20px; margin-bottom: 30px; display: flex; justify-content: space-between; align-items: center; }
@@ -47,19 +48,19 @@ const SuccessStep: React.FC<SuccessStepProps> = ({ state, onReset }) => {
             <div class="grid">
               <div class="detail-box">
                 <div class="label">Name</div>
-                <div class="value">${leadData?.name || 'N/A'}</div>
+                <div class="value">${escapeHtml(leadData?.name || 'N/A')}</div>
               </div>
               <div class="detail-box">
                 <div class="label">Phone</div>
-                <div class="value">${leadData?.phoneNumber || 'N/A'}</div>
+                <div class="value">${escapeHtml(leadData?.phoneNumber || 'N/A')}</div>
               </div>
               <div class="detail-box">
                 <div class="label">Email</div>
-                <div class="value">${leadData?.email || 'N/A'}</div>
+                <div class="value">${escapeHtml(leadData?.email || 'N/A')}</div>
               </div>
               <div class="detail-box">
                 <div class="label">Appointment ID</div>
-                <div class="value">${state.appointmentId || 'N/A'}</div>
+                <div class="value">${escapeHtml(state.appointmentId || 'N/A')}</div>
               </div>
             </div>
           </div>
@@ -69,19 +70,19 @@ const SuccessStep: React.FC<SuccessStepProps> = ({ state, onReset }) => {
             <div class="grid">
               <div class="detail-box">
                 <div class="label">Type</div>
-                <div class="value">${isOnline ? 'Online Consultation' : 'In-Clinic Visit'}</div>
+                <div class="value">${escapeHtml(isOnline ? 'Online Consultation' : 'In-Clinic Visit')}</div>
               </div>
               <div class="detail-box">
-                <div class="label">${isOnline ? 'Doctor' : 'Hospital'}</div>
-                <div class="value">${isOnline ? state.doctor?.name : state.hospital?.name}</div>
+                <div class="label">${escapeHtml(isOnline ? 'Doctor' : 'Hospital')}</div>
+                <div class="value">${escapeHtml(isOnline ? state.doctor?.name : state.hospital?.name)}</div>
               </div>
               <div class="detail-box">
                 <div class="label">Date</div>
-                <div class="value">${state.slot ? new Date(state.slot.startTime).toLocaleDateString([], { month: 'long', day: 'numeric', year: 'numeric' }) : new Date().toLocaleDateString()}</div>
+                <div class="value">${escapeHtml(state.slot ? new Date(state.slot.startTime).toLocaleDateString([], { month: 'long', day: 'numeric', year: 'numeric' }) : new Date().toLocaleDateString())}</div>
               </div>
               <div class="detail-box">
                 <div class="label">Time</div>
-                <div class="value">${state.slot ? formatTime(state.slot.startTime) : 'Flexible'}</div>
+                <div class="value">${escapeHtml(state.slot ? formatTime(state.slot.startTime) : 'Flexible')}</div>
               </div>
             </div>
           </div>
@@ -90,13 +91,13 @@ const SuccessStep: React.FC<SuccessStepProps> = ({ state, onReset }) => {
             <div class="section-title">Payment Summary</div>
             <div class="detail-box">
               <div class="label">Status</div>
-              <div class="value">${state.isFree ? 'Free Consultation' : 'Paid Successfully'}</div>
+              <div class="value">${escapeHtml(state.isFree ? 'Free Consultation' : 'Paid Successfully')}</div>
             </div>
           </div>
 
           <div class="footer">
             <p>This is an electronically generated appointment confirmation.</p>
-            <p>&copy; ${new Date().getFullYear()} Special Hospital. All Rights Reserved.</p>
+            <p>&copy; ${escapeHtml(new Date().getFullYear())} Special Hospital. All Rights Reserved.</p>
           </div>
           <script>window.print();</script>
         </body>
@@ -122,7 +123,7 @@ const SuccessStep: React.FC<SuccessStepProps> = ({ state, onReset }) => {
       <p className="text-[var(--booking-text-light)] text-lg mb-10">Your {isOnline ? 'online consultation' : 'in-clinic visit'} has been successfully booked.</p>
 
       <div className="bg-white rounded-[40px] p-10 mb-10 text-left border border-[var(--booking-border)] shadow-2xl shadow-[var(--booking-primary)]/10 relative overflow-hidden">
-        <div className="absolute top-0 right-0 p-8 opacity-5">
+        <div className="absolute top-0 right-0 p-8 opacity-5 pointer-events-none" aria-hidden="true">
           {isOnline ? <Video size={120} className="text-[var(--booking-primary)]" /> : <Home size={120} className="text-[var(--booking-primary)]" />}
         </div>
 
